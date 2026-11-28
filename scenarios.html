@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scenario Workshop Packet</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fbf7f2; --paper:#ffffff; --ink:#2b2420; --muted:#6d6259; --line:#e8dfd5;
+  --rose:#b5485d; --rose-soft:#f7e6e9; --sage:#4f7a63; --sage-soft:#e5efe8;
+  --gold:#a8741a; --gold-soft:#f6ecd8; --sky:#3c6e91; --sky-soft:#e3edf4;
+  --warn:#8a4b12; --warn-soft:#fbeedd;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#1d1916; --paper:#262120; --ink:#f1e9e2; --muted:#b5a89c; --line:#3d3530;
+    --rose:#e48a9b; --rose-soft:#3a2529; --sage:#8cc2a3; --sage-soft:#22302a;
+    --gold:#e0b45e; --gold-soft:#352b1b; --sky:#8ab9dc; --sky-soft:#1f2b35;
+    --warn:#f0b27a; --warn-soft:#38291b;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#1d1916; --paper:#262120; --ink:#f1e9e2; --muted:#b5a89c; --line:#3d3530;
+  --rose:#e48a9b; --rose-soft:#3a2529; --sage:#8cc2a3; --sage-soft:#22302a;
+  --gold:#e0b45e; --gold-soft:#352b1b; --sky:#8ab9dc; --sky-soft:#1f2b35;
+  --warn:#f0b27a; --warn-soft:#38291b;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif}
+main{max-width:1000px;margin:0 auto;padding:32px 16px 80px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:650;line-height:1.2;margin:0 0 .4em}
+h1{font-size:clamp(2rem,5vw,2.8rem)} h2{font-size:1.7rem;margin-top:.2em} h3{font-size:1.15rem}
+.lede{font-size:1.1rem;color:var(--muted)}
+.tag{display:inline-block;font-size:.75rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;padding:2px 8px;border-radius:6px;margin-bottom:6px}
+.t-rose{background:var(--rose-soft);color:var(--rose)} .t-sage{background:var(--sage-soft);color:var(--sage)}
+.t-gold{background:var(--gold-soft);color:var(--gold)} .t-sky{background:var(--sky-soft);color:var(--sky)}
+.box{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:14px 0}
+.scenario{border-top:8px solid var(--rose)}
+.s-sage{border-top-color:var(--sage)} .s-gold{border-top-color:var(--gold)} .s-sky{border-top-color:var(--sky)}
+.fac{background:var(--warn-soft);border:1px dashed var(--warn);border-radius:12px;padding:12px 16px;margin:14px 0}
+.fac b.lbl{color:var(--warn);letter-spacing:.05em}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.role{background:var(--paper);border:1px solid var(--line);border-left:6px solid var(--rose);border-radius:12px;padding:14px 16px;font-size:.93rem;break-inside:avoid;page-break-inside:avoid}
+.role h3{margin-bottom:2px}
+.role .who{color:var(--muted);margin:0 0 6px}
+.role dl{margin:0;display:grid;grid-template-columns:1fr;gap:4px}
+.role dt{font-weight:600;font-size:.78rem;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin-top:4px}
+.role dd{margin:0}
+.role .first{font-style:italic}
+.r-sage{border-left-color:var(--sage)} .r-gold{border-left-color:var(--gold)} .r-sky{border-left-color:var(--sky)} .r-obs{border-left-color:var(--muted)}
+ol li,ul li{margin:.25em 0}
+.src{font-size:.85rem;color:var(--muted)}
+footer{color:var(--muted);font-size:.85rem;margin-top:40px;border-top:1px solid var(--line);padding-top:12px}
+.page{padding-top:8px}
+.break{break-before:page;page-break-before:always}
+@media print{
+  :root{--bg:#fff;--paper:#fff}
+  body{font-size:11.5pt}
+  main{max-width:none;padding:0}
+  .cards{grid-template-columns:1fr 1fr}
+  .role{font-size:9.5pt}
+}
+@media (max-width:600px){.cards{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+
+<section class="page">
+  <span class="tag t-rose">Day 3 · Step 11 · Scenario workshop</span>
+  <h1>Scenario and Character Packet</h1>
+  <p class="lede">Four scenarios, each with two layers: a disagreement or a lack of love between the professionals, and a strain between the child, the caregiver, and the school. Every group works out how to make the child, the caregiver, and the colleagues all feel loved.</p>
+
+  <div class="box">
+    <h2>How to use this packet</h2>
+    <ol>
+      <li>Give each group one scenario page and its role cards. Print the role cards and cut them apart, one per person.</li>
+      <li>Each person reads only their own card at first, then the whole group reads the scenario page together.</li>
+      <li>The facilitator keeps the boxes marked <b>Facilitator only</b>. Share them only after groups have tried their own solutions, if at all.</li>
+    </ol>
+    <h3 style="margin-top:12px">Timing (60 minutes)</h3>
+    <ul>
+      <li><b>Read and name (10 min):</b> where is love missing, unhealthy, or complicated, for each person?</li>
+      <li><b>Workshop (20 min):</b> plan a solution, and write one thing you would say to each character. Use the Love Hotel: how do we open the door, what door needs closing, where does each person need room to choose?</li>
+      <li><b>Role-play (20 min):</b> first the professionals' conversation, then the conversation with the caregiver. The observer takes notes.</li>
+      <li><b>Share (10 min):</b> each group gives one thing it would say and one change it would make.</li>
+    </ul>
+  </div>
+
+  <div class="box">
+    <h2>Rules for the room</h2>
+    <ul>
+      <li><b>Role-play the adults' conversations.</b> The child's card helps the group understand the child's point of view; if someone voices the child, they speak as the child would think and feel, gently, without acting it out.</li>
+      <li><b>No imitating accents, disabilities, or ceremonies.</b> Speak in your own voice.</li>
+      <li><b>Anyone can step out</b> at any time, without explaining why.</li>
+      <li><b>A cultural consultant from each community</b> reviews and may rewrite their scenario before the PD, says what may and may not be shared, and sits with the group during the workshop. Their word on their community comes first.</li>
+      <li><b>The identity is never the problem; the adults' responses are.</b> Keep asking: "How would we find out what this child and this family want?"</li>
+    </ul>
+  </div>
+
+  <div class="box">
+    <h2>A note on these cases</h2>
+    <p>The names, ages, and details are invented. Each case is a composite, not a description of any real child or of any whole community. Before the PD, adapt the cases with the cultural consultants and to the children the teachers in the room really teach, using the welcome survey answers. One child or family never stands for everyone who shares their identity.</p>
+  </div>
+</section>
+
+<!-- ================= SOFIA ================= -->
+<section class="page break">
+  <div class="box scenario">
+    <span class="tag t-rose">Scenario 1 · Disability</span>
+    <h2>Sofia, 8: "I want to race too"</h2>
+    <p><b>Setting.</b> A public elementary school, third grade. The spring class trip to a nature park is in two weeks.</p>
+    <p><b>What happened.</b> Sofia uses a wheelchair. She loves races and wants to be part of everything. In PE, Coach Daniels has her keep score from the bench "to be safe." Her class teacher, Ms. Reyes, thinks Sofia is being left out, and said so in the staff room in front of others. The two have stopped speaking at lunch.</p>
+    <p>Sofia's mother, Mrs. Morales, worries about Sofia getting hurt on the trip. She has asked the school to keep Sofia home that day. Sofia told Ms. Reyes she wants to go.</p>
+    <h3 style="margin-top:10px">Your group's job</h3>
+    <ol>
+      <li>Name where love is missing, unhealthy, or complicated, for Sofia, her mother, Ms. Reyes, and Coach Daniels.</li>
+      <li>Plan what the school could do, for PE and for the trip.</li>
+      <li>Write one thing you would say to each character.</li>
+      <li>Role-play Ms. Reyes and Coach Daniels talking it through, then the meeting with Mrs. Morales.</li>
+      <li>The observer notes what made each person feel heard.</li>
+    </ol>
+  </div>
+  <div class="fac"><b class="lbl">FACILITATOR ONLY: what a loving outcome could look like</b>
+    <ul>
+      <li>The two teachers repair first, privately: each names what they were protecting (Sofia's safety, Sofia's belonging) and they agree they want the same thing.</li>
+      <li>PE adapts with Sofia rather than for her: asking her what she wants to try, and changing the game so everyone plays.</li>
+      <li>The school invites Mrs. Morales to plan the trip together: seeing the route, naming what worries her, perhaps coming along, so safety and freedom both stay in the plan.</li>
+      <li>Sofia is asked, not only told. Her voice is part of the decision.</li>
+    </ul>
+  </div>
+  <div class="cards">
+    <div class="role">
+      <span class="tag t-rose">Child</span><h3>Sofia, 8</h3><p class="who">Third grader. Uses a wheelchair.</p>
+      <dl>
+        <dt>What she believes</dt><dd>She is good at races; she pushes fast at home with her cousins.</dd>
+        <dt>What she feels</dt><dd>Embarrassed on the bench, and sad when friends say "you can't play."</dd>
+        <dt>What she wants</dt><dd>To be on a team, and to go on the trip with her class.</dd>
+        <dt>What worries her</dt><dd>That she will be the only one left behind.</dd>
+        <dt>What she won't say at first</dt><dd>She thinks it is her fault that the teachers are upset.</dd>
+        <dt>First line</dt><dd class="first">"Can I just try? I'll be careful."</dd>
+        <dt>She feels loved when</dt><dd>Adults ask what she wants before deciding.</dd>
+      </dl>
+    </div>
+    <div class="role">
+      <span class="tag t-rose">Caregiver</span><h3>Mrs. Morales</h3><p class="who">Sofia's mother. Works full time; has been Sofia's main advocate since she was a baby.</p>
+      <dl>
+        <dt>What she believes</dt><dd>Her job is to keep Sofia safe, because she has seen her hurt before.</dd>
+        <dt>What she feels</dt><dd>Tired, and afraid. She also feels guilty saying no to Sofia.</dd>
+        <dt>What she wants</dt><dd>A school that takes her worries seriously.</dd>
+        <dt>What worries her</dt><dd>Uneven paths, rushed staff, nobody who knows Sofia's needs.</dd>
+        <dt>What she won't say at first</dt><dd>She would let Sofia go if she trusted the plan.</dd>
+        <dt>First line</dt><dd class="first">"I'm not trying to be difficult. I just know what can go wrong."</dd>
+        <dt>She feels respected when</dt><dd>The school plans with her, not around her.</dd>
+      </dl>
+    </div>
+    <div class="role">
+      <span class="tag t-rose">Professional</span><h3>Ms. Reyes</h3><p class="who">Sofia's class teacher, five years in.</p>
+      <dl>
+        <dt>What she believes</dt><dd>Sitting out every week tells Sofia she doesn't belong.</dd>
+        <dt>What she feels</dt><dd>Protective of Sofia, and frustrated with Coach Daniels.</dd>
+        <dt>What she wants</dt><dd>Sofia playing with her class, and on the trip.</dd>
+        <dt>What worries her</dt><dd>That raising it again will make things worse with a colleague.</dd>
+        <dt>What she won't say at first</dt><dd>She regrets criticizing the coach in front of others.</dd>
+        <dt>First line</dt><dd class="first">"Can we talk about Sofia? I think I handled it badly last week."</dd>
+        <dt>She feels respected when</dt><dd>Her concern is heard as care, not as an attack.</dd>
+      </dl>
+    </div>
+    <div class="role">
+      <span class="tag t-rose">Professional</span><h3>Coach Daniels</h3><p class="who">PE teacher, twenty years in. Has had no training on adapting games.</p>
+      <dl>
+        <dt>What he believes</dt><dd>Keeping score keeps Sofia safe and still involved.</dd>
+        <dt>What he feels</dt><dd>Hurt and embarrassed after the staff-room comment.</dd>
+        <dt>What he wants</dt><dd>No child injured in his class.</dd>
+        <dt>What worries him</dt><dd>Being blamed if something happens; not knowing how to adapt.</dd>
+        <dt>What he won't say at first</dt><dd>He doesn't know how to include her, and would like help.</dd>
+        <dt>First line</dt><dd class="first">"I've kept that girl safe all year. I didn't expect to be called out for it."</dd>
+        <dt>He feels respected when</dt><dd>His care for safety is recognized before anyone asks him to change.</dd>
+      </dl>
+    </div>
+    <div class="role r-obs">
+      <span class="tag t-rose">Observer</span><h3>Observer</h3><p class="who">You watch both conversations and report back.</p>
+      <dl>
+        <dt>Watch for</dt><dd>Moments someone felt heard, and moments someone felt dismissed. Which Love Hotel parts came up: opening the door, closing it against real danger, room to choose, recommending without forcing? Which assumptions did someone make, and did anyone check them? Did anyone ask Sofia what she wants?</dd>
+        <dt>Report</dt><dd>One moment that worked, one that didn't, and one sentence the group could use in real life.</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MALIK ================= -->
+<section class="page break">
+  <div class="box scenario s-sage">
+    <span class="tag t-sage">Scenario 2 · Neurodivergent</span>
+    <h2>Malik, 9: "It was too loud"</h2>
+    <p><b>Setting.</b> A busy elementary school, fourth grade. Whole-school assemblies are held every Friday in the gym.</p>
+    <p><b>What happened.</b> Malik is autistic. During loud assemblies he covers his ears and goes under a desk at the back. He knows every fact about trains and loves explaining how they work. Mr. Grant, a fourth-grade colleague who supervises assemblies, says Malik is "playing up" and wants him to lose recess. Ms. Okafor, the learning-support teacher, wants a quiet space for him. They argued about it in the hallway in front of Malik.</p>
+    <p>Every note home this term has been about a problem. Malik's father, Mr. Bennett, now feels blamed and has stopped answering the school's messages.</p>
+    <h3 style="margin-top:10px">Your group's job</h3>
+    <ol>
+      <li>Name where love is missing, unhealthy, or complicated, for Malik, his father, his class teacher, Mr. Grant, and Ms. Okafor.</li>
+      <li>Plan what the school could do on Fridays, and how it talks to Mr. Bennett.</li>
+      <li>Write one thing you would say to each character.</li>
+      <li>Role-play the three professionals talking it through, then the first conversation with Mr. Bennett.</li>
+      <li>The observer notes what made each person feel heard.</li>
+    </ol>
+  </div>
+  <div class="fac"><b class="lbl">FACILITATOR ONLY: what a loving outcome could look like</b>
+    <ul>
+      <li>The adults agree first that Malik was telling them something with his behavior, and they ask him and his father what helps him, rather than deciding from a label.</li>
+      <li>The colleagues apologize to Malik for arguing in front of him.</li>
+      <li>The next message home is about something good, like his train knowledge, and invites Mr. Bennett in as the expert on his son.</li>
+      <li>Possible supports come from Malik and his father: ear defenders, a seat near the door, a quiet job during assemblies. They are offered, not imposed.</li>
+    </ul>
+  </div>
+  <div class="cards">
+    <div class="role r-sage">
+      <span class="tag t-sage">Child</span><h3>Malik, 9</h3><p class="who">Fourth grader. Autistic. Train expert.</p>
+      <dl>
+        <dt>What he believes</dt><dd>The gym is too loud, and hiding is how he makes it bearable.</dd>
+        <dt>What he feels</dt><dd>Scared when it is loud; confused when adults are angry about it.</dd>
+        <dt>What he wants</dt><dd>A way to be at assembly that doesn't hurt.</dd>
+        <dt>What worries him</dt><dd>Losing recess, which is when he calms down.</dd>
+        <dt>What he won't say at first</dt><dd>He heard the teachers arguing and thinks he is "bad."</dd>
+        <dt>First line</dt><dd class="first">"I wasn't being naughty. It was too loud."</dd>
+        <dt>He feels loved when</dt><dd>Someone asks what helps, and listens to his train facts.</dd>
+      </dl>
+    </div>
+    <div class="role r-sage">
+      <span class="tag t-sage">Caregiver</span><h3>Mr. Bennett</h3><p class="who">Malik's father. Raising Malik and his sister; works shifts at a warehouse.</p>
+      <dl>
+        <dt>What he believes</dt><dd>He knows his son well; at home Malik does fine with the right routines.</dd>
+        <dt>What he feels</dt><dd>Blamed, defensive, and worn out by the notes.</dd>
+        <dt>What he wants</dt><dd>For the school to see the boy he sees.</dd>
+        <dt>What worries him</dt><dd>That Malik is being labelled as a problem child.</dd>
+        <dt>What he won't say at first</dt><dd>He knows what calms Malik and nobody has asked him.</dd>
+        <dt>First line</dt><dd class="first">"Every time my phone shows the school's number, I know it's bad news."</dd>
+        <dt>He feels respected when</dt><dd>He is treated as the expert on his son.</dd>
+      </dl>
+    </div>
+    <div class="role r-sage">
+      <span class="tag t-sage">Professional</span><h3>Ms. Lin</h3><p class="who">Malik's class teacher. Sent most of the notes home.</p>
+      <dl>
+        <dt>What she believes</dt><dd>Telling the father about every incident was the responsible thing to do.</dd>
+        <dt>What she feels</dt><dd>Caught between two colleagues; unsure who is right.</dd>
+        <dt>What she wants</dt><dd>Fridays to be calmer, and Mr. Bennett to answer again.</dd>
+        <dt>What worries her</dt><dd>That she has damaged the relationship with the family.</dd>
+        <dt>What she won't say at first</dt><dd>She has never sent a positive note home about Malik.</dd>
+        <dt>First line</dt><dd class="first">"I think my notes may have made this worse."</dd>
+        <dt>She feels respected when</dt><dd>Colleagues help her repair instead of blaming her.</dd>
+      </dl>
+    </div>
+    <div class="role r-sage">
+      <span class="tag t-sage">Professional</span><h3>Mr. Grant</h3><p class="who">Fourth-grade teacher who supervises assemblies.</p>
+      <dl>
+        <dt>What he believes</dt><dd>All children need the same rules, or the others will copy.</dd>
+        <dt>What he feels</dt><dd>Responsible for 300 children in a loud gym; embarrassed about the hallway argument.</dd>
+        <dt>What he wants</dt><dd>Order, and fairness for every child.</dd>
+        <dt>What worries him</dt><dd>That special treatment will look unfair to other families.</dd>
+        <dt>What he won't say at first</dt><dd>He finds the gym too loud himself.</dd>
+        <dt>First line</dt><dd class="first">"If I let one child hide under a desk, I'll have ten next week."</dd>
+        <dt>He feels respected when</dt><dd>His worry about fairness is taken seriously, not dismissed.</dd>
+      </dl>
+    </div>
+    <div class="role r-sage">
+      <span class="tag t-sage">Professional</span><h3>Ms. Okafor</h3><p class="who">Learning-support teacher. Has worked with Malik since first grade.</p>
+      <dl>
+        <dt>What she believes</dt><dd>Malik's response is information about what he needs, not misbehavior.</dd>
+        <dt>What she feels</dt><dd>Protective of Malik, and impatient with Mr. Grant.</dd>
+        <dt>What she wants</dt><dd>A plan for Fridays built with Malik and his father.</dd>
+        <dt>What worries her</dt><dd>That losing recess takes away the time Malik uses to calm down.</dd>
+        <dt>What she won't say at first</dt><dd>She was sharp with Mr. Grant and wants to apologize.</dd>
+        <dt>First line</dt><dd class="first">"I'm sorry about the hallway. Can we start again?"</dd>
+        <dt>She feels respected when</dt><dd>Her knowledge of Malik is used, not argued with.</dd>
+      </dl>
+    </div>
+    <div class="role r-obs">
+      <span class="tag t-sage">Observer</span><h3>Observer</h3><p class="who">You watch both conversations and report back.</p>
+      <dl>
+        <dt>Watch for</dt><dd>Moments someone felt heard, and moments someone felt dismissed. Which Love Hotel parts came up? Did anyone describe Malik by what he can do, not only by the problem? Did anyone ask Malik or his father what helps?</dd>
+        <dt>Report</dt><dd>One moment that worked, one that didn't, and one sentence the group could use in real life.</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ================= AMAL ================= -->
+<section class="page break">
+  <div class="box scenario s-gold">
+    <span class="tag t-gold">Scenario 3 · Refugee</span>
+    <h2>Amal, 10: "I want to stay with my class"</h2>
+    <p><b>Setting.</b> An elementary school, fifth grade, with a small English-learner program.</p>
+    <p><b>What happened.</b> Amal arrived from Sudan eight months ago. She speaks Arabic and is learning English. She spends recess alone. Mr. Patel, her class teacher, wants her pulled out for English all day. Ms. Haddad-Lopez, the English-learner teacher, wants her in class with support. Ms. Brooks, a colleague, says Amal "isn't ready for this grade."</p>
+    <p>Amal's mother, Mrs. Osman, works night shifts and has missed two meetings. Ms. Brooks reads this as not caring. Amal comes every day on time, with a lunch her mother packed.</p>
+    <h3 style="margin-top:10px">Your group's job</h3>
+    <ol>
+      <li>Name where love is missing, unhealthy, or complicated, for Amal, her mother, and the three teachers.</li>
+      <li>Plan Amal's school day, and how to reach her mother.</li>
+      <li>Write one thing you would say to each character.</li>
+      <li>Role-play the three professionals talking it through, then a conversation with Mrs. Osman at a time that works for her.</li>
+      <li>The observer notes what made each person feel heard.</li>
+    </ol>
+  </div>
+  <div class="fac"><b class="lbl">FACILITATOR ONLY: what a loving outcome could look like</b>
+    <ul>
+      <li>The teachers ask Amal what she wants, with an interpreter if needed, and look at what she can already do, in Arabic and in English.</li>
+      <li>The packed lunch and her daily punctuality are seen as signs of her mother's care.</li>
+      <li>The school offers a meeting at a time that fits a night-shift worker, or a phone call, with an interpreter, and asks Mrs. Osman what she hopes for Amal.</li>
+      <li>Recess gets a gentle plan: a buddy, a club, or a shared game Amal likes.</li>
+      <li>Avoid assuming what Amal has lived through. Let her and her mother share what they choose.</li>
+    </ul>
+  </div>
+  <div class="cards">
+    <div class="role r-gold">
+      <span class="tag t-gold">Child</span><h3>Amal, 10</h3><p class="who">Fifth grader. Speaks Arabic; learning English fast.</p>
+      <dl>
+        <dt>What she believes</dt><dd>She understands more English than she can say yet.</dd>
+        <dt>What she feels</dt><dd>Lonely at recess; proud when she gets an answer right.</dd>
+        <dt>What she wants</dt><dd>To stay with her class and make a friend.</dd>
+        <dt>What worries her</dt><dd>Being taken out of class and looking different.</dd>
+        <dt>What she won't say at first</dt><dd>She was a top reader in her old school.</dd>
+        <dt>First line</dt><dd class="first">"I want to stay with my class."</dd>
+        <dt>She feels loved when</dt><dd>Someone says her name right and waits for her answer.</dd>
+      </dl>
+    </div>
+    <div class="role r-gold">
+      <span class="tag t-gold">Caregiver</span><h3>Mrs. Osman</h3><p class="who">Amal's mother. Works night shifts; sleeps during the day.</p>
+      <dl>
+        <dt>What she believes</dt><dd>School is the most important thing for Amal's future.</dd>
+        <dt>What she feels</dt><dd>Embarrassed about missing meetings; unsure the school wants to hear from her.</dd>
+        <dt>What she wants</dt><dd>For Amal to learn and be happy.</dd>
+        <dt>What worries her</dt><dd>That the school thinks she doesn't care.</dd>
+        <dt>What she won't say at first</dt><dd>The meetings were at times she was asleep after work, and the letters were in English only.</dd>
+        <dt>First line</dt><dd class="first">"I am sorry I could not come. I was at work."</dd>
+        <dt>She feels respected when</dt><dd>The school meets her where she is, in a language she understands.</dd>
+      </dl>
+    </div>
+    <div class="role r-gold">
+      <span class="tag t-gold">Professional</span><h3>Mr. Patel</h3><p class="who">Amal's class teacher. Has 27 students.</p>
+      <dl>
+        <dt>What he believes</dt><dd>Full-day English will help her catch up fastest.</dd>
+        <dt>What he feels</dt><dd>Worried that he can't give her enough time in a big class.</dd>
+        <dt>What he wants</dt><dd>Amal to succeed, and some help in his room.</dd>
+        <dt>What worries him</dt><dd>That she is falling behind while he watches.</dd>
+        <dt>What he won't say at first</dt><dd>He feels he is failing her.</dd>
+        <dt>First line</dt><dd class="first">"I want what's best for her. I just can't do it alone."</dd>
+        <dt>He feels respected when</dt><dd>Colleagues offer support, not judgment.</dd>
+      </dl>
+    </div>
+    <div class="role r-gold">
+      <span class="tag t-gold">Professional</span><h3>Ms. Haddad-Lopez</h3><p class="who">English-learner teacher. Speaks Spanish and some Arabic.</p>
+      <dl>
+        <dt>What she believes</dt><dd>Amal learns English best with her classmates, with support in the room.</dd>
+        <dt>What she feels</dt><dd>Frustrated that pulling out is always the first idea.</dd>
+        <dt>What she wants</dt><dd>A plan that keeps Amal with her class most of the day.</dd>
+        <dt>What worries her</dt><dd>That Amal will be isolated even more.</dd>
+        <dt>What she won't say at first</dt><dd>She has seen Amal read well in Arabic.</dd>
+        <dt>First line</dt><dd class="first">"What if I came into your room twice a week instead?"</dd>
+        <dt>She feels respected when</dt><dd>Her expertise shapes the plan.</dd>
+      </dl>
+    </div>
+    <div class="role r-gold">
+      <span class="tag t-gold">Professional</span><h3>Ms. Brooks</h3><p class="who">Fifth-grade colleague. Has taught for 25 years.</p>
+      <dl>
+        <dt>What she believes</dt><dd>Children should be in the grade they are ready for; families should come to meetings.</dd>
+        <dt>What she feels</dt><dd>Tired, and protective of high standards.</dd>
+        <dt>What she wants</dt><dd>For every child to be ready for middle school.</dd>
+        <dt>What worries her</dt><dd>That Amal will struggle more next year.</dd>
+        <dt>What she won't say at first</dt><dd>Her own parents worked nights and missed her school events too.</dd>
+        <dt>First line</dt><dd class="first">"I've seen this before. If the parent doesn't come in, it doesn't work."</dd>
+        <dt>She feels respected when</dt><dd>Her experience is heard, even if the group disagrees.</dd>
+      </dl>
+    </div>
+    <div class="role r-obs">
+      <span class="tag t-gold">Observer</span><h3>Observer</h3><p class="who">You watch both conversations and report back.</p>
+      <dl>
+        <dt>Watch for</dt><dd>Moments someone felt heard, and moments someone felt dismissed. Which Love Hotel parts came up? Did anyone notice the mother's care (the lunch, the punctuality)? Did anyone assume something about Amal's past without asking?</dd>
+        <dt>Report</dt><dd>One moment that worked, one that didn't, and one sentence the group could use in real life.</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WANBLI ================= -->
+<section class="page break">
+  <div class="box scenario s-sky">
+    <span class="tag t-sky">Scenario 4 · Indigenous: Lakota</span>
+    <h2>Wanbli, 8: "My family needed me"</h2>
+    <p><b>Setting.</b> An elementary school, third grade. A Lakota cultural consultant reviews this scenario before the PD; if your school serves another nation, that nation's consultant guides the changes.</p>
+    <p><b>What happened.</b> Wanbli is Lakota and lives with his grandmother. Aunts, uncles, and cousins all help raise him. He missed a week of school for a relative's funeral. The office manager, Mrs. Carter, wants to send an attendance warning letter. His class teacher, Mr. Evans, wants to talk with the family first. A colleague, Ms. Stone, says family matters are "not school business."</p>
+    <p>His grandmother is wary of the school. When Mr. Evans spoke sharply about the absence at pickup, she went quiet and left.</p>
+    <h3 style="margin-top:10px">Your group's job</h3>
+    <ol>
+      <li>Name where love is missing, unhealthy, or complicated, for Wanbli, his grandmother, Mr. Evans, Mrs. Carter, and Ms. Stone.</li>
+      <li>Plan what the school does about the absence, and how Mr. Evans repairs things with the grandmother.</li>
+      <li>Write one thing you would say to each character.</li>
+      <li>Role-play the professionals talking it through, then Mr. Evans's next conversation with the grandmother.</li>
+      <li>The observer notes what made each person feel heard.</li>
+    </ol>
+    <p class="src">Background from a Lakota author: Iron Cloud Two Dogs (2023) writes that Lakota children were traditionally treated as sacred, never hit and always spoken to gently (p. 1); that people see a responsibility to be a good relative to all (p. 2); that being heard by someone fully present can be healing, and that words have a spirit, so they must be chosen carefully (p. 3). She also warns that some Lakota knowledge cannot be written down or discussed publicly (p. 4). Anything beyond this comes from the consultant, not from this packet.</p>
+  </div>
+  <div class="fac"><b class="lbl">FACILITATOR ONLY: what a loving outcome could look like</b>
+    <ul>
+      <li>Mr. Evans apologizes for speaking sharply, and chooses his words with care.</li>
+      <li>The adults recognize that Wanbli was with his family at an important time, and that his family raising him together is a strength.</li>
+      <li>The school follows its attendance rules in a way that starts with a conversation, not a warning letter, and asks how it can support Wanbli after a loss.</li>
+      <li>The grandmother is invited to say what she wants the school to know. Nobody asks her to explain or share anything she does not choose to.</li>
+    </ul>
+  </div>
+  <div class="cards">
+    <div class="role r-sky">
+      <span class="tag t-sky">Child</span><h3>Wanbli, 8</h3><p class="who">Third grader. Lives with his grandmother; close to his cousins.</p>
+      <dl>
+        <dt>What he believes</dt><dd>Being with his family that week was the right thing.</dd>
+        <dt>What he feels</dt><dd>Sad about his relative; worried he is in trouble at school.</dd>
+        <dt>What he wants</dt><dd>For his teacher to be kind to his grandmother.</dd>
+        <dt>What worries him</dt><dd>That his grandmother is upset with the school.</dd>
+        <dt>What he won't say at first</dt><dd>He missed his class and his friends.</dd>
+        <dt>First line</dt><dd class="first">"My family needed me."</dd>
+        <dt>He feels loved when</dt><dd>His teacher welcomes him back gently.</dd>
+      </dl>
+    </div>
+    <div class="role r-sky">
+      <span class="tag t-sky">Caregiver</span><h3>Wanbli's grandmother</h3><p class="who">Raises Wanbli with the help of his aunts, uncles, and cousins.</p>
+      <dl>
+        <dt>What she believes</dt><dd>Family comes together at a time of loss, and a child belongs there.</dd>
+        <dt>What she feels</dt><dd>Grieving, and hurt by how she was spoken to.</dd>
+        <dt>What she wants</dt><dd>Respect for her family, and for Wanbli to be spoken to gently.</dd>
+        <dt>What worries her</dt><dd>That the school sees her family as a problem.</dd>
+        <dt>What she won't say at first</dt><dd>She wants Wanbli to do well at school too.</dd>
+        <dt>First line</dt><dd class="first">(She may say very little at first. Let the teacher speak, then decide whether to answer.)</dd>
+        <dt>She feels respected when</dt><dd>Someone listens fully, without rushing her.</dd>
+      </dl>
+    </div>
+    <div class="role r-sky">
+      <span class="tag t-sky">Professional</span><h3>Mr. Evans</h3><p class="who">Wanbli's class teacher, second year of teaching.</p>
+      <dl>
+        <dt>What he believes</dt><dd>Wanbli's learning matters and a week is a lot to miss.</dd>
+        <dt>What he feels</dt><dd>Ashamed of how he spoke at pickup.</dd>
+        <dt>What he wants</dt><dd>To repair things with the grandmother.</dd>
+        <dt>What worries him</dt><dd>Saying the wrong thing again.</dd>
+        <dt>What he won't say at first</dt><dd>He was stressed about the office pressure on attendance.</dd>
+        <dt>First line</dt><dd class="first">"I owe Wanbli's grandmother an apology. How do I start?"</dd>
+        <dt>He feels respected when</dt><dd>Colleagues help him learn instead of shaming him.</dd>
+      </dl>
+    </div>
+    <div class="role r-sky">
+      <span class="tag t-sky">Professional</span><h3>Mrs. Carter</h3><p class="who">Office manager. Responsible for attendance reports to the district.</p>
+      <dl>
+        <dt>What she believes</dt><dd>Rules apply to everyone; the letter is just procedure.</dd>
+        <dt>What she feels</dt><dd>Pressure from the district about absence numbers.</dd>
+        <dt>What she wants</dt><dd>To follow the policy and not get in trouble.</dd>
+        <dt>What worries her</dt><dd>Being blamed if she makes an exception.</dd>
+        <dt>What she won't say at first</dt><dd>She doesn't like sending the letters either.</dd>
+        <dt>First line</dt><dd class="first">"I'm required to send it after five days. It's not personal."</dd>
+        <dt>She feels respected when</dt><dd>People work with the rules she has to follow.</dd>
+      </dl>
+    </div>
+    <div class="role r-sky">
+      <span class="tag t-sky">Professional</span><h3>Ms. Stone</h3><p class="who">Third-grade colleague.</p>
+      <dl>
+        <dt>What she believes</dt><dd>Teachers should stay out of family matters and focus on learning.</dd>
+        <dt>What she feels</dt><dd>Uncomfortable talking about grief and culture; afraid of overstepping.</dd>
+        <dt>What she wants</dt><dd>Clear boundaries between home and school.</dd>
+        <dt>What worries her</dt><dd>Getting it wrong with a family whose culture she doesn't know.</dd>
+        <dt>What she won't say at first</dt><dd>She would like to know how to support a grieving child.</dd>
+        <dt>First line</dt><dd class="first">"With respect, family matters are not school business."</dd>
+        <dt>She feels respected when</dt><dd>Her fear of overstepping is heard as care.</dd>
+      </dl>
+    </div>
+    <div class="role r-obs">
+      <span class="tag t-sky">Observer</span><h3>Observer</h3><p class="who">You watch both conversations and report back.</p>
+      <dl>
+        <dt>Watch for</dt><dd>Moments someone felt heard, and moments someone felt dismissed. Which Love Hotel parts came up? How carefully were words chosen? Did anyone listen fully, without rushing? Did anyone assume something about Lakota families instead of asking?</dd>
+        <dt>Report</dt><dd>One moment that worked, one that didn't, and one sentence the group could use in real life.</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<footer>Source: Iron Cloud Two Dogs, E. (2023). Lakota epistemology as holistic being. <i>Holistic Education Review, 3</i>(1), 1-5.</footer>
+</main>
+</body>
+</html>
