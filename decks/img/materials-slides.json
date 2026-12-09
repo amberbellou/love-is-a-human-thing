@@ -1,0 +1,769 @@
+{
+ "materials": {
+  "title": "Love Is a Human Thing – Materials kit",
+  "slides": [
+   {
+    "id": "cover",
+    "n": 1,
+    "img": "materials-01-cover.jpg",
+    "notes": "This kit is for whoever prints and sets out the materials. Each page is the material itself, as a teacher or the facilitator holds it. The day decks show the steps; this kit shows what is printed for them. Read the next slide first: it says what to print, how many copies, and what goes on the wall."
+   },
+   {
+    "id": "howto",
+    "n": 2,
+    "img": "materials-02-howto.jpg",
+    "notes": "Use this page as the print plan. The label at the top right of every page says who gets it and how many. Print the before-class pages (survey, homework, starting definition card, claim-and-evidence chart) first, because they go out at sign-up. Print card sets on card stock if you can, and cut them apart before the day."
+   },
+   {
+    "id": "checklist1",
+    "n": 3,
+    "img": "materials-03-checklist1.jpg",
+    "notes": "The materials checklist from the Design and assessment page, word for word. Tick it off the week before Day 1. Everything printed on it is in this kit, in order of first use."
+   },
+   {
+    "id": "checklist2",
+    "n": 4,
+    "img": "materials-04-checklist2.jpg",
+    "notes": "The materials checklist from the Design and assessment page, word for word. Tick it off the week before Day 1. Everything printed on it is in this kit, in order of first use."
+   },
+   {
+    "id": "div-before",
+    "n": 5,
+    "img": "materials-05-div-before.jpg",
+    "notes": "Everything in this part goes out when teachers sign up, so it is printed or emailed before Day 1."
+   },
+   {
+    "id": "survey1",
+    "n": 6,
+    "img": "materials-06-survey1.jpg",
+    "notes": "Sent at sign-up, before the homework. The answers decide the table groups, the four Day 3 scenario identities, and which cultural consultants to invite. Keep the forms private."
+   },
+   {
+    "id": "survey2",
+    "n": 7,
+    "img": "materials-07-survey2.jpg",
+    "notes": "Question 6 feeds the Day 1 room corners: add what people ask for (snacks, fidgets, a quiet spot) before Day 1."
+   },
+   {
+    "id": "homework1",
+    "n": 8,
+    "img": "materials-08-homework1.jpg",
+    "notes": "Send with the welcome survey, at least a week before Day 1. Step 0 is written on the starting definition card and step 2 on the claim-and-evidence chart, both later in this part. Burunat: only the sections listed, because others discuss sexual anatomy, sex and addiction."
+   },
+   {
+    "id": "homework2",
+    "n": 9,
+    "img": "materials-09-homework2.jpg",
+    "notes": "Page 2 of the homework handout."
+   },
+   {
+    "id": "homework3",
+    "n": 10,
+    "img": "materials-10-homework3.jpg",
+    "notes": "Page 3 of the homework handout."
+   },
+   {
+    "id": "homework4",
+    "n": 11,
+    "img": "materials-11-homework4.jpg",
+    "notes": "Page 4 of the homework handout. The film is optional: tables watch selected scenes together on Day 2."
+   },
+   {
+    "id": "bring",
+    "n": 12,
+    "img": "materials-12-bring.jpg",
+    "notes": "The last part of the homework handout. The object goes on the “Love we brought” wall on Day 1, step 3. The lines at the bottom are space for the answer to “Is love what makes us human?”"
+   },
+   {
+    "id": "startdef",
+    "n": 13,
+    "img": "materials-13-startdef.jpg",
+    "notes": "Written at home before Day 1. Teachers bring it to class. It is used again on Day 1, step 4A (placed on the love map: which kinds did it include and leave out?), on Day 4, step 14 (rewritten on a new card), and at six months (a third version)."
+   },
+   {
+    "id": "claimchart",
+    "n": 14,
+    "img": "materials-14-claimchart.jpg",
+    "notes": "Filled in at home during homework step 2. On Day 1, step 3B, each table uses these charts to agree on one strongest and one weakest claim, then adds a third column on chart paper: what the Indigenous teachings add that the science leaves out."
+   },
+   {
+    "id": "div-day1",
+    "n": 15,
+    "img": "materials-15-div-day1.jpg",
+    "notes": "Day 1 materials, in the order they are first used: the opening posters and cards, the Where am I now? card, love maps, the top-hat slips, the homework debrief, the gallery stations, and the end-of-day sheet."
+   },
+   {
+    "id": "agreements",
+    "n": 16,
+    "img": "materials-16-agreements.jpg",
+    "notes": "Read it out and post it at the start of Day 1, part A. Put a blank sheet and a marker beside it for the agreements the group adds in part B, and for the phones and tech rule the group chooses in part D. Say the limit out loud: if someone shares something that suggests a child is unsafe, you must follow your safeguarding policy. On Days 2, 3 and 4, point to it: “Are these still working? Anything to add or change?”"
+   },
+   {
+    "id": "listen",
+    "n": 17,
+    "img": "materials-17-listen.jpg",
+    "notes": "Introduce the wand and kind words or kind silence with the agreements, at the start of Day 1. Talk in fours is first used at the end of the Day 1 gallery. Leave this card on every table for all four days. Mix the fours on Day 3; keep teachers from the same school together on Day 4 for the love-gap scan."
+   },
+   {
+    "id": "grace",
+    "n": 18,
+    "img": "materials-18-grace.jpg",
+    "notes": "Part C of the opening, 5 minutes, optional. Pairs may share; anyone can pass, or write on this card for the facilitator instead. Never ask anyone to explain or give details. What is shared stays with the partner, and cards stay with the facilitator."
+   },
+   {
+    "id": "corners",
+    "n": 19,
+    "img": "materials-19-corners.jpg",
+    "notes": "Opening, Our room (20 min). Cut the five signs apart and give one to each table with its materials; each table sets up one corner and shows it to the room in one sentence. Say: “In Algerian villages, tiwizi brings the whole village together to help one family with a harvest or a house. Today the whole room builds this together.” The massagers are for use on yourself only. On Day 4 ask: “Which corner did you use, and what could a corner like this look like in your classroom?”"
+   },
+   {
+    "id": "brochures",
+    "n": 20,
+    "img": "materials-20-brochures.jpg",
+    "notes": "Print the brochures themselves (free) from these links before Day 1, and set this card beside them. Add local helplines for where the PD runs."
+   },
+   {
+    "id": "breathing",
+    "n": 21,
+    "img": "materials-21-breathing.jpg",
+    "notes": "The site names “a breathing card” for the calm corner but gives no text. This card is new, plain wording with no health claims and no source. Print it on card stock and stand it in the calm corner from Day 1."
+   },
+   {
+    "id": "goals",
+    "n": 22,
+    "img": "materials-22-goals.jpg",
+    "notes": "Post before Day 1, next to the agreements. Point to it before teachers first rate their Where am I now? card, and at every end-of-day rating. Statements 1 and 3 on the card follow Goal 1, statements 2 and 4 Goal 2, statement 5 Goals 3 and 6, and statement 6 Goals 4 and 5."
+   },
+   {
+    "id": "wherecard1",
+    "n": 23,
+    "img": "materials-23-wherecard1.jpg",
+    "notes": "Day 1, step 1A (10 min), before any input. Point to the six goals first. Teachers circle a rating and a confidence level in the first column. The facilitator collects and keeps the cards. Teachers re-rate in a new colour at the end of Days 1, 2 and 3 (looking at the goals on the wall), one last time in class on Day 4, step 14, and again at six months. Many ratings go down by the end of Day 1: say that this is expected, and a good sign. Print the back (next page) on the reverse."
+   },
+   {
+    "id": "wherecard2",
+    "n": 24,
+    "img": "materials-24-wherecard2.jpg",
+    "notes": "The back of the Where am I now? card. Teachers finish the sentence at the start of Day 1, after the first rating."
+   },
+   {
+    "id": "step1cards",
+    "n": 25,
+    "img": "materials-25-step1cards.jpg",
+    "notes": "Day 1, step 1, parts B to D. Have sticky notes in several colours, large sheets and markers on the tables. Maps stay up all four days. Talk in fours at the end of the gallery (4 min): “Which word from someone else’s map would you want in your classroom, and why?” Watch for counting words as a contest: how many words someone writes depends on their languages, not on how loving a culture is."
+   },
+   {
+    "id": "wordschart",
+    "n": 26,
+    "img": "materials-26-wordschart.jpg",
+    "notes": "Cut the three headings apart and stick them across the top of a sheet of chart paper. While teachers walk the gallery, the facilitator writes what they hear under each heading. Use the three cards at the bottom only if nobody raises these words."
+   },
+   {
+    "id": "slips",
+    "n": 27,
+    "img": "materials-27-slips.jpg",
+    "notes": "Day 1, step 2, write (12 min). Print each slip on its own colour of paper (pink, blue, green, yellow) so the top hat mixes all four kinds. Before groups draw, read the slips quickly: if one describes abuse or a child at risk, take it out without comment and follow your safeguarding policy. Anyone can opt out by stepping out or by writing about a child they know now."
+   },
+   {
+    "id": "workshop",
+    "n": 28,
+    "img": "materials-28-workshop.jpg",
+    "notes": "Day 1, step 2: read it from both sides (33 min), then share (10 min). Keep groups from guessing who wrote what. If a reading turns into blame, ask: “What might that person have been feeling?” Keep the strategies charts up: they are used again on Day 2, steps 5 and 6."
+   },
+   {
+    "id": "walld1",
+    "n": 29,
+    "img": "materials-29-walld1.jpg",
+    "notes": "Strategies that help love land: one label per group chart in step 2; the charts stay up for Day 2. Love we brought: step 3A (7 min). Each teacher puts their object, word, or practice on a sticky note on this wall, which stays up all four days. Point out how much of it was passed down by grandparents, parents, and elders."
+   },
+   {
+    "id": "claims",
+    "n": 30,
+    "img": "materials-30-claims.jpg",
+    "notes": "Day 1, step 3B (8 min). Put up the claim-and-evidence chart paper at the break. Ask: “From the homework, which claim convinced you most, and which least? What would we need to see to believe the bold one?” Watch for teachers treating Burunat as settled science: he argues more than he tests. If a teacher skipped the homework, pair them with someone who did it."
+   },
+   {
+    "id": "stationA",
+    "n": 31,
+    "img": "materials-31-stationA.jpg",
+    "notes": "Day 1, step 4A: four stations, 5 minutes each. The site gives this station’s title and source only. Print the list of kinds from the Cleveland Clinic page (link above) and set it beside this poster. Steer romantic types (eros, passion) away from classroom examples."
+   },
+   {
+    "id": "stationB",
+    "n": 32,
+    "img": "materials-32-stationB.jpg",
+    "notes": "Day 1, step 4A. Sternberg proposes three components, intimacy, passion, and decision/commitment (p. 119), and combining them gives eight kinds, from nonlove (none of the three) and liking to consummate love (p. 123)."
+   },
+   {
+    "id": "stationC",
+    "n": 33,
+    "img": "materials-33-stationC.jpg",
+    "notes": "Day 1, step 4A. The site gives this station’s title and source only. Print the sections on Plato, Aristotle, and agape from the Matthias article (link above; it is also an optional homework reading) and set them beside this poster."
+   },
+   {
+    "id": "stationD",
+    "n": 34,
+    "img": "materials-34-stationD.jpg",
+    "notes": "Day 1, step 4A. The site gives this station’s title and source; the quote and the note about communities adapting the teachings come from the Day 1 slides. Print the Seven Teachings page (link above; it is also homework step 3) and set it beside this poster."
+   },
+   {
+    "id": "fourloves",
+    "n": 35,
+    "img": "materials-35-fourloves.jpg",
+    "notes": "Day 1, step 4B (22 min). Say: “Most songs and films say romance is the biggest love there is. Let’s test that.” Round 1 uses the first two cards, Round 2 the last two plus the land and relatives cards. Deep romantic love exists too: the point is that romance is not automatically the deepest kind."
+   },
+   {
+    "id": "depth",
+    "n": 36,
+    "img": "materials-36-depth.jpg",
+    "notes": "Day 1, step 4B. Round 1 (6 min), Round 2 (8 min), Round 3 (4 min). Afterwards share the research: when 92 university students rated 20 kinds of love, maternal love, parental love, friendship, and sisterly love were rated better examples of love than romantic love, and infatuation and puppy love came last (Fehr & Russell, 1991, pp. 427-428)."
+   },
+   {
+    "id": "land1",
+    "n": 37,
+    "img": "materials-37-land1.jpg",
+    "notes": "Day 1, step 4B, Round 2. Recall the homework videos and article (Chipko and the olive trees) and read this card together. The olive-tree card touches the Israeli-Palestinian conflict, which some teachers may feel strongly about: keep the focus on love for land, trees, and ancestors. Teachers from these places tell it in their own words first. The Met audio guide (English or Spanish): metmuseum.org/perspectives/weaving-together-generations"
+   },
+   {
+    "id": "land2",
+    "n": 38,
+    "img": "materials-38-land2.jpg",
+    "notes": "Day 1, step 4B, Round 2, if time. The Standing Rock video shows graphic footage after about 6:00 (a security dog and injured protesters): stop at 4:30. LaDonna Brave Bull Allard died in 2021; some communities have protocols about showing people who have died, so mention it before playing."
+   },
+   {
+    "id": "relatives",
+    "n": 39,
+    "img": "materials-39-relatives.jpg",
+    "notes": "Day 1, step 4B, Round 2, read with the land card. In Round 3, name the people each land and relatives card comes from, and say how you would ask before sharing that teaching with children. Name the people each time, and don’t present them as what all Indigenous peoples believe."
+   },
+   {
+    "id": "ancientbody",
+    "n": 40,
+    "img": "materials-40-ancientbody.jpg",
+    "notes": "Day 1, step 4C (3 min). Ask: “If you read the optional homework summary, what did you guess?” Then teachers go back to their love maps (5 min) and add, in a new colour, every kind and stage they didn’t have this morning."
+   },
+   {
+    "id": "mypeople",
+    "n": 41,
+    "img": "materials-41-mypeople.jpg",
+    "notes": "Day 1, end of step 4. Tears are welcome; keep tissues on the tables. Someone who has died, or whom you no longer see, can be on the list, and anyone can choose a lighter pair to talk about. Listeners answer with kind words or a kind silence."
+   },
+   {
+    "id": "endday",
+    "n": 42,
+    "img": "materials-42-endday.jpg",
+    "notes": "End of Days 1, 2 and 3 (10 min each). The site does not say where the one line is written; this sheet keeps all three days together so teachers can see their own change. Keep sticky notes by the door."
+   },
+   {
+    "id": "div-day2",
+    "n": 43,
+    "img": "materials-43-div-day2.jpg",
+    "notes": "Day 2 materials: the four love scenes and the body outline, the film cards and love tracker, the near-miss cards, Lina’s Saturday, the school cards, the harder cases, the adoption cards, the Rania note, the love story card, and the end-of-day slips."
+   },
+   {
+    "id": "scenes",
+    "n": 44,
+    "img": "materials-44-scenes.jpg",
+    "notes": "Day 2 opening (25 min). Warn before you press play: Up implies a pregnancy loss and shows the wife’s death; in Lilo & Stitch the sisters may be separated by child services; Bao has a startling moment when the mother eats the dumpling, which turns out to be a dream about letting a child go. Tissues on tables. Then compare in fours (6 min): where did the four loves feel the same in your body, and where different? What is the same underneath all four?"
+   },
+   {
+    "id": "bodyoutline",
+    "n": 45,
+    "img": "materials-45-bodyoutline.jpg",
+    "notes": "First used at the Day 2 opening, with coloured pencils. Teachers keep it all week and add to it. On Day 4, step 13B, card 2: “Take out your body outline from Day 2. Look at everything you marked this week: the film, the people you love, the hotel, being thanked. Where does love live in your body?” In the Day 4 closing circle, listeners add where they feel being seen, one last time."
+   },
+   {
+    "id": "films",
+    "n": 46,
+    "img": "materials-46-films.jpg",
+    "notes": "Day 2, step 5 (60 min). Each table chooses one film and watches selected scenes together (about 30 minutes, on a laptop with sound). Check that you have a licence to screen clips. Moana (2016) and Coco (2017) work as extra choices. Hachi shows a death and a long grief: give a content warning, and link it back to Day 1’s “all our relatives” card."
+   },
+   {
+    "id": "tracker",
+    "n": 47,
+    "img": "materials-47-tracker.jpg",
+    "notes": "Day 2, step 5, while watching (30 min). Hand out before the clips start and point to the first row as a model. Print a second copy on the back for more relationships. After watching (25 min), tables describe the love in each relationship in their own words, then workshop two or three: what could each character have done differently? Use the “Strategies that help love land” chart from Day 1."
+   },
+   {
+    "id": "walld2",
+    "n": 48,
+    "img": "materials-48-walld2.jpg",
+    "notes": "Day 2, step 6. Stick each label at the top of a sheet of chart paper. Build the two lists as each table shares for 3 minutes. In step 7C, tables post their best Rania rewrite next to these lists."
+   },
+   {
+    "id": "nearmiss",
+    "n": 49,
+    "img": "materials-49-nearmiss.jpg",
+    "notes": "Day 2, step 6, 5 minutes each. Answers for the facilitator: Gothel keeps Rapunzel to herself; Miss Honey helps Matilda grow and choose. Pleasing gives up yourself, and sometimes other people, to be approved of. Love keeps your own boundaries and other people’s. Turning Red includes jokes about puberty and a first period: choose the clip with care, or read the card instead."
+   },
+   {
+    "id": "lina",
+    "n": 50,
+    "img": "materials-50-lina.jpg",
+    "notes": "Day 2, step 7A (10 min). Facilitator only, do not print on the sheet: most groups find the breakfast and the cookies first. The hardest to spot are the mother going to work, Lina playing quietly, and Lina asking for time alone."
+   },
+   {
+    "id": "school1",
+    "n": 51,
+    "img": "materials-51-school1.jpg",
+    "notes": "Day 2, step 7B (15 min). Each table takes three cards. The shouting father may be scared and loving, and the shouting still hurts his daughter; both can be true."
+   },
+   {
+    "id": "school2",
+    "n": 52,
+    "img": "materials-52-school2.jpg",
+    "notes": "Day 2, step 7B (15 min). Each table takes three cards. Hana’s “quiet minute” echoes Lina asking for time alone."
+   },
+   {
+    "id": "school3",
+    "n": 53,
+    "img": "materials-53-school3.jpg",
+    "notes": "Day 2, step 7B (15 min). Each table takes three cards. For the hug card, ask: can Zara love her aunt and still say no? England’s guidance says children should learn “That each person’s body belongs to them” (Department for Education, 2025, p. 10). For the prayer card: some guardians show love by praying for a child, and teachers can recognise and respect this."
+   },
+   {
+    "id": "harder1",
+    "n": 54,
+    "img": "materials-54-harder1.jpg",
+    "notes": "Day 2, step 7B, after the school cards. Lead-in for Pair 1: a Queensland mother described the women at the pool as “…lionesses, like seven or eight women ready to pounce if something happened to their cubs” (Lohoar et al., 2014, p. 6). Ask: “Who was right about what they saw, and why?”"
+   },
+   {
+    "id": "harder2",
+    "n": 55,
+    "img": "materials-55-harder2.jpg",
+    "notes": "Every table gets the test case. Ask: “Which is furthest from how love was shown in your family, and how is it still love?”"
+   },
+   {
+    "id": "adoption",
+    "n": 56,
+    "img": "materials-56-adoption.jpg",
+    "notes": "Day 2, step 7B, love that lets go (5 min, whole group). Before you start, offer the same opt-out as the top hats: anyone can step out or just listen. Adoptees, birth parents, adoptive parents, and foster carers may be in the room. Never ask anyone to share their own adoption story."
+   },
+   {
+    "id": "lovediff",
+    "n": 57,
+    "img": "materials-57-lovediff.jpg",
+    "notes": "Day 2, step 7B. Keep this card on the tables while they discuss the adoption card, for tables to come back to."
+   },
+   {
+    "id": "adoptchoice",
+    "n": 58,
+    "img": "materials-58-adoptchoice.jpg",
+    "notes": "Day 2, step 7B. Say: “This is about a parent who chose to place a child because she loved him. Many families never got that choice.” Talk in fours after the adoption case (3 min): “What did this case add to your idea of love? Anyone may pass.”"
+   },
+   {
+    "id": "rania",
+    "n": 59,
+    "img": "materials-59-rania.jpg",
+    "notes": "Day 2, step 7C (20 min). Tables post their best rewrite next to the healthy and unhealthy love lists from step 6. Show a model only after tables try: “she is cared for by a whole family; her grandmother collects her every day and speaks to her in the family’s language; her parents’ work hours make daytime meetings hard, so the school could offer another time or a call.” The note is invented; it echoes a pattern Lohoar et al. (2014) describe (p. 10)."
+   },
+   {
+    "id": "lenses",
+    "n": 60,
+    "img": "materials-60-lenses.jpg",
+    "notes": "Day 2, step 7C, after the Rania note. Say: “A loving perspective doesn’t mean pretending everything is fine. It means looking for the love first, asking before judging, and describing people by what they bring, not only by what they lack.” If a real phrase suggests a child is unsafe, follow your safeguarding policy."
+   },
+   {
+    "id": "lovestory",
+    "n": 61,
+    "img": "materials-61-lovestory.jpg",
+    "notes": "Day 2, step 7b (15 min). Listen (5 min): play the official video once (about 4 minutes 45). Do not hand out printed lyrics; prepare your own translation of the words. Write alone (4 min), pairs (4 min), room (2 min): “What makes love priceless?” Retelling with love never means calling harm beautiful: an unhealthy or unsafe relationship is not a healthy conflict."
+   },
+   {
+    "id": "studentslips",
+    "n": 62,
+    "img": "materials-62-studentslips.jpg",
+    "notes": "Day 2, step 8 (5 min). Collect the slips in the second top hat. Before Day 3, read them and remove anything that could identify a child or is worded disrespectfully. Teachers draw them on Day 3, step 9B."
+   },
+   {
+    "id": "beforeday3",
+    "n": 63,
+    "img": "materials-63-beforeday3.jpg",
+    "notes": "Hand out at the end of Day 2, after the end-of-day sheet. Teachers bring it back and use the second moment on Day 4, step 15A: “Add the moment you noticed after Day 2, when a child did not seem to feel loved.”"
+   },
+   {
+    "id": "div-day3",
+    "n": 64,
+    "img": "materials-64-div-day3.jpg",
+    "notes": "Day 3 materials: the Heart Hotel poster, drawing and cards, the analogy cards, the flight and song card, the loving-feedback card, the three-circles cards, and the scenario packet with every role card."
+   },
+   {
+    "id": "hotel4",
+    "n": 65,
+    "img": "materials-65-hotel4.jpg",
+    "notes": "Day 3, step 9 introduction. Put it up next to the hotel drawing. Say: “Fill in a hotel for yourself first. Then one for the student you drew. Then we’ll build one as a group, make our own analogies, like a rose or a geode, and end with a poster for a whole class.”"
+   },
+   {
+    "id": "hoteldraw",
+    "n": 66,
+    "img": "materials-66-hoteldraw.jpg",
+    "notes": "Put a large print of this drawing on the wall before Day 3 starts. It stays up all day, and stays in view whenever teachers map the hotel to love."
+   },
+   {
+    "id": "hotelA",
+    "n": 67,
+    "img": "materials-67-hotelA.jpg",
+    "notes": "Day 3, step 9A (15 min). Each teacher fills in the four parts for themselves. Watch for teachers writing what they think they should want instead of what they do want: the card is theirs."
+   },
+   {
+    "id": "hotelB",
+    "n": 68,
+    "img": "materials-68-hotelB.jpg",
+    "notes": "Day 3, step 9B (10 min). Each teacher draws a mystery student from the second top hat (the slips from Day 2, step 8): a child someone in this room really taught. The same child goes onto the class poster in step 9F. Watch for guessing from one label."
+   },
+   {
+    "id": "hotelgroup",
+    "n": 69,
+    "img": "materials-69-hotelgroup.jpg",
+    "notes": "Day 3, step 9, parts C, D and F (part E, the analogies, comes between D and F). Chart paper for the group hotels; large poster paper for the class posters. Posters go up for a short gallery walk and stay up over the break."
+   },
+   {
+    "id": "analogy",
+    "n": 70,
+    "img": "materials-70-analogy.jpg",
+    "notes": "Day 3, step 9E (25 min). Show only these two examples. If someone is stuck, use the facilitator notes on the next page."
+   },
+   {
+    "id": "analogyfac",
+    "n": 71,
+    "img": "materials-71-analogyfac.jpg",
+    "notes": "Keep this page with you during step 9E. Never put it on a table or the board."
+   },
+   {
+    "id": "bones",
+    "n": 72,
+    "img": "materials-72-bones.jpg",
+    "notes": "Day 3, step 9E, last 5 minutes. Put this label above a sheet of chart paper near the hotel drawing. Each group writes one bone on it."
+   },
+   {
+    "id": "flightsong",
+    "n": 73,
+    "img": "materials-73-flightsong.jpg",
+    "notes": "Day 3, step 9b (15 min). Show the flight first (1 min), then play the official video once (about 4 minutes). Do not hand out printed lyrics; prepare your own translation. Tables (6 min) answer the three questions; room (3 min): two or three tables share where they landed and where they disagreed. There is no single right answer."
+   },
+   {
+    "id": "lovingfb",
+    "n": 74,
+    "img": "materials-74-lovingfb.jpg",
+    "notes": "First used in Day 3, step 10 (offer and receive). Leave it on the tables: it is used again in the scenario debriefs (step 11) and the Day 4 plan feedback (step 16), and in the talk in fours."
+   },
+   {
+    "id": "offer",
+    "n": 75,
+    "img": "materials-75-offer.jpg",
+    "notes": "Day 3, step 10, Circle 1 (15 min). Play the short video (2:50) first; the animation shows a couple in bed (nothing explicit), so mention it before playing. Talk in fours (3 min): “When has feedback from a colleague felt like care, and when did it feel like an attack?” Then pairs from the four do the round with the loving-feedback card."
+   },
+   {
+    "id": "circle2",
+    "n": 76,
+    "img": "materials-76-circle2.jpg",
+    "notes": "Day 3, step 10, Circle 2 (17 min), then the henna near-miss (5 min). The site gives a summary of Parker’s vignettes; print the article from the link if you have the right to copy it, or read this summary. Henna answer: A asks the child and her family to change; B changes the room. It is a true story from Amber’s own childhood (she had Teacher A); share that only if Amber is the facilitator or has agreed."
+   },
+   {
+    "id": "grab",
+    "n": 77,
+    "img": "materials-77-grab.jpg",
+    "notes": "Day 3, step 10, Circle 3 (13 min). His own words for the two stances are “ecstasy” and “vertigo”; “grabbing” is this PD’s word. He writes about love between partners, and we apply it to teachers and families. Watch for judging caregivers who show love differently: return to the “Love we brought” wall and the Dakota Grandfather’s words about showing love."
+   },
+   {
+    "id": "packet1",
+    "n": 78,
+    "img": "materials-78-packet1.jpg",
+    "notes": "Day 3, step 11 (60 min). Each group gets both front pages, its scenario page, and its role cards cut apart. The Facilitator only boxes are on separate pages at the end of this part: do not hand them out."
+   },
+   {
+    "id": "packet2",
+    "n": 79,
+    "img": "materials-79-packet2.jpg",
+    "notes": "Read the rules aloud before groups start."
+   },
+   {
+    "id": "scentask",
+    "n": 80,
+    "img": "materials-80-scentask.jpg",
+    "notes": "Day 3, step 11. Watch for: the identity is never the problem; the adults’ responses are. No imitating accents, disabilities, or ceremonies in role-play."
+   },
+   {
+    "id": "sofia",
+    "n": 81,
+    "img": "materials-81-sofia.jpg",
+    "notes": "Day 3, step 11. Give this page and its role cards to one group, with a disability cultural consultant (for example a disabled adult or disability advocate) sitting with them. The Facilitator only box for this scenario is on a separate page at the end of this part."
+   },
+   {
+    "id": "sofiaroles1",
+    "n": 82,
+    "img": "materials-82-sofiaroles1.jpg",
+    "notes": "Cut the cards apart, one per person. Each person reads only their own card at first, then the whole group reads the scenario page together. If someone voices the child, they speak as the child would think and feel, gently, without acting it out."
+   },
+   {
+    "id": "sofiaroles2",
+    "n": 83,
+    "img": "materials-83-sofiaroles2.jpg",
+    "notes": "Cut the cards apart, one per person. Each person reads only their own card at first, then the whole group reads the scenario page together. If someone voices the child, they speak as the child would think and feel, gently, without acting it out."
+   },
+   {
+    "id": "malik",
+    "n": 84,
+    "img": "materials-84-malik.jpg",
+    "notes": "Day 3, step 11. Give this page and its role cards to one group, with a neurodivergent cultural consultant (for example an autistic adult) sitting with them. The Facilitator only box for this scenario is on a separate page at the end of this part."
+   },
+   {
+    "id": "malikroles1",
+    "n": 85,
+    "img": "materials-85-malikroles1.jpg",
+    "notes": "Cut the cards apart, one per person. Each person reads only their own card at first, then the whole group reads the scenario page together. If someone voices the child, they speak as the child would think and feel, gently, without acting it out."
+   },
+   {
+    "id": "malikroles2",
+    "n": 86,
+    "img": "materials-86-malikroles2.jpg",
+    "notes": "Cut the cards apart, one per person. Each person reads only their own card at first, then the whole group reads the scenario page together. If someone voices the child, they speak as the child would think and feel, gently, without acting it out."
+   },
+   {
+    "id": "amal",
+    "n": 87,
+    "img": "materials-87-amal.jpg",
+    "notes": "Day 3, step 11. Give this page and its role cards to one group, with a cultural consultant from a local refugee community sitting with them. The Facilitator only box for this scenario is on a separate page at the end of this part."
+   },
+   {
+    "id": "amalroles1",
+    "n": 88,
+    "img": "materials-88-amalroles1.jpg",
+    "notes": "Cut the cards apart, one per person. Each person reads only their own card at first, then the whole group reads the scenario page together. If someone voices the child, they speak as the child would think and feel, gently, without acting it out."
+   },
+   {
+    "id": "amalroles2",
+    "n": 89,
+    "img": "materials-89-amalroles2.jpg",
+    "notes": "Cut the cards apart, one per person. Each person reads only their own card at first, then the whole group reads the scenario page together. If someone voices the child, they speak as the child would think and feel, gently, without acting it out."
+   },
+   {
+    "id": "wanbli",
+    "n": 90,
+    "img": "materials-90-wanbli.jpg",
+    "notes": "Day 3, step 11. Give this page and its role cards to one group, with a Lakota cultural consultant, or one from the local nation that replaces this scenario sitting with them. The Facilitator only box for this scenario is on a separate page at the end of this part."
+   },
+   {
+    "id": "wanbliroles1",
+    "n": 91,
+    "img": "materials-91-wanbliroles1.jpg",
+    "notes": "Cut the cards apart, one per person. Each person reads only their own card at first, then the whole group reads the scenario page together. If someone voices the child, they speak as the child would think and feel, gently, without acting it out."
+   },
+   {
+    "id": "wanbliroles2",
+    "n": 92,
+    "img": "materials-92-wanbliroles2.jpg",
+    "notes": "Cut the cards apart, one per person. Each person reads only their own card at first, then the whole group reads the scenario page together. If someone voices the child, they speak as the child would think and feel, gently, without acting it out."
+   },
+   {
+    "id": "scenfac1",
+    "n": 93,
+    "img": "materials-93-scenfac1.jpg",
+    "notes": "Keep these with you. Share them only after groups have tried their own solutions, if at all."
+   },
+   {
+    "id": "scenfac2",
+    "n": 94,
+    "img": "materials-94-scenfac2.jpg",
+    "notes": "Keep these with you. Share them only after groups have tried their own solutions, if at all."
+   },
+   {
+    "id": "div-day4",
+    "n": 95,
+    "img": "materials-95-div-day4.jpg",
+    "notes": "Day 4 materials: the last-cloth game, the framing guide and reading cards for step 12, the self-love and feeling-love cards for step 13, the definition card, the love gap sheet and strategy menu, the plan sheet, and the closing circle."
+   },
+   {
+    "id": "cloth",
+    "n": 96,
+    "img": "materials-96-cloth.jpg",
+    "notes": "Day 4 opening game (20 min: setup 2, play 8, debrief 10). Setup: tape a line on the floor; everyone stands in one queue facing it; hand out scarves at random, one fewer than there are people, so one person in the middle starts empty-handed. Do not say who. Say: “Here are the rules. I won’t tell you how to win. You have about ten minutes.” Facilitator only: the game is always winnable, but only if the group saves the lifeline until the empty-handed person reaches the front. Don’t rescue them: a loss makes the best debrief. Anyone can play seated, or be an observer."
+   },
+   {
+    "id": "clothdebrief",
+    "n": 97,
+    "img": "materials-97-clothdebrief.jpg",
+    "notes": "Debrief (10 min). Anyone who played seated or observed reports first: who checked on whom."
+   },
+   {
+    "id": "framing1",
+    "n": 98,
+    "img": "materials-98-framing1.jpg",
+    "notes": "Read both pages before teaching step 12. Say the content warning out loud before the PBS video."
+   },
+   {
+    "id": "framing2",
+    "n": 99,
+    "img": "materials-99-framing2.jpg",
+    "notes": "Strong reactions can flood the body before people can think: support people rather than judge them."
+   },
+   {
+    "id": "schools",
+    "n": 100,
+    "img": "materials-100-schools.jpg",
+    "notes": "Day 4, step 12A (12 min). Say the content warning first (framing guide). While they watch, ask teachers to note every act of love they see, and who is protecting whom. Ask: “Where is the love in this courage? Who is it for?”"
+   },
+   {
+    "id": "fathers",
+    "n": 101,
+    "img": "materials-101-fathers.jpg",
+    "notes": "Day 4, step 12B (15 min for all the B readings). Mia Khan’s story is from 2019, when girls could attend school and the barriers were distance, safety, and money. Say the date out loud, and do not present it as defying the Taliban. Khorma’s words: “Being able to read and write is like having light in the darkness” (VOA, 2019). Ask: what does the light do in her analogy? Where might it break down?"
+   },
+   {
+    "id": "indiadarby",
+    "n": 102,
+    "img": "materials-102-indiadarby.jpg",
+    "notes": "Read together after the two Afghan stories. Keep the India card about systems (toilets, information, stigma), not about Indian families. For Darby, also ask what it says that a principal needed a second job to meet his students’ needs, and keep the talk on love, not on praising overwork."
+   },
+   {
+    "id": "miniproblem",
+    "n": 103,
+    "img": "materials-103-miniproblem.jpg",
+    "notes": "Day 4, step 12C (18 min). Say: “One case is a ban. The other is a missing toilet and a silence. What is the love problem underneath both?” Watch for pity, “we are lucky” talk, or blaming a whole people or religion. Periods can start as early as eight, and the average age is twelve (Department for Education, 2025, p. 25), so this is primary school too."
+   },
+   {
+    "id": "jigsaw",
+    "n": 104,
+    "img": "materials-104-jigsaw.jpg",
+    "notes": "Day 4, step 13A. Half the room reads Peroff, half reads The Social Emotional Teacher; two pairs, one from each reading, join into a four and teach each other. The site gives these summaries; print the two articles from the links if you have the right to copy them. Why it matters for teachers too: a 2022 review links warm teacher-student relationships with more teacher enthusiasm and, in several studies, less emotional exhaustion (Cui, 2022). Watch for self-love turning into “just be positive.”"
+   },
+   {
+    "id": "feeling1",
+    "n": 105,
+    "img": "materials-105-feeling1.jpg",
+    "notes": "Day 4, step 13B (25 min for all four cards). The jigsaw was about teaching love. Part B is about how love is felt, by children and by us. Teachers need their body outlines from Day 2."
+   },
+   {
+    "id": "feeling2",
+    "n": 106,
+    "img": "materials-106-feeling2.jpg",
+    "notes": "Card 4 can touch recent losses. Offer the calm corner, and let anyone write about a child they know instead of themselves. In card 3, the “child” is a role: nobody plays out their own story."
+   },
+   {
+    "id": "opposite",
+    "n": 107,
+    "img": "materials-107-opposite.jpg",
+    "notes": "Day 4, step 13C, card 1 (6 min). Each pair gets the three pairs of cards. Keep the diet card about health, not weight, and let anyone swap it. Self-love that only ever means “treat yourself” can slide into selfishness; self-love that only ever means “push harder” can slide into self-punishment. The cards are Amber’s design."
+   },
+   {
+    "id": "voice",
+    "n": 108,
+    "img": "materials-108-voice.jpg",
+    "notes": "Day 4, step 13C, cards 2 and 3 (11 min)."
+   },
+   {
+    "id": "sick",
+    "n": 109,
+    "img": "materials-109-sick.jpg",
+    "notes": "Day 4, step 13C, card 4 (8 min). Each table takes one card. Health is private: nobody shares their own diagnosis or a colleague’s; work from the cards. If a nurse or counselor is at the table, they share how this works in school, without naming any child. The health scenarios are Amber’s design."
+   },
+   {
+    "id": "lovebody",
+    "n": 110,
+    "img": "materials-110-lovebody.jpg",
+    "notes": "Day 4, step 13C, card 5 (5 min). Diet and body talk can hurt someone with an eating disorder; anyone can swap this card."
+   },
+   {
+    "id": "finaldef",
+    "n": 111,
+    "img": "materials-111-finaldef.jpg",
+    "notes": "Day 4, step 14 (15 min). First, teachers re-rate their Where am I now? card one last time in class (the “Day 4 step 14” column) and look at their love map from Day 1, in both colours. Then they write these two cards. Collect both cards. Score the definition with the rubric on the next page."
+   },
+   {
+    "id": "rubric",
+    "n": 112,
+    "img": "materials-112-rubric.jpg",
+    "notes": "From the assessment plan. Not for participants."
+   },
+   {
+    "id": "gapsheet1",
+    "n": 113,
+    "img": "materials-113-gapsheet1.jpg",
+    "notes": "Day 4, step 15A (8 min, alone). Say: “This morning we asked who is left out in Afghanistan. Now we ask it about our own school. Where, and for whom, might love be missing, unhealthy, or not recognised?” Keep teachers from the same school together."
+   },
+   {
+    "id": "gapsheet2",
+    "n": 114,
+    "img": "materials-114-gapsheet2.jpg",
+    "notes": "The back of the love gap sheet. Teachers bring the “Before Day 3” slip from Day 2. In step 15B each pair picks one gap from these sheets and names its kind; the idea they star in step 15C goes into the plan in step 16."
+   },
+   {
+    "id": "gapkind",
+    "n": 115,
+    "img": "materials-115-gapkind.jpg",
+    "notes": "Day 4, step 15B (10 min, pairs, same school where possible). Watch for gaps blamed on a family or a community (“those parents don’t care”): ask the pair to look again with a loving perspective. Keep gaps to what the school can change. If a gap involves a named colleague or a safeguarding concern, it goes to the right person, not the wall."
+   },
+   {
+    "id": "menu1",
+    "n": 116,
+    "img": "materials-116-menu1.jpg",
+    "notes": "Day 4, step 15C (12 min)."
+   },
+   {
+    "id": "menu2",
+    "n": 117,
+    "img": "materials-117-menu2.jpg",
+    "notes": "Page 2 of the strategy menu."
+   },
+   {
+    "id": "gapwall",
+    "n": 118,
+    "img": "materials-118-gapwall.jpg",
+    "notes": "Day 4, step 15D (5 min). If a gap involves a named colleague or a safeguarding concern, it goes to the right person, not the wall."
+   },
+   {
+    "id": "plan1",
+    "n": 119,
+    "img": "materials-119-plan1.jpg",
+    "notes": "Day 4, step 16, plan alone (15 min). Say: “Take what you learned and make it yours. What will love look like in your classroom over the next six months?” If you are not a classroom teacher, plan for your role: a principal plans a school-wide move, a counselor a move for feelings, a nurse a move for health, a paraprofessional a move with the children they support. Name each plan after its author (“Jamal’s morning check-in”) and refer back to it by name at the check-ins."
+   },
+   {
+    "id": "plan2",
+    "n": 120,
+    "img": "materials-120-plan2.jpg",
+    "notes": "Everyone keeps a copy and hands one in. Teachers bring their copy to every check-in."
+   },
+   {
+    "id": "planfeedback",
+    "n": 121,
+    "img": "materials-121-planfeedback.jpg",
+    "notes": "Day 4, step 16, feedback in groups of four (30 min). Watch for plans that copy a PD activity unchanged. Ask: “What about your children, your families, and your school made you design it this way?”"
+   },
+   {
+    "id": "closing",
+    "n": 122,
+    "img": "materials-122-closing.jpg",
+    "notes": "End of Day 4 (15 min). Say: “This is the last day together; the next meeting is your first check-in. Bring your plan, and bring what you notice.”"
+   },
+   {
+    "id": "div-after",
+    "n": 123,
+    "img": "materials-123-div-after.jpg",
+    "notes": "Teachers take these home at the end of Day 4. The six-month record is used at the near-transfer check-in."
+   },
+   {
+    "id": "twoweeks",
+    "n": 124,
+    "img": "materials-124-twoweeks.jpg",
+    "notes": "Hand out at the end of Day 4. Teachers tick each circle when they have made the move."
+   },
+   {
+    "id": "support",
+    "n": 125,
+    "img": "materials-125-support.jpg",
+    "notes": "Hand out with the first-two-weeks card at the end of Day 4. Agree the check-in dates before teachers leave."
+   },
+   {
+    "id": "checkin1",
+    "n": 126,
+    "img": "materials-126-checkin1.jpg",
+    "notes": "Used at the six-month near-transfer check-in. This check-in does not only test what teachers can do alone; it also looks at how well the PD prepared them to keep learning (Bransford & Schwartz, 1999, p. 68). Also bring the teacher’s Where am I now? card for the six-month column."
+   },
+   {
+    "id": "checkin2",
+    "n": 127,
+    "img": "materials-127-checkin2.jpg",
+    "notes": "The facilitator brings the new case: a child, family, or colleague situation teachers have not seen, but like the ones they practised in the PD. No case is written yet, so this kit does not include one. We look at the questions teachers asked, the resources they chose, and how their plan changed, not only their first answer (Bransford & Schwartz, 1999, pp. 69, 91)."
+   }
+  ]
+ }
+}
