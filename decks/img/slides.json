@@ -131,7 +131,7 @@
     "id": "cover",
     "n": 1,
     "img": "day1-01-cover.jpg",
-    "notes": "Welcome everyone as they arrive. Have the Where am I now? cards, sticky notes in several colours, large sheets for love maps, markers, and two black top hats ready on the tables. Day 1 runs about 4 hours 30 minutes with one break."
+    "notes": "Welcome everyone as they arrive. Have the Where am I now? cards, sticky notes in several colours, large sheets for love maps, markers, and two black top hats ready on the tables. Day 1 runs about 4 hours 30 minutes with one break.\n\nWHO IS IN THE ROOM: teachers and school teams, including the principal, counselors, the nurse and paraprofessionals. Adults who see children every day but rarely get this kind of training can come too: bus drivers, custodial staff, lunch staff, front desk staff and after-school staff. As Ben, a school counseling intern, put it, “they see students every day and they don’t necessarily receive the trainings on this sort of thing” (Ben, school counseling intern, interview with A. Bellou)."
    },
    {
     "id": "frame",
@@ -146,231 +146,243 @@
     "notes": "About 4 hours 30 minutes with one break. Times are a guide. Point out that the four days build on each other: Day 1 what is love, Day 2 where do we see love, Day 3 building loving spaces, Day 4 love left out, teaching love, and your own plan."
    },
    {
-    "id": "agree",
+    "id": "colearn",
     "n": 4,
-    "img": "day1-04-agree.jpg",
+    "img": "day1-04-colearn.jpg",
+    "notes": "DO: Open Day 1 with this slide, before the agreements (2 min). Read both cards aloud, then move to the agreements. This slide goes with the agreement “Learn and teach” on the next slide.\n\nSAY: “I don’t come with the answer to what love is. Over four days we will try things out, see what makes us feel more loved, and work it out together. I will learn from you too.”\n\nBen, a school counseling intern, said a trainer who arrives with “I know what love is and I know how you need to show love” would make him roll his eyes. He would take the PD more seriously from a facilitator “taking more of, like, a co-learning stance”.\n\nWATCH FOR: Keep to it for all four days. Ask the room before giving your own answer, and say so when a teacher teaches you something.\n\nSOURCE: (Ben, school counseling intern, interview with A. Bellou)."
+   },
+   {
+    "id": "agree",
+    "n": 5,
+    "img": "day1-05-agree.jpg",
     "notes": "A. STARTING AGREEMENTS (5 min). Read them out and post them on the wall. For \"learn and teach\": in te ao Māori, ako means to learn and teach, so \"the teacher can become the learner and the learner the teacher\" (Jenkins & Harte, 2011, p. 23).\nSAY: “A loving space doesn’t need many rules. It needs a few that everyone chose and everyone keeps. Let’s build ours.”\nSAY ALSO: “One limit on what stays in the room: if someone shares something that suggests a child is unsafe, I have to follow our safeguarding policy.”\nWHY THIS WORKS: T-543 itself opened by building class community and discussion norms in small groups (Grotzer, 2026, Week 1 slides, p. 2), and a good discussion honours the diversity of participants, their contributions, and their ways of taking part (p. 9). Group work needs norms and structures that let people work together (Barron & Darling-Hammond, 2008, excerpt p. 11)."
    },
    {
     "id": "listen",
-    "n": 5,
-    "img": "day1-05-listen.jpg",
+    "n": 6,
+    "img": "day1-06-listen.jpg",
     "notes": "SAY: \"Two ways we listen for four days. Whoever is speaking holds the pink wand and points it at the next raised hand, so you choose who answers you. And when someone shares something hard, we answer with kind words, or with a kind silence.\"\n\nDO: Model both yourself all four days, and name it when the group does it well. Keep tissues on every table and in the calm corner.\n\nWHY: The first priority of this PD is that teachers feel loved and feel they built the space together. The wand hands each speaker control of their moment and softens feedback. Both routines are Amber's design."
    },
    {
     "id": "ourrules",
-    "n": 6,
-    "img": "day1-06-ourrules.jpg",
+    "n": 7,
+    "img": "day1-07-ourrules.jpg",
     "notes": "B. MAKE THEM OURS (10 min): each table suggests one or two agreements to add, or a change to one of ours. The group keeps only the ones everyone can respect. A thumbs up, sideways, or down from everyone decides each one.\nC. PHONES AND TECH (5 min): the group chooses its own rule. The facilitator’s screen for films, videos, and readings is not part of the vote.\nWATCH FOR: Anyone who needs their phone for caregiving or for access keeps it, with no explanation needed. Long lists of rules that police people; a few shared ones work better.\nDO: Start each of Days 2, 3, and 4 by pointing to the wall: “Are these still working? Anything to add?” Keep a marker by the list.\nWHY THIS WORKS: Making their own rules gives adult learners agency and room to opt in and out without social cost (Grotzer, 2026, Week 3 slides, p. 56), and it is the first rehearsal of the loving-space work on Day 3."
    },
    {
     "id": "grace",
-    "n": 7,
-    "img": "day1-07-grace.jpg",
+    "n": 8,
+    "img": "day1-08-grace.jpg",
     "notes": "DO: C. What I might need grace for (5 min, optional): in pairs, each teacher may share anything difficult they have dealt with or are dealing with that could affect how they take part this week: an illness, a loss, caring for someone, a long journey, a hard season. They can say how they would like to be supported. Anyone can pass, or write it on a card for the facilitator instead.\n\nWATCH FOR: Never ask anyone to explain or give details. \"I might need a little grace this week\" is enough.\n\nWHY THIS WORKS: It lets people opt in and out without social cost (Grotzer, 2026, Week 3 slides, p. 56) and make space for what they know will be hard (Grotzer, 2024, PDF p. 16)."
    },
    {
     "id": "loveword",
-    "n": 8,
-    "img": "day1-08-loveword.jpg",
+    "n": 9,
+    "img": "day1-09-loveword.jpg",
     "notes": "DO: Use this in part B of the agreements, or in the first minutes of step 1 (3 min). Read both cards aloud. Teachers stand along a line between the two views, then tell the person next to them why they stood there. Nobody has to move. Come back to the line on Day 4 and ask who would stand somewhere else now.\n\nSAY: “Some of us are not comfortable with the word love at school, and this room should hear that early. Two practitioners interviewed for this PD answered it differently.” Rachid also said, “it challenges me to bring the word love into work,” and that he would rather say he wants good outcomes for every child: “love is just like, we want the best for you, the best outcomes.”\n\nWATCH FOR: Both are right about their own setting. A teacher can doubt the word and still do everything this PD practises: clear rules, a safe room, and wanting the best for each child. Do not push anyone toward one end of the line.\n\nSOURCE: (Rachid, specialized educator, interview with A. Bellou); (Benita, teacher and dean, interview with A. Bellou)."
    },
    {
     "id": "ourroom",
-    "n": 9,
-    "img": "day1-09-ourroom.jpg",
+    "n": 10,
+    "img": "day1-10-ourroom.jpg",
     "notes": "SAY: “Before we learn how to make a loving space for children, let’s make one for ourselves. What would help you feel cared for here over four days?” Then, as tables start: “In Algerian villages, tiwizi brings the whole village together to help one family with a harvest or a house. Today the whole room builds this together.”\nDO: Set up (12 min): each table takes one corner and sets it up with the materials provided, adding what people asked for in the welcome survey (a specific snack, a juice box, something to fidget with) and anything else they think the room needs. The self-love station holds fidget toys, a handheld massager, a scalp massager (for use on yourself only), a few books, and printed free brochures: WHO, Doing What Matters in Times of Stress (many languages); NIMH, I’m So Stressed Out! fact sheet; Education Support, Teacher burnout toolkit; Centre for Clinical Interventions, What is self-compassion?; Office on Women’s Health, menstrual cycle page and endometriosis fact sheet. Links are on the PD site. Add brochures in your cohort’s languages and local helplines. Tour (5 min): each table shows the room its corner in one sentence. One rule (3 min): anyone can use any corner at any time, with no explanation needed. On Day 4, ask: “Which corner did you use, and what could a corner like this look like in your classroom?”\nWATCH FOR: Food allergies and dietary needs: label ingredients, and keep a nut-free and a halal or vegetarian option. Sharing a family snack is an invitation, never a requirement. Keep the calm corner quiet, so it works for someone who needs a break from an emotional activity.\nWHY THIS WORKS: Teaching embodied learners means attending to emotions, motivations, and how bodies and minds are integrated (Grotzer, 2024b, PDF p. 4), and people can “make space and time” for what they know triggers them (PDF p. 16). Teachers do what they will later do with children (Darling-Hammond et al., 2017, p. v). Facilitators in a Hawaiian program write, “As facilitators, we first have to practice ALOHA within our own lives” (Lloyd et al., 2023, p. 57). Baraka and tiwizi are Amber’s knowledge of Algeria. Label ingredients on every dish. Building the room together from what each person needs gives adults agency and individualization (Grotzer, 2026, Week 3 slides, p. 56); feeling comfortable in your body is part of feeling loved."
    },
    {
+    "id": "lovewall",
+    "n": 11,
+    "img": "day1-11-lovewall.jpg",
+    "notes": "DO: Before Day 1, put a long sheet of paper on one wall with the question “What does love mean to you?” at the top, and leave markers, sticky notes and drawing supplies next to it. Point to it during the room tour. At the end of each day, read a few new additions aloud. On Day 4, families can see the wall and add to it.\n\nSAY: “This wall stays up for all four days. Add to it whenever you like: a word in any language, a drawing, a sticky note, or a short story with no names.”\n\nAsli, an educator and HGSE student, suggested “a big poster wall where everybody could write, like, what does love mean to them, or like a collection of stories or something” that is “there like the entire four days”, “giving people multiple ways of participating in that thing”.\n\nWATCH FOR: No children’s names on the wall. Adding is always optional.\n\nSOURCE: (Asli, educator and HGSE student, interview with A. Bellou)."
+   },
+   {
     "id": "mhcard",
-    "n": 10,
-    "img": "day1-10-mhcard.jpg",
+    "n": 12,
+    "img": "day1-12-mhcard.jpg",
     "notes": "DO: Before Day 1, check what this school, district, and insurance plan offer, and print one card for every teacher with: the number to call for counselling through the school’s insurance or employee assistance programme, and how to book; how many sessions are free, and whether family members are covered; whether it is confidential, and who at the school can and cannot see that a teacher used it; the school’s rule on mental health or personal days, and who to tell; a local crisis line (in the United States, call or text 988). Put the cards at the self-love station and read the card aloud once on Day 1.\n\nSAY: Benita tells teachers that “self-care is not optional. It’s mandatory.” In her schools in the United States, free counselling came with the job: “And I get three to six sessions for free. That is part of your self-care.” She also tells teachers to take their mental health days: “Every other profession, there’s no guilt in taking a day off.”\n\nWATCH FOR: What is covered differs by school, district, and insurance plan, so never promise what you have not checked. If the school offers nothing, say so plainly, and bring it to Day 4 as a gap a group can choose to work on.\n\nSOURCE: (Benita, teacher and dean, interview with A. Bellou)."
    },
    {
     "id": "bigq",
-    "n": 11,
-    "img": "day1-11-bigq.jpg",
+    "n": 13,
+    "img": "day1-13-bigq.jpg",
     "notes": "Read the question aloud and leave it on screen for a moment. Do not answer it. Say that we will come back to it at the end of each day, and that by Day 4 each teacher will have their own answer for their own classroom.\n\nWHY THIS WORKS: A generative topic is central, accessible, interesting, and connectable (Wiske, 1998, p. 64), and a generative tension invites active processing (Grotzer, 2026, Week 2 slides, pp. 59, 71)."
    },
    {
     "id": "s1",
-    "n": 12,
-    "img": "day1-12-s1.jpg",
+    "n": 14,
+    "img": "day1-14-s1.jpg",
     "notes": "This step makes the gap visible before any input. Teachers discover how much they already know about love, and how much they don't yet know."
    },
    {
     "id": "goals",
-    "n": 13,
-    "img": "day1-13-goals.jpg",
+    "n": 15,
+    "img": "day1-15-goals.jpg",
     "notes": "SAY: \"These are the four goals for our four days. They stay on the wall next to our agreements, and the card you are about to rate follows them.\"\n\nDO: Post the four goals, written large, next to the agreements before Day 1 starts. Point to them now, and again at every end-of-day rating.\n\nWHY THIS WORKS: Understanding goals work best when they are \"explicitly defined and publicly posted\" (Wiske, 1998, p. 70), so learners know where the class is going and can mark their own progress."
    },
    {
     "id": "gapcard",
-    "n": 14,
-    "img": "day1-14-gapcard.jpg",
+    "n": 16,
+    "img": "day1-16-gapcard.jpg",
     "notes": "SAY: \"Before we learn anything new, let's see what we know and what we don't. It's fine, and normal, if you find gaps. Finding them is the first step.\"\n\nDO: Hand out the Where am I now? cards. Teachers rate the four statements from 1 to 4 and write how confident they are in each rating. At the bottom they finish the sentence \"One thing I don't know yet about love is ___.\" Collect and keep the cards. Teachers re-rate them at the end of every day, next to the four goals on the wall, and again at six months. Each statement matches the goal with the same number.\n\nWATCH FOR: Many ratings go down by the end of today, because teachers notice what they did not know. Say that this is expected, and a good sign.\n\nWHY THIS WORKS: Learners must reveal their current ideas and see where they fall short before new understanding can replace them (NRC, 2000, p. 16). Naming what they don't know yet is identifying the \"learning issues\" (Hmelo-Silver, 2004, p. 236). Rating confidence matters because \"high confidence without corresponding competence\" is the worst place to be (Bransford & Schwartz, 1999, p. 88); the healthy alternative is being an \"accomplished novice\" (p. 81). Re-rating each day is ongoing self-assessment (Grotzer, 2026, Week 2 slides, p. 20)."
    },
    {
     "id": "words",
-    "n": 15,
-    "img": "day1-15-words.jpg",
+    "n": 17,
+    "img": "day1-17-words.jpg",
     "notes": "DO: Each teacher writes as many words for different kinds of love as they can, in every language they speak, one word per sticky note. Keep the notes for the love map that comes next.\n\nWATCH FOR: Counting words as a contest. How many words someone writes depends on how many languages they speak, how a language builds words, and which loves a culture names, not on how loving a culture is.\n\nWHY THIS WORKS: Contributing words from many languages makes everyone's cultural knowledge visible and public (Grotzer, 2026, Week 3 slides, p. 23)."
    },
    {
     "id": "lovemap",
-    "n": 16,
-    "img": "day1-16-lovemap.jpg",
+    "n": 18,
+    "img": "day1-18-lovemap.jpg",
     "notes": "DO: Teachers make their own love map on a large sheet. Kinds first, then stages for two kinds. They stick their love words from step B onto the kinds they belong to.\n\nSAY: \"This is an activity you will later run with children. Ages 6 to 9 can map how love changes across a life; ages 10 to 12 can map how it changes across one relationship.\"\n\nWATCH FOR: Maps that only show family and romance. Walk around and ask: Is there a kind of love no one at your table has thought of yet? Do you have a word for love that English does not?\n\nWHY THIS WORKS: Drawing out existing understanding is the first step of conceptual change for learners of all ages (NRC, 2000, pp. 14-16). Maps stay up all four days so teachers can add to them and see their own change."
    },
    {
     "id": "mapexample",
-    "n": 17,
-    "img": "day1-17-mapexample.jpg",
+    "n": 19,
+    "img": "day1-19-mapexample.jpg",
     "notes": "Show this only after teachers have started their own maps, as a worked example, so it does not replace their thinking. The words come from sources in the PD: aroha (Jenkins & Harte, 2011, p. x), guan (Williams et al., 2024, p. 2), agape (Matthias, 2021), and wa cante ognaka, which Iron Cloud Two Dogs says means “to hold others in the heart” (2023, p. 3).\nWHY THIS WORKS: A worked example to imitate first helps novices (Kirschner et al., 2006, p. 80)."
    },
    {
     "id": "gallery",
-    "n": 18,
-    "img": "day1-18-gallery.jpg",
+    "n": 20,
+    "img": "day1-20-gallery.jpg",
     "notes": "DO: Maps go up on the walls. Half the room stays by their maps while the other half walks, then swap after 10 minutes. While teachers walk, collect on a chart: words that have no English equivalent, words that join love with something else, and kinds of love nobody had on their map.\n\nWATCH FOR: Teachers who feel their language is \"smaller\" because they wrote fewer words. Repeat that word counts are not a measure of how loving a culture is.\n\nWHY THIS WORKS: Hearing many stories and words side by side helps surface the structures of our own cultural experiences and make the non-obvious obvious (Grotzer, 2026, Week 3 slides, p. 59). Learners must be known, and their cultural competence made visible and public (p. 23).\n\nTALK IN FOURS: 4 min, at the end of the gallery. “Which word from someone else’s map would you want in your classroom, and why?” Go round once: everyone speaks before anyone speaks twice."
    },
    {
     "id": "untranslatable",
-    "n": 19,
-    "img": "day1-19-untranslatable.jpg",
+    "n": 21,
+    "img": "day1-21-untranslatable.jpg",
     "notes": "Use this slide only if nobody in the room has raised words like these. Add them to the chart beside the teachers' own words.\n\nSAY: A study of emotion words across many language families found that \"emotion words vary in meaning across languages, even if they are often equated in translation dictionaries\" (Jackson et al., 2019). Then ask: Which of your own words would lose something in English?\n\nWATCH FOR: Treating these as exotic. Credit each word to the people and authors it comes from, and keep the focus on the teachers' own languages."
    },
    {
     "id": "s2",
-    "n": 20,
-    "img": "day1-20-s2.jpg",
+    "n": 22,
+    "img": "day1-22-s2.jpg",
     "notes": "Four anonymous memories, drawn at random, read from both sides, then workshopped in groups. Remind everyone before you start: anyone can opt out, by stepping out or by writing about a child they know now."
    },
    {
     "id": "slips",
-    "n": 21,
-    "img": "day1-21-slips.jpg",
+    "n": 23,
+    "img": "day1-23-slips.jpg",
     "notes": "SAY: \"On four slips, write: one time you felt loved; one time you didn't feel loved; one time at school, as a child or as a teacher, when you felt loved or didn't; and one time you loved someone and it wasn't felt or didn't work, so the other person didn't feel loved. No names. Only write what you would be OK hearing a colleague read aloud.\"\n\nDO: Use four colours of paper so the hats mix all four kinds. Fold the slips into the black top hats.\n\nWATCH FOR: Painful memories. Let anyone pass: they can step out, or write about a child they know now instead. Before groups draw, read the slips quickly: if one describes abuse or a child at risk, take it out without comment and follow your safeguarding policy.\n\nWHY THIS WORKS: Conceptual change starts by surfacing what learners already believe (NRC, 2000, pp. 14-15), and change needs dissatisfaction with the old idea (Strike & Posner, 1985, p. 216). The slip about love that was not felt is that first doubt. Recalling memories can be triggering, so the opt-out follows Grotzer (2026, Week 3 slides, p. 26). Reaching back into experience is backward-reaching transfer (Week 11 slides, p. 19). The top hats turn sharing into a light game. Gee argues that in good games \"learners can take risks in a space where real-world consequences are lowered\" (Gee, 2007, p. 222) and get \"lots and lots of practice in a context where the practice is not boring\" (p. 223). Gee writes about video games; using the same principle for classroom games that rehearse real-life love situations is Amber's design."
    },
    {
     "id": "workshop",
-    "n": 22,
-    "img": "day1-22-workshop.jpg",
+    "n": 24,
+    "img": "day1-24-workshop.jpg",
     "notes": "DO: Read it from both sides (33 min): groups of four each draw four slips, one of each colour. Anyone who draws their own slip swaps it without a word. For each slip, about 8 minutes: (1) one person reads it aloud; (2) going round, each person says in one or two sentences how they see the scene, what the other person in it might have been feeling or meaning, and what they would do differently; (3) the group compares: where did our readings differ, and what in our own lives made us read it that way? (4) only then, write the ideas on a chart called \"Strategies that help love land.\" Share (10 min): each group shares its two best strategies with the room, and one place where their readings of a slip were very different.\n\nWATCH FOR: Keep groups from guessing who wrote what. Nobody judges the writer or the other person; if a reading turns into blame, ask: \"What might that person have been feeling?\" Keep the strategies chart up all four days: on Day 2 teachers compare it with what they find in the films.\n\nWHY THIS WORKS: Building on our own memories builds empathy, \"albeit imperfectly,\" because each of us is \"bound by our own subjectivity, personal, and cultural experiences\" (Grotzer, 2026, Week 3 slides, p. 39); hearing colleagues read the same slip shows each teacher how their own experience shapes what they see. Comparing readings considers each one \"independently AND in contrast to the others\" (Week 5 slides, p. 22); using that for readings of a memory is Amber's design. Problem-solving on real cases, in groups, with the facilitator coaching, is the core of problem-based learning (Hmelo-Silver, 2004, p. 235)."
    },
    {
     "id": "brk",
-    "n": 23,
-    "img": "day1-23-brk.jpg",
+    "n": 25,
+    "img": "day1-25-brk.jpg",
     "notes": "Use the break to put up the claim and evidence chart paper for step 3, and check that the love maps are on the walls."
    },
    {
     "id": "s3",
-    "n": 24,
-    "img": "day1-24-s3.jpg",
+    "n": 26,
+    "img": "day1-26-s3.jpg",
     "notes": "A short debrief: the homework carried this question, the PD's theme, \"love is a human thing.\" Homework read: Longrich (2020), selected sections of Burunat (2014), the Seven Teachings, and the Manitoban interview with an Elder and a Grandfather."
    },
    {
     "id": "claims",
-    "n": 25,
-    "img": "day1-25-claims.jpg",
+    "n": 27,
+    "img": "day1-27-claims.jpg",
     "notes": "DO: A. Love we brought (7 min): each teacher puts their object, word, or practice on a sticky note on a wall labelled \"Love we brought\"; the wall stays up all four days. Point out how much was passed down by grandparents, parents, and elders. In Algeria, grandmothers pass love on through tales told by the fire. The Amazigh are the Indigenous peoples of North Africa, and colonialism made it hard for families there to pass on social and emotional learning (Amber's family history). In interviews with 43 Māori participants, aroha and care were \"experienced and learned by children they nurtured, in cyclical fashion\" (Le Grice et al., 2017, pp. 90, 94). Ask: \"What will the children you teach pass on?\"\n\nB. Strongest and weakest claim (8 min): each table agrees on one strongest and one weakest claim from Longrich and Burunat, using their homework charts, and names one thing the Indigenous teachings add. The next two slides (Longrich quote, Indigenous teachings) are there if you need them.\n\nWATCH FOR: Teachers treating Burunat as settled science. He argues more than he tests. Ask: \"What would we need to see to believe this?\" If a teacher skipped the homework, pair them with someone who did it.\n\nWHY THIS WORKS: Sorting claims by evidence is a performance of understanding, and doing it at home leaves class time for teachers' own ideas and memories first (Grotzer, 2026, Week 2 slides, p. 17)."
    },
    {
     "id": "longrich",
-    "n": 26,
-    "img": "day1-26-longrich.jpg",
+    "n": 28,
+    "img": "day1-28-longrich.jpg",
     "notes": "Use this slide to open the discussion of the science. Longrich traces parent-offspring bonding to fossils from about 200 million years ago and argues that humans dominate the planet because of an unparalleled ability to care for one another, which allowed cooperation on a scale never seen before.\n\nAsk: What would it mean for schools if caring is what lets humans cooperate?"
    },
    {
     "id": "teachings",
-    "n": 27,
-    "img": "day1-27-teachings.jpg",
+    "n": 29,
+    "img": "day1-29-teachings.jpg",
     "notes": "Add these as a third column on each table's chart, beside the two scientists.\n\nSAY: \"These are not illustrations of the science. They are other ways of knowing about love, held by the peoples who teach them.\"\n\nWATCH FOR: The Seven Teachings page says communities adapt the teachings to their own values, and the Manitoban article notes that the animals linked to each teaching vary between nations. Present them as one version, credited to the people who shared them.\n\nWHY THIS WORKS: Honor variability and multiple ways of knowing, and look for strong connections between the everyday knowledge of non-dominant groups and the ideas being learned (Grotzer, 2026, Week 3 slides, p. 23)."
    },
    {
     "id": "s4",
-    "n": 28,
-    "img": "day1-28-s4.jpg",
+    "n": 30,
+    "img": "day1-30-s4.jpg",
     "notes": "Four parts: A gallery walk of kinds and histories of love (25 min), B is romance the deepest love? (22 min), C a quick look back at love in the ancient body (3 min) and back to your love map (2 min), D my people, my kinds of love (15 min), and Talk in fours (3 min)."
    },
    {
     "id": "stations",
-    "n": 29,
-    "img": "day1-29-stations.jpg",
+    "n": 31,
+    "img": "day1-31-stations.jpg",
     "notes": "SAY: \"People have sorted love into kinds for a long time. Walk the stations and ask: which of these fit a school?\"\n\nDO: Four printed stations, 5 minutes each. A: the Greek-named kinds of love and B: Sternberg's triangle (both from Cleveland Clinic, 2025). C: Plato, Aristotle, and agape (Matthias, 2021). D: the Seven Teachings. Back at tables, teachers place their starting definition on the map: which kinds did it include and leave out?\n\nWATCH FOR: The Greek list is a popular modern summary, not a list the ancient Greeks wrote down together. Use it as a thinking tool. Steer romantic types (eros, passion) away from classroom examples.\n\nWHY THIS WORKS: Deep understanding includes telling a concept apart from closely related ones (Grotzer, 2026, Week 2 slides, p. 28). Teachers' own definitions are placed on the map so they see where their idea falls short (NRC, 2000, p. 16)."
    },
    {
     "id": "triangle",
-    "n": 30,
-    "img": "day1-30-triangle.jpg",
+    "n": 32,
+    "img": "day1-32-triangle.jpg",
     "notes": "Use at station B. Sternberg proposes three components, intimacy, passion, and decision/commitment (p. 119), and combining them gives eight kinds, from nonlove (none of the three) and liking to consummate love (p. 123). Treat it as a tool for thinking, not a fixed truth. He noted the theory as a whole was only then being tested (p. 125).\nASK: Where on the triangle is a friendship of thirty years? A child’s love for a grandparent? Love for land?"
    },
    {
     "id": "lovestory",
-    "n": 31,
-    "img": "day1-31-lovestory.jpg",
+    "n": 33,
+    "img": "day1-33-lovestory.jpg",
     "notes": "Read the line aloud, then ask: “What do you think the love story is about?” Take two guesses before you say it is about love for the land and waters. Then show the next slide.\nSOURCE: Sellars (2021), posted by C. Pearlman. Check the Mount Polley details against an official source before adding them."
    },
    {
     "id": "romance",
-    "n": 32,
-    "img": "day1-32-romance.jpg",
+    "n": 34,
+    "img": "day1-34-romance.jpg",
     "notes": "SAY: \"Most songs and films say romance is the biggest love there is. Let's test that.\"\n\nThe shallow romance is what Sternberg calls infatuation: passion without intimacy or commitment. The old friendship has intimacy and commitment, often with little passion. Love for land: after a mine tailings dam collapsed in 2014 and filled parts of Quesnel Lake with grey mining sludge, local Elders cried as they spoke of the land and water; to them, a death had happened in the family (Sellars, 2021). Many Indigenous communities think seven generations ahead to protect lands and waters for their grandchildren. For love with an animal, teachers bring their own example: what does that bond give, and what does it ask?\n\nWATCH FOR: Dismissing romance. Deep romantic love exists too; the point is that romance is not automatically the deepest kind, and that love reaches beyond people, to land and to animals. For classroom examples with children aged 6 to 12, stay with family, friends, land, and animals."
    },
    {
     "id": "rate",
-    "n": 33,
-    "img": "day1-33-rate.jpg",
+    "n": 35,
+    "img": "day1-35-rate.jpg",
     "notes": "DO: Tables copy this grid onto chart paper and rate each kind of love from 1 to 5 on each row. Round 1 (6 min): the shallow romance and the old friendship. What is the same underneath, and what is different? Round 2 (8 min): love for land and love with an animal, same ratings and questions; then show the next two slides, the \"all our relatives\" card and love for land, trees, and ancestors (from homework step 5). Round 3 (4 min): all four side by side. What do the deepest loves have in common? Then name the people each land and relatives card comes from, and say how you would ask before sharing that teaching with children. Then compare across tables before you show the research on the next slide.\n\nWHY THIS WORKS: Comparing romance with friendship, land, and animals is case comparison that challenges a common preconception, that love means romance (NRC, 2000, p. 14). Comparing in pairs first follows the advice to analyse two examples with different surface features and deep structural similarities (Grotzer, 2026, Week 10 slides, p. 41). Looking at examples on their own and in contrast to each other helps learners see past surface features (Week 5 slides, p. 22)."
    },
    {
     "id": "relatives",
-    "n": 34,
-    "img": "day1-34-relatives.jpg",
+    "n": 36,
+    "img": "day1-36-relatives.jpg",
     "notes": "SAY: \"What does this add to love for land and love with an animal? Can a person love a plant, a river, a rock?\"\n\nWATCH FOR: These teachings come from particular peoples: the Lakota (Iron Cloud Two Dogs, 2023, p. 2) and the Elders Bev Sellars writes about (Sellars, 2021). Name the people each time, and don't present them as what all Indigenous peoples believe (Grotzer, 2026, Week 3 slides, p. 18). Day 2's film Hachi comes back to love beyond humans."
    },
    {
     "id": "landlove",
-    "n": 35,
-    "img": "day1-35-landlove.jpg",
+    "n": 37,
+    "img": "day1-37-landlove.jpg",
     "notes": "DO (part of Round 2): teachers watched the Chipko videos and read the olive-harvest article in homework step 5. Recall them, then read the two cards. If many skipped the homework, play the Chipko clip, The Indian Express (2021), 1 min 27: youtube.com/watch?v=JlV08xhQ9AQ (a woman hugs a tree at about 0:35). Ask: what do these people love, and what are they protecting? Land, nature, heritage, and the ancestors who planted, built, and wove before them. Teachers from these places tell it in their own words first.\nFACTS: Battir, south-west of Jerusalem: farmed valleys with stone terraces that “may have been exploited since antiquity,” olives and vines, and water still shared between families by an old rotation (UNESCO World Heritage Centre, n.d.; World Heritage site since 2014). A farmer in Sinjil owns about 150 olive trees on land he inherited from his father and wants to pass it on to his grandchildren: the farmer needs to “care for them, water them, prune them,” and “When you visit the tree, you know every detail about it.” In 2025 an Israeli military operation in Al-Mughayyir uprooted thousands of olive trees (ICRC, 2025). Chipko began on 26 March 1974 in what is now Uttarakhand (DD News, 2014); in 2021 women in Uttarakhand took part in the Chipko movement again, hugging trees to save them (The Indian Express, 2021). Nilda Callañaupa Alvarez is a Quechua weaver, spinner, and natural dyer from Chinchero, near Cusco, and a founder of the Center for Traditional Textiles of Cusco (1996). In her words: “We, the Andean people have inherited from pre-Inca times, the techniques of how to make clothes.” A textile “stays with the family as a living spirit, accompanying the family. A textile from my mother for example it means a lot. It brings me memories, it tells me histories, it’s like holding the spirit of my mother through the textiles” (The Metropolitan Museum of Art, 2025). If there is time, play her voice from the Met audio guide (English or Spanish): metmuseum.org/perspectives/weaving-together-generations. One weaver from one community speaks for herself, not for all Quechua peoples. MORE VOICES (if time): Juukan Gorge, Western Australia: in May 2020 Rio Tinto blasted rock shelters the PKKP people had cared for over 46,000 years; Burchell Hayes, a PKKP director: “It felt really terrible as a grandfather to know that I was not able to preserve the heritage that was on loan to me” (Jenkins, 2020, SBS NITV). Video: Ngaarda Media (2021), youtube.com/watch?v=njN4e77BAs4, 8 min, he speaks at the gorge. Standing Rock, North Dakota: LaDonna Brave Bull Allard, Standing Rock Sioux tribal historian: “We love this land… But most important, we love the water,” “We say mni wiconi, water of life,” and “my son is buried there. And I’m just a mom… I love my river” (Democracy Now!, 2021). Video: youtube.com/watch?v=0L_xBJb_stQ, play 0:39–4:30 only; graphic footage after about 6:00. She died in 2021: mention it before playing. QUECHUA WORDS (Cusco): khuyay, to love (querer, amar), which can also mean to have compassion; sunqu, heart; ayni, mutual help; away, to weave (Dirección Desconcentrada de Cultura de Cusco, n.d., pp. 10, 32, 64). Quechua speakers in the room say the words and correct them.\nWATCH FOR: The olive-tree card touches the Israeli-Palestinian conflict, which some teachers may feel strongly about. Keep the focus on love for land, trees, and ancestors; if a debate starts, name it kindly and bring the room back to what these people love and protect. Arabic speakers in the room can say the words."
    },
    {
     "id": "fehr",
-    "n": 36,
-    "img": "day1-36-fehr.jpg",
+    "n": 38,
+    "img": "day1-38-fehr.jpg",
     "notes": "SAY: When 92 university students rated 20 kinds of love, maternal love, parental love, friendship, and sisterly love were rated better examples of love than romantic love, and infatuation and puppy love came last (Fehr & Russell, 1991, p. 428). The authors note that while experts focus on love between couples, ordinary people focus on less romantic forms, including family love and love of non-human things (p. 435).\n\nSternberg also found that intimacy had a similar structure in love for a mother, a father, a sibling, a best friend, and a lover, a common core of love, even though the amount of love differed; passion probably matters mostly for a lover (Sternberg, 1986, p. 122).\n\nBars are drawn to scale out of 6. Ask: How do these results compare with your table's ratings? What would children in your class say?\n\nWHY THIS WORKS: The data can create dissatisfaction with the idea that love means romance, which is how conceptual change begins, if teachers see why the finding matters (Strike & Posner, 1985, pp. 216, 218-219).\n\nTALK IN FOURS: 3 min, after the research. “Which result surprised you? What would the children in your class say?”"
    },
    {
     "id": "ancientbody",
-    "n": 37,
-    "img": "day1-37-ancientbody.jpg",
+    "n": 39,
+    "img": "day1-39-ancientbody.jpg",
     "notes": "SAY: “If you read the optional homework summary, what did you guess? People thousands of years ago already had their own ideas of love, described it through comparisons, and felt it in the body. Where do you feel love? From now until the end of Day 4, notice where in your body you feel love.” Keep it quick: one slide, no discussion.\nFACTS: Researchers mapped which body words appear with which emotion words in Neo-Assyrian texts written in Akkadian, 934-612 BCE. Love was linked to the liver and the heart and, together with desire, to the legs; happiness was linked most strongly to the liver (Lahnakoski et al., 2024, Results). Akkadian used “culturally specific conceptual metaphors” to express embodied emotions (Introduction). These are patterns in written texts, not people reporting their own feelings, and they partly differ from what modern volunteers report (Discussion). Press coverage said “knees”; the paper says legs.\nWHY THIS WORKS: Noticing love in the body joins emotion, cognition, and body knowledge (Grotzer, 2024b, PDF p. 3), and an ancient example shows that people have long named and placed love in their own ways."
    },
    {
     "id": "mapback",
-    "n": 38,
-    "img": "day1-38-mapback.jpg",
+    "n": 40,
+    "img": "day1-40-mapback.jpg",
     "notes": "DO: Hand out a second marker colour. Teachers add kinds and stages they were missing this morning: love for land, for animals, friendship as one of the deepest loves, stages like loss and remembering.\n\nWHY THIS WORKS: The two colours make each teacher's change visible to themselves. Change is gradual, with advances and retreats (Strike & Posner, 1985, p. 221), so the map stays up and grows across all four days."
    },
    {
     "id": "mypeople",
-    "n": 39,
-    "img": "day1-39-mypeople.jpg",
+    "n": 41,
+    "img": "day1-41-mypeople.jpg",
     "notes": "SAY: \"You named kinds of love from what you know. Now find them in your own life, in the people you love.\"\nDO: Alone (5 min): on the back of the love map, teachers list people they love, now or in the past; animals and places count too. Next to each, they write which kind of love it is and what stage it is in, using the words on their map. Initials are fine; no one has to share names. Pairs (8 min): choose two people whose love feels very different. Before talking, close your eyes for a moment and notice where in your body you feel each love. Then look closely at the differences: how does each love feel, how do you show it and how do they show it to you, what does it need from you, what stage is it in, has it changed? Room (2 min): one or two volunteers share what surprised them.\nWATCH FOR: Tears are welcome; tissues on the tables. Someone who has died, or whom you no longer see, can be on the list, and anyone can choose a lighter pair. Listeners answer with kind words or a kind silence.\nWHY THIS WORKS: Matching the kinds of love to people they love links the new ideas to teachers' own experience, which consolidates them (National Research Council, 2000, pp. 14-15; Grotzer, 2026, Week 2 slides, p. 11). This activity is Amber's idea (22 Nov 2026)."
    },
    {
     "id": "endday",
-    "n": 40,
-    "img": "day1-40-endday.jpg",
+    "n": 42,
+    "img": "day1-42-endday.jpg",
     "notes": "DO: Teachers take out their Where am I now? card and re-rate the four statements in a new colour, looking at the goals on the wall. Then they write: \"Something I know now that I didn't know this morning is ___, and something I still don't know is ___. Tomorrow I will look at ___.\"\n\nSAY: \"Where in your week could you use one idea from today? Write one place on a sticky note and put it by the door as you leave.\"\n\nWATCH FOR: Ratings that went down. Say again that this is expected and a good sign: noticing the gap is the first step.\n\nWHY THIS WORKS: Re-rating each day is ongoing self-assessment (Grotzer, 2026, Week 2 slides, p. 20). Connecting forward is a transfer move (Week 11 slides, pp. 19, 41).\nThis end-of-day rating is reflection for the teacher, not evidence of learning: right after learning, people feel surer than they later turn out to be (Roediger & Karpicke, 2006, p. 249), and fluent performance “can be misleading” (Dunlosky, 2013, p. 16). The step 14 and six-month ratings, checked against the definitions, are the evidence."
    },
    {
     "id": "sources",
-    "n": 41,
-    "img": "day1-41-sources.jpg",
+    "n": 43,
+    "img": "day1-43-sources.jpg",
     "notes": "Full APA references and a trust note for each source are on the Sources page of the PD site and in the facilitator guide."
    }
   ]
@@ -615,7 +627,7 @@
     "id": "hotel4",
     "n": 6,
     "img": "day3-06-hotel4.jpg",
-    "notes": "SAY: “A good hotel welcomes you, keeps danger out, lets you live your own way in your room, and offers suggestions without forcing them. Fill in a hotel for yourself first. Then we’ll build one for your group, then one for a class.”\n\nDO: Point to the large hotel drawing on the wall and leave it there all day. The examples in italics are examples, not answers; teachers write their own.\n\nWHY THIS WORKS: Analogy is relational mapping from a base (the hotel) to a target (love) (Week 10 slides, p. 22). Keep the hotel picture visible while teachers map it (p. 50)."
+    "notes": "SAY: “A good hotel welcomes you, keeps danger out, lets you live your own way in your room, and offers suggestions without forcing them. Fill in a hotel for yourself first. Then we’ll build one for your group, then one for a class.”\n\nDO: Point to the large hotel drawing on the wall and leave it there all day. The examples in italics are examples, not answers; teachers write their own.\n\nWATCH FOR (open the door): Knocking before you enter a room is asking before you touch. Say where and why, then ask, every time. Kayte, a cheer coach, has a child with sensory issues on her team. Before any stunt, she tells the child where the spotters “will be touching her, because she’s a flyer, and ask her if that’s okay with her”, to “make sure she’s comfortable at all times” (Kayte, cheer coach, interview with A. Bellou).\n\nWHY THIS WORKS: Analogy is relational mapping from a base (the hotel) to a target (love) (Week 10 slides, p. 22). Keep the hotel picture visible while teachers map it (p. 50)."
    },
    {
     "id": "phonelimit",
@@ -630,189 +642,201 @@
     "notes": "Leave this slide up, or a large printed copy on the wall, while teachers map the hotel to love.\nWHY THIS WORKS: Keep the source visible to learners during comparison with the target, and present it visually (Grotzer, 2026, Week 10 slides, p. 50)."
    },
    {
-    "id": "hotelmine",
+    "id": "hotelfloors",
     "n": 9,
-    "img": "day3-09-hotelmine.jpg",
-    "notes": "DO: A. My hotel (15 min): each teacher fills in the four parts for themselves on their Heart Hotel card.\n\nWATCH FOR: Teachers writing what they think they should want instead of what they do want. Remind them the card is theirs.\n\nWHY THIS WORKS: Building a hotel for themselves first draws on adults’ life experience (Week 3 slides, p. 56)."
+    "img": "day3-09-hotelfloors.jpg",
+    "notes": "SAY: Kayte, a cheer coach at an elementary and middle school, said: “you can use the different levels of the hotel, different floors, for different kinds of love.” For her, “floor three could be my coaching and teaching”, “floor two could be as a mother”, and floor one her marriage. She went on: “each person in that level has a room”, “because there’s so many different kinds of love, and there’s so many different kinds of boundaries that are different for different people.” And: “I’m not gonna care for a kid on my team the way that I care for my daughter, right? They’re on different levels, and, like, each level feels differently.” Some rooms need more from the person who runs the hotel: “Some need room service, some need fluffier pillows.”\n\nDO: Use it in A. My hotel (next slide). Teachers give their hotel floors, one for each kind of love in their life (for example family, friends, a partner, colleagues, the children they teach). Each person on a floor has a room. For the floor of the children they teach, they ask: what are the doors and rules on this floor, and how are they different from the floor for my own family? Then: which rooms on this floor need more from me right now?\n\nWATCH FOR: The floors show that love for a student is real and also different from love for your own child, with its own boundaries. No student names on the drawings. With children aged 6 to 12, a hotel can have a floor for family, one for friends and one for school.\n\nSOURCE: (Kayte, cheer coach, interview with A. Bellou)."
+   },
+   {
+    "id": "hotelmine",
+    "n": 10,
+    "img": "day3-10-hotelmine.jpg",
+    "notes": "DO: A. My hotel (15 min): each teacher fills in the four parts for themselves on their Heart Hotel card.\nIf there is time, they give their hotel floors, one for each kind of love in their life, as on the previous slide, and ask which rooms on the floor for the children they teach need more from them right now.\n\nWATCH FOR: Teachers writing what they think they should want instead of what they do want. Remind them the card is theirs.\n\nWHY THIS WORKS: Building a hotel for themselves first draws on adults’ life experience (Week 3 slides, p. 56)."
    },
    {
     "id": "hotelstudent",
-    "n": 10,
-    "img": "day3-10-hotelstudent.jpg",
+    "n": 11,
+    "img": "day3-11-hotelstudent.jpg",
     "notes": "DO: B. One student’s hotel (10 min): each teacher draws a mystery student from the second top hat (the students teachers described at the end of Day 2) and fills in a second Heart Hotel card for that child. Keep the slip: the same child goes onto the class poster in part F.\n\nWATCH FOR: Guessing from one label. One autistic child is not every autistic child. Ask: “How would you find out what this child wants?” The best source is the child and the family.\n\nWHY THIS WORKS: Building a hotel for a child someone in the room really taught is near transfer (Week 11 slides, p. 8). Moving from yourself to one child, then a group, then a whole class is Amber’s design."
    },
    {
     "id": "hotelgroup",
-    "n": 11,
-    "img": "day3-11-hotelgroup.jpg",
+    "n": 12,
+    "img": "day3-12-hotelgroup.jpg",
     "notes": "DO: C. Our group hotel (20 min): groups of four share both hotels, then make one group hotel that holds every member’s version of love, including the places where members want opposite things.\n\nThe two cards on this slide are an illustration of opposite wishes for the facilitator to point to; groups use their own.\n\nWATCH FOR: Groups averaging everyone out. The goal is a hotel that makes room for differences, not one rule for all."
    },
    {
     "id": "hotelbreak",
-    "n": 12,
-    "img": "day3-12-hotelbreak.jpg",
+    "n": 13,
+    "img": "day3-13-hotelbreak.jpg",
     "notes": "DO: D. Where it breaks down (5 min): a family is not a hotel; children cannot check out; the doors open wider as children grow. Keep a drawing of the hotel on the wall the whole time.\n\nWHY THIS WORKS: Learners need to know where an analogy fits and where it breaks down, and several analogical models lead to greater understanding (Harrison & Jong, 2005, as cited in Grotzer, 2026, Week 10 slides, p. 41)."
    },
    {
     "id": "analogy2",
-    "n": 13,
-    "img": "day3-13-analogy2.jpg",
+    "n": 14,
+    "img": "day3-14-analogy2.jpg",
     "notes": "DO: E. Make your own analogy, in your group (25 min). Show only these two examples, the rose and the geode (Amber’s own analogies). Alone (5 min): each teacher comes up with their own analogy for love and compares it with the hotel first, part by part (what is the door? the room to choose?), then names one place where it breaks down. Groups of four (15 min): each teacher explains theirs to the others: what it shows about love and where it stops fitting; group members ask questions and test each other’s analogies. The bones of love (5 min): lay the group’s analogies next to the hotel. Which parts do they all share? Those are the bones of love. Each group writes one bone on the wall.\nFACILITATOR NOTES ONLY, analogies teachers might come up with (don’t show; use them to help someone stuck): a flight (Amber’s; shown later, before the song); a garden (daily tending, each plant needs its own care; breaks: plants don’t choose); a lighthouse (keeps danger away, doesn’t steer; breaks: it gets nothing back); a shared meal (breaks: food runs out); a sourdough starter (alive for generations; breaks: it can’t love you back); a campfire (too close burns, like control; breaks: it can go out in one night; avoid presenting circles or fire ceremonies from a specific people as a general image). Surprise starters: a tadpole, Wi-Fi. Teachers may also build an analogy from their own faith or tradition, for example the chakras for a Hindu teacher: in Hindu yoga traditions, seven chakras run from the Muladhara at the base of the spine to the Sahasrara at the crown of the head, and Swami Sivananda writes that the Anahata, the heart chakra, “has control over the heart” and that one who meditates on it “gets cosmic love” (Sivananda, 1999). Let the teacher explain it in their own terms. Where it breaks down: the chakras are a practice for one’s own meditation, not a chart for reading a child, so ask the child and the family what they need. Sivananda describes the Anahata as “of deep red colour,” not the green or pink of many modern charts. Breaks for the board examples: a cut rose wilts in days; you crack a geode open, but love opens through trust, not force.\nWHY THIS WORKS: Learner-made analogies are easier to map (Grotzer, 2026, Week 10 slides, p. 47), and people who make their own are more likely to argue from the deep structure (Dunbar, 2001, as cited in Week 10 slides, p. 36). Several analogical models lead to greater understanding (Harrison & Jong, 2005, as cited in Week 10 slides, p. 41). Two examples on the board leave room for teachers’ own. Comparing each new analogy with the close, familiar hotel before laying out the far ones follows progressive alignment: “Concrete alignments potentiate more abstract alignments and abstractions” (Gentner & Hoyos, 2017, p. 681)."
    },
    {
     "id": "classhotel",
-    "n": 14,
-    "img": "day3-14-classhotel.jpg",
+    "n": 15,
+    "img": "day3-15-classhotel.jpg",
     "notes": "DO: F. The class poster (20 min): join into groups of eight. Put every student the group drew onto one big poster analogy, the hotel or one of the group’s own analogies, so that it holds all the students’ feelings: what opens the door for each, what each needs kept out, where each needs room to choose. Teachers who know more about an identity help the others. Posters go up for a short gallery walk.\n\nWATCH FOR: Assumptions, including our own. One autistic child is not every autistic child, and a teacher who shares a child’s background still brings their own assumptions. Keep asking: “How would you find out what this child wants?” The best source is the child and the family. Point out how the range of people in the room produced ideas no one would have had alone.\n\nWHY THIS WORKS: The student hotel and the class poster for mystery students are near transfer (Week 11 slides, p. 8). Holding many children’s feelings on one poster is Amber’s design, so teachers practise what they will do in their own rooms."
    },
    {
     "id": "plane",
-    "n": 15,
-    "img": "day3-15-plane.jpg",
+    "n": 16,
+    "img": "day3-16-plane.jpg",
     "notes": "SAY (1 min, part of step 9b): “Here is one more analogy, my own: love as a flight. Passport control is showing up as who you really are. Security is getting to know people and setting boundaries before you board. The crew is your support system, and you can always book a return ticket. When you land, the trip awaits you, and you don’t know what it holds.” Then play the song.\n\nWHY THIS WORKS: Testing a new case against an analogy shows where it fits and where it breaks down (Grotzer, 2026, Week 10 slides, p. 41)."
    },
    {
     "id": "song",
-    "n": 16,
-    "img": "day3-16-song.jpg",
+    "n": 17,
+    "img": "day3-17-song.jpg",
     "notes": "SAY: “Watch and listen. Notice where you feel it in your body. Then we’ll ask: is this love? Is it healthy love? The video and the words may give different answers.”\nDO: Watch (5 min): play the official video once (about 4 minutes, youtube.com/watch?v=6yUb-hqF_wY), with a translation of the words in the room’s languages; French speakers can help. Body check (1 min): where did you feel it? Tables (6 min): the three questions on the slide. Passport control is being who you really are; security is boundaries. What can love promise, and what can’t it? Room (3 min): two or three tables share where they landed and where they disagreed.\nWATCH FOR: Warn before playing that the couple shout at each other; offer audio only. Some teachers may have lived with fighting at home. No single right answer: name what makes love healthy, don’t judge the singer. Prepare your own translation; don’t hand out printed lyrics.\nWHY THIS WORKS: The video and the words are contrasting cases, which can help people notice features and can affect how they read later situations (Bransford & Schwartz, 1999, p. 70). Testing the song against the flight checks an analogy on a new case (Week 10 slides, p. 41). The body check continues the embodied work from Day 2 (Grotzer, 2024, PDF p. 3). Song chosen by Amber."
    },
    {
     "id": "brk",
-    "n": 17,
-    "img": "day3-17-brk.jpg",
+    "n": 18,
+    "img": "day3-18-brk.jpg",
     "notes": "Ten-minute break. Ask groups to leave their class hotels up so others can look at them during the break."
    },
    {
     "id": "s10",
-    "n": 18,
-    "img": "day3-18-s10.jpg",
+    "n": 19,
+    "img": "day3-19-s10.jpg",
     "notes": "WHY THIS WORKS: Successful PD has teachers do activities like the ones they will use with students (NRC, 2000, p. 204), and the offer-and-receive round practises feedback, one of the most effective teaching tools (Week 8 slides, p. 18). With families, meaningful engagement needs trust and respect first (Mapp & Kuttner, 2013, p. 9)."
    },
    {
     "id": "circle1",
-    "n": 19,
-    "img": "day3-19-circle1.jpg",
+    "n": 20,
+    "img": "day3-20-circle1.jpg",
     "notes": "DO: Play the video from the link (it may not play inside the slide; open it in a browser). It is about couples, but ask teachers to hear it as being about colleagues.\n\nSAY: “The video says ‘Good criticism is the salvation not the end of love.’ When has feedback from a colleague felt like care? When did it feel like an attack?”\n\nWATCH FOR: The animation shows a couple in bed (nothing explicit). Mention it before playing. Keep the talk on professional relationships.\n\nTALK IN FOURS: 3 min, after the video. “When has feedback from a colleague felt like care, and when did it feel like an attack?” Then pairs from the four do the offer-and-receive round."
    },
    {
     "id": "lovingfb",
-    "n": 20,
-    "img": "day3-20-lovingfb.jpg",
+    "n": 21,
+    "img": "day3-21-lovingfb.jpg",
     "notes": "SAY: \"The video said good criticism is the salvation, not the end, of love. Here is how we give it to each other.\"\n\nDO: The receiver holds the pink wand, says \"thank you\" without defending, and chooses what to keep. Use this card in the offer-and-receive round, the scenario debriefs, and the Day 4 plan feedback.\n\nWHY THIS WORKS: Feedback is \"one of the most powerful influences on learning and achievement, but this impact can be either positive or negative\" (Hattie & Timperley, 2007, p. 81); praise on its own does little (p. 84), so validation names something specific. Three questions guide it: \"Where am I going? … How am I going? … Where to next?\" (p. 86). The School of Life (2017): good love means taking turns as a \"really kind teacher\" and a \"deeply open minded, undefensive student.\""
    },
    {
     "id": "offer",
-    "n": 21,
-    "img": "day3-21-offer.jpg",
+    "n": 22,
+    "img": "day3-22-offer.jpg",
     "notes": "DO: Pairs practise an offer and receive round: one shares a small teaching problem, the other listens fully, then gives feedback with the loving-feedback card (validate, be honest, challenge); swap. Debrief: what made it feel kind, and what made it useful?\n\nWHY THIS WORKS: The offer-and-receive round practises feedback, one of the most effective teaching tools (Week 8 slides, p. 18)."
    },
    {
     "id": "together",
-    "n": 22,
-    "img": "day3-22-together.jpg",
+    "n": 23,
+    "img": "day3-23-together.jpg",
     "notes": "Use after the offer-and-receive round. “unites person” is the book’s own wording. The book was written for marriage preparation around 1990; say where it comes from."
    },
    {
     "id": "circle2",
-    "n": 23,
-    "img": "day3-23-circle2.jpg",
+    "n": 24,
+    "img": "day3-24-circle2.jpg",
     "notes": "DO: Read Josh Parker’s three short vignettes (Education Week, 2017: https://www.edweek.org/teaching-learning/opinion-love-and-teaching-a-transformational-connection/2017/02). A student once asked him, “You really love us don’t you?”, because he was there almost every day, dressed up, and helped them with their problems. Parker’s advice: “Treat them. Talk to them. Listen.”\n\nThen each teacher names one child who may not feel loved at school and one small daily signal they could send that child. Then the henna near-miss on the next slide (5 min)."
    },
    {
     "id": "checkin",
-    "n": 24,
-    "img": "day3-24-checkin.jpg",
+    "n": 25,
+    "img": "day3-25-checkin.jpg",
     "notes": "SAY: Esveide taught ninth-grade English to English language learners. She described students who came to class every day without a bag or a pencil. When a teacher checked in on them and cared about their progress, some of them began to take part, because they felt that this adult cared about them, and they wanted to show up for themselves more (Esveide, former ninth-grade English teacher of English language learners, conversation with A. Bellou, 11 November 2026).\n\nDO: Teachers go back to the child they named on the last slide. One of the small daily signals becomes a check-in about that child’s progress, and each teacher says when they will do it.\n\nWATCH FOR: Esveide’s students were about 14. With children aged 6 to 12 the check-in is the same, in shorter words. This is Amber’s summary of the conversation, not Esveide’s exact words, so do not present it as a quote."
    },
    {
     "id": "henna",
-    "n": 25,
-    "img": "day3-25-henna.jpg",
+    "n": 26,
+    "img": "day3-26-henna.jpg",
     "notes": "SAY: \"Both teachers comfort her and both want her to fit in. What is different underneath?\"\nLISTEN FOR: Teacher A asks the child and her family to change; Teacher B changes the room.\nNOTE: A true story from Amber's own childhood in a French primary school; she had Teacher A. Share that only if Amber is the facilitator or has agreed.\nWHY THIS WORKS: A pair that looks alike but differs underneath helps teachers tell love apart from closely related things (Grotzer, 2026, Week 2 slides, p. 28)."
    },
    {
     "id": "circle3",
-    "n": 26,
-    "img": "day3-26-circle3.jpg",
+    "n": 27,
+    "img": "day3-27-circle3.jpg",
     "notes": "SAY: López Quintas writes that truly loving someone means also forming bonds with their family, culture, beliefs, rites, and celebrations (López Quintas, 2004, p. 73). He writes about love between partners; we apply it to teachers and families. He contrasts two stances: generous (respect, a little distance, both sides offer and receive) and grabbing (control, using the other person). His own words for the two stances are \"ecstasy\" and \"vertigo\"; \"grabbing\" is this PD's word.\n\nWHY THIS WORKS: With families, meaningful engagement needs trust and respect first (Mapp & Kuttner, 2013, p. 9)."
    },
    {
     "id": "grab",
-    "n": 27,
-    "img": "day3-27-grab.jpg",
+    "n": 28,
+    "img": "day3-28-grab.jpg",
     "notes": "DO: Generous or grabbing? Tables sort the six scenario cards. López Quintas contrasts two stances: generous (respect, a little distance, both sides offer and receive) and grabbing (control, using the other person). His own words for the two stances are \"ecstasy\" and \"vertigo\"; \"grabbing\" is this PD's word. Tables decide which stance each teacher response shows and rewrite the grabbing ones.\n\nCard 4 in full: “A family says love is shown by working hard and feeding the children, not by saying it. The teacher asks how the child can show that love at school.”\n\nWATCH FOR: Judging caregivers who show love differently. Return to the “Love we brought” wall and the Dakota Grandfather’s words about showing love."
    },
    {
     "id": "s11",
-    "n": 28,
-    "img": "day3-28-s11.jpg",
+    "n": 29,
+    "img": "day3-29-s11.jpg",
     "notes": "A cultural consultant from each community joins its group (see the Facilitator guide).\n\nWHY THIS WORKS: This is problem-based learning: an ill-structured problem with no single right answer, worked in groups, with the facilitator coaching by structuring and problematizing (Week 7 slides, p. 6; Hmelo-Silver, 2004, pp. 235-237; Reiser, 2004, p. 273). Role-play is a safe space to take risks with lowered real-world consequences (Gee, 2003, p. 222); in family-engagement training, 18 of 39 studies used role plays or simulated experiences, and training on communication, cultural awareness, and relationships had significant effects, though the review did not test whether role play itself made the difference (Smith & Sheridan, 2019, pp. 139-140). Do not essentialize groups (Week 3 slides, p. 18; Rogoff, 2014, p. 79). Watch for unequal participation from status differences (Barron & Darling-Hammond, 2008, excerpt p. 11)."
    },
    {
     "id": "scenintro",
-    "n": 29,
-    "img": "day3-29-scenintro.jpg",
+    "n": 30,
+    "img": "day3-30-scenintro.jpg",
     "notes": "SAY: “Your job is not to fix the child. It is to make the child, the caregiver, and your colleagues all feel loved, and to build a loving way of working together.”\n\nDO: Four groups, four scenarios. Each scenario has two layers: a disagreement or a lack of love between the professionals, and a strain between the child and the caregiver and the school. Groups work out solutions, decide what they would say to each person, and role-play the hard conversations."
    },
    {
     "id": "sofia",
-    "n": 30,
-    "img": "day3-30-sofia.jpg",
+    "n": 31,
+    "img": "day3-31-sofia.jpg",
     "notes": "Hand out the Sofia scenario card and role labels. The full role cards for each character are in the separate scenario packet. The disability cultural consultant (for example a disabled adult or disability advocate) sits with this group.\n\nWATCH FOR: The identity is never the problem; the adults’ responses are. No imitating disabilities in role-play. Ask often: “How would we find out what this child and this family want?”"
    },
    {
     "id": "malik",
-    "n": 31,
-    "img": "day3-31-malik.jpg",
+    "n": 32,
+    "img": "day3-32-malik.jpg",
     "notes": "Hand out the Malik scenario card and role labels. The full role cards for each character are in the separate scenario packet. The neurodivergent cultural consultant (for example an autistic adult) sits with this group.\n\nWATCH FOR: One autistic child is not every autistic child. No imitating disabilities in role-play. Ask often: “How would we find out what this child and this family want?”"
    },
    {
     "id": "amal",
-    "n": 32,
-    "img": "day3-32-amal.jpg",
+    "n": 33,
+    "img": "day3-33-amal.jpg",
     "notes": "Hand out the Amal scenario card and role labels. The full role cards for each character are in the separate scenario packet. The refugee-community cultural consultant (for example a member of a local refugee community) sits with this group.\n\nWATCH FOR: No imitating accents in role-play. Teachers who share a child’s background may help, and still bring their own assumptions. Ask often: “How would we find out what this child and this family want?”"
    },
    {
     "id": "wanbli",
-    "n": 33,
-    "img": "day3-33-wanbli.jpg",
+    "n": 34,
+    "img": "day3-34-wanbli.jpg",
     "notes": "Hand out the Wanbli scenario card and role labels. The full role cards for each character are in the separate scenario packet. A member of the Lakota nation (or of the local nation that replaces this scenario) sits with this group as cultural consultant.\n\nFor the Lakota scenario: Iron Cloud Two Dogs (2023) writes that Lakota children were traditionally treated as sacred, never hit and always spoken to gently (p. 1); that people see a responsibility to be a good relative to all (p. 2); that being heard by someone fully present can be healing, and words must be chosen carefully (p. 3). She also warns that some Lakota knowledge cannot be written down or discussed publicly (p. 4). If your school serves another Indigenous nation, swap in that nation only with guidance from its community and its cultural consultant.\n\nWATCH FOR: No imitating ceremonies in role-play."
    },
    {
     "id": "scentask",
-    "n": 34,
-    "img": "day3-34-scentask.jpg",
+    "n": 35,
+    "img": "day3-35-scentask.jpg",
     "notes": "DO: Read and name (10 min): where is love missing, unhealthy, or complicated, for each person? Workshop (20 min): plan a solution, and write one thing you would say to each character. Use the Heart Hotel: how do we open the door to this child and this family, what door needs closing, and where do they need room to choose? Role-play (20 min): act out the professionals’ conversation, then the conversation with the caregiver. Partway through, the observer or the facilitator pauses the scene once and asks, “What could the adult say next?” Then the group runs the harder conversation again, with a different person in the hardest role. The observer notes what made each person feel loved. If a group is new to role-play, the facilitator first models two or three lines of the opening. In mixed-role groups, each person plays the professional closest to their own job, and the observer comes from a different role. Share (10 min): each group gives one thing it would say and one change it would make. If your plan uses a teaching from a people or a faith, say whose it is and how you would ask the family or the cultural consultant before using it.\n\nKeep time visibly; call out each transition.\nWHY THIS WORKS: In a rehearsal, the teacher educator or other participants “can pause instruction to highlight features, reflect on decisions, or explore alternatives” (Hawthorne & Gruver, 2023, p. 2). In a meta-analysis of simulations in higher education, “role plays and using virtual objects had moderate effects on learning” (Chernikova et al., 2020, p. 518)."
    },
    {
     "id": "backinlove",
-    "n": 35,
-    "img": "day3-35-backinlove.jpg",
+    "n": 36,
+    "img": "day3-36-backinlove.jpg",
     "notes": "DO: During the workshop time, each group adds one line to its plan: if this child is sent out of class, kept in at recess, or sent home, who checks on the child and the caregiver while they are away, and what are the first words the child hears on the way back in? Groups write those words down and say them in the role-play.\n\nSAY: Benita, a dean, on what schools forget after a child is sent home: “when you send a child home, you’ve got to bring them back in love.” And: “Well, did we bring them back in love? Did we check on the parents? Did we check on the child while they’re suspended?” While a student was out she phoned to ask about the work, and then: “Are you okay? Do you have something to eat?”\n\nWATCH FOR: This is about the return, and it does not ask whether the consequence was right. Keep the group on the words the child and the caregiver hear.\n\nSOURCE: (Benita, teacher and dean, interview with A. Bellou)."
    },
    {
     "id": "lashout",
-    "n": 36,
-    "img": "day3-36-lashout.jpg",
+    "n": 37,
+    "img": "day3-37-lashout.jpg",
     "notes": "DO: Practise (5 min, in pairs, before the role-play): one person plays an upset child and the other says the three lines in their own words, then swap.\n\nSAY: A student once shouted insults at Benita across the whole room. She waited until the student finished, and then said the three things on the slide. That afternoon the student told her: “You were right. My mama made me mad before I got into school.”\n\nWATCH FOR: Benita’s student was 15. With children aged 6 to 12, keep the same three steps and make the words shorter. The second step needs another adult who is ready to receive the child, so groups name who that is in their school.\n\nSOURCE: (Benita, teacher and dean, interview with A. Bellou)."
    },
    {
+    "id": "pickedon",
+    "n": 38,
+    "img": "day3-38-pickedon.jpg",
+    "notes": "DO: Practise (5 min, in pairs, before the role-play): one person plays a child who says something unkind about a classmate (an accent, a lunch, a name), and the other steps in with the three steps in their own words. Then swap.\n\nSAY: Ben, a school counseling intern, said teachers should leave with “some sort of simulated experience where they can intervene in a situation of, like, harassment”, and should role-play “how to call someone in”. For step 3, he imagines a bus driver who hears a student being picked on and says: “oh, actually, that is not love, my friend”.\n\nWATCH FOR: Ben’s example was racist language with older students. With children aged 6 to 12, keep the steps and use shorter words. Afterwards, check on the child who was picked on, in private (this last step is Amber’s addition). Never shame the child who spoke in front of the class.\n\nSOURCE: (Ben, school counseling intern, interview with A. Bellou)."
+   },
+   {
     "id": "scenrules",
-    "n": 37,
-    "img": "day3-37-scenrules.jpg",
+    "n": 39,
+    "img": "day3-39-scenrules.jpg",
     "notes": "WATCH FOR: The identity is never the problem; the adults’ responses are. No imitating accents, disabilities, or ceremonies in role-play. Teachers who share a child’s background may help, and still bring their own assumptions. Ask often: “How would we find out what this child and this family want?”\n\nCultural consultants: each sits with their scenario group, answers questions, joins the role-play debrief, and can stop or correct anything that goes wrong. Remind everyone that one person cannot speak for a whole community.\n\nSet these rules before groups start; role-play the adults’ conversations."
    },
    {
     "id": "endday",
-    "n": 38,
-    "img": "day3-38-endday.jpg",
+    "n": 40,
+    "img": "day3-40-endday.jpg",
     "notes": "DO: Teachers take out their Where am I now? card and re-rate the four statements in a new colour, looking at the goals on the wall. Then they write: “Something I know now that I didn’t know this morning is ___, and something I still don’t know is ___. Tomorrow I will look at ___.”\n\nSAY: “Where in your week could you use one idea from today? Write one place on a sticky note and put it by the door as you leave.”\nThis end-of-day rating is reflection for the teacher, not evidence of learning: right after learning, people feel surer than they later turn out to be (Roediger & Karpicke, 2006, p. 249), and fluent performance “can be misleading” (Dunlosky, 2013, p. 16). The step 14 and six-month ratings, checked against the definitions, are the evidence."
    },
    {
     "id": "sources",
-    "n": 39,
-    "img": "day3-39-sources.jpg",
+    "n": 41,
+    "img": "day3-41-sources.jpg",
     "notes": "Short forms only. Full APA references are in the Sources table on the PD site."
    }
   ]
@@ -971,105 +995,123 @@
     "notes": "DO (card 3): In pairs, one plays a child who says \"Nobody here likes me.\" The other answers with the two key elements of emotion coaching, empathy and guidance: first \"recognizing, labeling and validating a child's emotions, regardless of the behaviour\" (Rose et al., 2015, p. 1768), then helping the child find a next step. Swap roles.\n\nDO (card 4): England's guidance asks primary schools to teach \"that grief is a natural response to bereavement, and that everyone grieves differently\" (Department for Education, 2025, p. 21). Tables list ways a child can keep love alive when someone dies, moves away, or a friendship ends. Link back to Hachi and the adoption case. The list of ideas is Amber's.\n\nWATCH FOR: Card 4 can touch recent losses. Offer the calm corner, and let anyone write about a child they know instead of themselves. In card 3, the \"child\" is a role: nobody plays out their own story.\n\nWHY THIS WORKS: Each card turns one Goal 2 idea into a few minutes of practice, and the role-play lets teachers try the words while the stakes are low (Gee, 2007, p. 222)."
    },
    {
-    "id": "selfprac1",
+    "id": "movefeeling",
     "n": 26,
-    "img": "day4-26-selfprac1.jpg",
+    "img": "day4-26-movefeeling.jpg",
+    "notes": "DO: Read Kayte’s words. In pairs (3 min), each teacher names one safe way to move a big feeling in their classroom, and the words they will use to check in afterwards.\n\nSAY: When Kayte, a cheer coach at an elementary and middle school, was a child, her dance coach saw she was upset and told her it made her dancing better: “it taught me to, like, let it out through dance”. Now she tells the children she coaches to bring a bad day to practice and let it out in the cheers and the dancing.\n\nWATCH FOR: Moving a feeling is a way to let it out, not a way to skip talking about it. Never make a child perform a feeling for the class.\n\nSOURCE: (Kayte, cheer coach, interview with A. Bellou)."
+   },
+   {
+    "id": "selfprac1",
+    "n": 27,
+    "img": "day4-27-selfprac1.jpg",
     "notes": "SAY: “Self-love can feel like the opposite of what you feel like doing. If you want your pie to come out well, you don’t open the oven, however curious you are, because what you want more is a good pie. Taking your meds, going for a run, resting when there’s too much work, being kind to yourself when you want to be mean: you give up something you want less for what you want more.”\nDO: 1. Same purpose, opposite actions (6 min): pairs discuss each card pair. When is each one self-love? When does it stop being self-love, and turn into harming yourself or into only pleasing yourself at others' cost?\n2. Catch the voice (6 min): each teacher writes one unkind thing they say to themselves. In pairs they turn it into a kinder, true line or mantra: \"I'm so bad at this\" becomes \"I'm still learning this.\" Each says their new line out loud and notices where they feel it.\n\nThe Social Emotional Teacher (2021): \"Self-love is a deep and overall acceptance and appreciation for who you are as a whole. It involves both action and feeling.\" The cards are Amber's design.\n\nWATCH FOR: Keep the diet card about health, not weight, and let anyone swap it. Self-love that only means \"treat yourself\" can slide into selfishness; self-love that only means \"push harder\" can slide into self-punishment.\n\nWHY THIS WORKS: Understanding an idea includes telling it apart from closely related ones (Grotzer, 2026, Week 2 slides, p. 28); the opposite-action pairs are near-misses that do this for self-love, selfishness, and self-punishment."
    },
    {
     "id": "selfprac2",
-    "n": 27,
-    "img": "day4-27-selfprac2.jpg",
+    "n": 28,
+    "img": "day4-28-selfprac2.jpg",
     "notes": "DO: 3. For the children (5 min): one teacher plays a child who says something unkind about themselves; the partner answers as they would in class, then they swap.\n4. When someone is sick (8 min): each table takes one card: being kind to yourself when you are ill or live with a chronic illness; caring for a colleague who is sick or often absent; helping a class include a classmate with a health condition, fairly and without pity.\n\nTwo ideas every table should touch: self-love includes seeking mental health support when you need it, without shame; and a child who is sick or has a disability gets to talk about it on their own terms, offered as a choice, never asked to explain it to the class.\n\nAsk the child and the family first how they want news shared: \"assembly, classroom talk or not at all\" (Children's Cancer and Leukaemia Group [CCLG], 2023, p. 21), and ask again later, because how they feel \"can change over time\" (p. 21). A child can practise a short story to repeat, including \"I don't want to talk about it right now\" (Child Cancer Foundation, 2022, p. 9). When a lesson touches cancer or serious illness, \"allow the pupil time to talk and/or leave the room\" (CCLG, 2023, p. 32). If a nurse or counselor is at the table, they share how this works in school, without naming any child.\n\nWATCH FOR: Health is private. Nobody shares their own diagnosis or a colleague's; work from the cards. The scenarios are Amber's design.\n\nThe Social Emotional Teacher (2021) notes that students \"may seem confident and have high self-esteem, but not have an understanding of how to practice self-love.\""
    },
    {
     "id": "selfprac3",
-    "n": 28,
-    "img": "day4-28-selfprac3.jpg",
+    "n": 29,
+    "img": "day4-29-selfprac3.jpg",
     "notes": "DO: 5. Loving your body, for girls and boys (5 min): pairs write three things: what they could say to a girl or a boy who says they hate their body; one way their classroom can treat periods as a normal part of a healthy body, never a reason for shame; and one way to help boys love themselves and their bodies and say how they feel.\nWATCH FOR: Body talk can hurt someone with an eating disorder, in the room or in the class. Talk about bodies and health, never weight.\nSOURCE: López-Gil et al. (2023), JAMA Pediatrics, meta-analysis using the SCOFF screening questionnaire (girls 30.03%, boys 16.98%): screening results, not diagnoses. Discussion: boys are presumed to under-report, and current criteria miss behaviours more common in boys, such as building muscle mass to improve body image. The ideas are Amber's (20 Nov 2026)."
    },
    {
     "id": "s14",
-    "n": 29,
-    "img": "day4-29-s14.jpg",
+    "n": 30,
+    "img": "day4-30-s14.jpg",
     "notes": "WHY THIS WORKS: Comparing the old and new definition is metacognitive reflection (Week 9 slides, p. 12), which increases transfer (Week 11 slides, p. 16). Change is gradual, with advances and retreats (Strike & Posner, 1985, p. 221), so the definition is rewritten again at six months."
    },
    {
     "id": "definition",
-    "n": 30,
-    "img": "day4-30-definition.jpg",
-    "notes": "SAY: “Take out the definition you wrote before class. What would you add, cut, or change now, and what made you change it?”\nDO: Teachers re-rate their Where am I now? card one last time in class, look at their love map from Day 1, and rewrite their definition on a new card, then write one line: “The source or moment that changed my thinking was ___.” Collect both cards.\nSHOW: the four levels of the definition rubric, before teachers rewrite. Each teacher says which level their Day 1 definition and their new one reach; the facilitator scores them too and talks through any difference.\nWHY THIS WORKS: Self-assessments are more realistic when people are taught how to apply the criteria and get feedback from others (Brown & Harris, 2014, p. 25).\nWATCH FOR: Definitions that now include kinds of love beyond romance, love shown in action, love across cultures, and love as not controlling. See the rubric in the Facilitator guide."
+    "n": 31,
+    "img": "day4-31-definition.jpg",
+    "notes": "SAY: “Take out the definition you wrote before class. What would you add, cut, or change now, and what made you change it?”\nDO: Teachers re-rate their Where am I now? card one last time in class, look at their love map from Day 1, and rewrite their definition on a new card, then finish three lines: “I used to think love was ___. Now I think love is ___. The person or moment that changed my thinking was ___.” Collect both cards.\nAsli, an educator and HGSE student, asked for a space to write “how I used to think about love versus how I think about it now” and “who inspired them to change” (Asli, educator and HGSE student, interview with A. Bellou).\nSHOW: the four levels of the definition rubric, before teachers rewrite. Each teacher says which level their Day 1 definition and their new one reach; the facilitator scores them too and talks through any difference.\nWHY THIS WORKS: Self-assessments are more realistic when people are taught how to apply the criteria and get feedback from others (Brown & Harris, 2014, p. 25).\nWATCH FOR: Definitions that now include kinds of love beyond romance, love shown in action, love across cultures, and love as not controlling. See the rubric in the Facilitator guide."
    },
    {
     "id": "sgap",
-    "n": 31,
-    "img": "day4-31-sgap.jpg",
+    "n": 32,
+    "img": "day4-32-sgap.jpg",
     "notes": "Teachers look for the gaps in love in their own school and community, then brainstorm how to close them with the strategies from the four days. On Day 1 teachers found the gaps in their own understanding; now they look for the gaps in their school.\nGOALS: Goal 3 (loving spaces in three circles), Goal 4 (who is left out here).\nWHY THIS WORKS: Finding gaps in one's own school is transfer to one's own situation (Week 9 slides, p. 38), and naming the places in a school week builds sensitivity to occasions (Week 9 slides, p. 26) and frames the ideas as useful across places (Engle et al., 2012, p. 228). A school gap is an ill-structured problem with no single right answer, worked in pairs (Hmelo-Silver, 2004, pp. 235-237)."
    },
    {
     "id": "gapscan",
-    "n": 32,
-    "img": "day4-32-gapscan.jpg",
+    "n": 33,
+    "img": "day4-33-gapscan.jpg",
     "notes": "SAY: “This morning we asked who is left out in Afghanistan. Now we ask it about our own school. Where, and for whom, might love be missing, unhealthy, or not recognised?”\nDO: On a love gap sheet, teachers walk through one week at school, place by place, and note who might not feel loved or seen, using the three circles. They add the moment they noticed after Day 2, when a child did not seem to feel loved. No names. Teachers who are not teaching right now scan a school they know well, or an invented one; everyone else uses their own school, because that is where they will use these skills (transfer to their own context: Engle et al., 2012, p. 215; Grotzer, 2026, Week 5 slides, p. 11)."
    },
    {
     "id": "gapkind",
-    "n": 33,
-    "img": "day4-33-gapkind.jpg",
+    "n": 34,
+    "img": "day4-34-gapkind.jpg",
     "notes": "DO: Pairs, from the same school where possible, pick one gap and name its kind. Remind them of the women at the pool and of guan for “not recognised.” Then they map the Heart Hotel onto the gap.\nWATCH FOR: Gaps blamed on a family or a community (“those parents don’t care”). Ask the pair to look again with a loving perspective, as in Spot the love: what might that family’s love look like? Keep gaps to what the school can change. If a gap involves a named colleague or a safeguarding concern, it goes to the right person, not the wall.\nWHY THIS WORKS: Sorting gaps into kinds compares cases with different surface features, which helps teachers see the deep structure (Week 5 slides, p. 22). Using the Heart Hotel on a real gap maps the analogy to a new target. A loving perspective on families guards against essentializing groups (Week 3 slides, p. 18), and work with families needs trust and respect first (Mapp & Kuttner, 2013, p. 9)."
    },
    {
     "id": "gapmenu",
-    "n": 34,
-    "img": "day4-34-gapmenu.jpg",
+    "n": 35,
+    "img": "day4-35-gapmenu.jpg",
     "notes": "DO: Using the strategy menu, each pair lists at least three ways to close the gap, one in each circle if they can, and stars one idea to carry into their plan in step 16. Two ideas from the designer worth offering: a self-care corner in the classroom (fidgets, sparkly things, books, a quiet spot), and class love rules co-created with students as an analogy, so every child feels loved even when needs are opposite. Cultural consultants can be invited in where a gap touches a family’s culture.\n\nThree more from open school guides: welcome a new classmate in their language (say the name the way the family does; once the child is comfortable, invite them to teach the class how to say or sing something; staff learn a few words too; ask the child before explaining anything about them to the class) (UNHCR, 2021a, p. 3; U.S. Department of Education, 2023, p. 30; UNHCR, 2021b, p. 11). Keep an absent classmate present: their name on the register, their place kept, a daily postcard from one classmate (CCLG, 2023, pp. 24, 26). Small caring routines: an \"I care for myself when I...\" round, a gratitude chain (Random Acts of Kindness Foundation, n.d.), a Circle of Concern the class widens step by step (Making Caring Common & Doing Good Together, 2019)."
    },
    {
     "id": "gapwall",
-    "n": 35,
-    "img": "day4-35-gapwall.jpg",
+    "n": 36,
+    "img": "day4-36-gapwall.jpg",
     "notes": "DO: Pairs post the gap and the starred idea. Teachers walk past and add one sticky note to another pair’s idea.\nWHY THIS WORKS: Saying where else an idea would work asks teachers to look for new places to use it, a transfer move (Engle et al., 2012, p. 228)."
    },
    {
+    "id": "gapposter",
+    "n": 37,
+    "img": "day4-37-gapposter.jpg",
+    "notes": "DO: E. A poster to take back (optional, 10 min, or after class). Each teacher makes a poster for children who may not see themselves in their classroom, using the gap they found, and takes it back to class.\n\nSAY: Ben, a school counseling intern, loves posters like “everyone belongs here, or you are welcome here”, and suggested an activity: “what group do you feel like isn’t reflected in your classroom? And then you can, like, design a poster related to that”.\n\nWATCH FOR: Make it with or for that group, not about them. Check the words and images with a family or a cultural consultant from that community.\n\nSOURCE: (Ben, school counseling intern, interview with A. Bellou)."
+   },
+   {
     "id": "s15",
-    "n": 36,
-    "img": "day4-36-s15.jpg",
+    "n": 38,
+    "img": "day4-38-s15.jpg",
     "notes": "Each teacher designs a love intervention for their own classroom, to run over the next six months, starting from the gap they starred in step 15. This is transfer to their own situation: instead of copying one activity, teachers take the big ideas from the four days and build something that fits their children, their families, and their colleagues.\nWHY THIS WORKS: Transfer to one’s own situation (Week 9 slides, p. 38) and forward-reaching transfer (Week 11 slides, p. 19). Listing cues builds sensitivity to occasions, and the plan builds inclination to follow through (Week 9 slides, p. 26). Peer feedback with clear questions follows the course workshop format, and ongoing assessment works best when everyone takes part (Wiske, 1998, p. 79)."
    },
    {
     "id": "planform",
-    "n": 37,
-    "img": "day4-37-planform.jpg",
-    "notes": "SAY: “Take what you learned and make it yours. What will love look like in your classroom over the next six months?”\nDO: Fill in the plan: Gap (the gap I starred in step 15); Who (my class, and the families and colleagues around it); What (one or two routines or projects, for example a class Heart Hotel, a self-love routine, a “love we brought” wall with families, learning a few words and some culture from a new refugee student, or, on the days a classmate has chemotherapy, teaching the class about cancer and about being kind and understanding of pain, with the child’s and the family’s permission); Each circle (one move with colleagues, one with children, one with caregivers); Cues (two or three if-then lines, each tying a moment in my week to one move from my plan, for example “If there is a conflict at recess, then I will name each child’s feeling before we talk about what happened” or “If a caregiver comes to pickup, then I will tell them one thing their child did today”; then how often, for example every school day for the first two weeks; moments to start from: morning arrival, a conflict at recess, a family pickup, a team meeting); Evidence (what I will collect: children’s own words and drawings about love, notes from families, my reflections). If you are not a classroom teacher, plan for your role: a principal plans a school-wide move, a counselor a move for feelings, a nurse a move for health, a paraprofessional a move with the children they support. Give your plan a name and write the dates of the monthly check-ins on it. Everyone keeps a copy and hands one in.\nWHY THIS WORKS: If-then plans tie an action to a moment. Across 94 studies, forming them had “a medium-to-large effect on rates of goal attainment” (d = .65; Gollwitzer & Sheeran, n.d., p. 8). A review of teacher PD counts this kind of planning, which names the context and how often, as one of the mechanisms of effective PD (Sims et al., 2021, p. 21).\nFACILITATOR MOVE: Name each plan after its author (“Jamal’s morning check-in”) and refer back to it by name at the check-ins (Engle et al., 2012, p. 225)."
+    "n": 39,
+    "img": "day4-39-planform.jpg",
+    "notes": "SAY: “Take what you learned and make it yours. What will love look like in your classroom over the next six months?”\nDO: Fill in the plan: Gap (the gap I starred in step 15); Who (my class, and the families and colleagues around it); What (one or two routines or projects, for example a class Heart Hotel, a self-love routine, a “love we brought” wall with families, learning a few words and some culture from a new refugee student, or, on the days a classmate has chemotherapy, teaching the class about cancer and about being kind and understanding of pain, with the child’s and the family’s permission); Each circle (one move with colleagues, one with children, one with caregivers; a colleagues move could be to start or join a monthly staff circle, where the adults in the school sit in a circle and talk about the highs and lows of the month. Ben, a school counseling intern, said: “My school does that about once a month, and it’s amazing to come together as a group and sit in a circle” (Ben, school counseling intern, interview with A. Bellou)); Cues (two or three if-then lines, each tying a moment in my week to one move from my plan, for example “If there is a conflict at recess, then I will name each child’s feeling before we talk about what happened” or “If a caregiver comes to pickup, then I will tell them one thing their child did today”; then how often, for example every school day for the first two weeks; moments to start from: morning arrival, a conflict at recess, a family pickup, a team meeting); Evidence (what I will collect: children’s own words and drawings about love, notes from families, my reflections). If you are not a classroom teacher, plan for your role: a principal plans a school-wide move, a counselor a move for feelings, a nurse a move for health, a paraprofessional a move with the children they support. Give your plan a name and write the dates of the monthly check-ins on it. Everyone keeps a copy and hands one in.\nWHY THIS WORKS: If-then plans tie an action to a moment. Across 94 studies, forming them had “a medium-to-large effect on rates of goal attainment” (d = .65; Gollwitzer & Sheeran, n.d., p. 8). A review of teacher PD counts this kind of planning, which names the context and how often, as one of the mechanisms of effective PD (Sims et al., 2021, p. 21).\nFACILITATOR MOVE: Name each plan after its author (“Jamal’s morning check-in”) and refer back to it by name at the check-ins (Engle et al., 2012, p. 225)."
    },
    {
     "id": "feedback",
-    "n": 38,
-    "img": "day4-38-feedback.jpg",
+    "n": 40,
+    "img": "day4-40-feedback.jpg",
     "notes": "DO: Each teacher presents their plan for 3 minutes, and the group gives 4 minutes of feedback using the three questions and the loving-feedback card from Day 3 (validating, honest, challenging, kind, polite). The presenter holds the pink wand and chooses who speaks. Keep time strictly so all four get their turn.\nWATCH FOR: Plans that copy a PD activity unchanged. Ask: “What about your children, your families, and your school made you design it this way?”"
    },
    {
     "id": "endday",
-    "n": 39,
-    "img": "day4-39-endday.jpg",
+    "n": 41,
+    "img": "day4-41-endday.jpg",
     "notes": "DO: Each teacher says one word for love they learned from a colleague this week, and the name of their plan. Then an appreciation round: each teacher says one line to the person on their left, “I saw you when ___,” based only on what that person said or did in the room (their love word, their analogy, their hotel, a question they asked, how they helped their four), never on the top-hat slips or private stories. Anyone may say “I’ll pass, thank you.” Listeners notice where in their body they feel being seen; it goes on the body outline one last time.\nSAY: “This is the last day together; the next meeting is your first check-in. Bring your plan, and bring what you notice.”\nWHY THIS WORKS: It keeps the first agreement (what is shared here stays here), lets people opt out without social cost (Grotzer, 2026, Week 3 slides, p. 56), and ends by modelling the skill teachers take back to class: noticing someone and telling them."
    },
    {
     "id": "next",
-    "n": 40,
-    "img": "day4-40-next.jpg",
-    "notes": "Walk teachers through the timeline so nobody leaves thinking the PD ends today.\nFirst two weeks: one move in each circle (colleagues: offer and receive; children: one routine, one child; caregivers: learn their way of love).\nSix months: run the intervention, with a short check-in every month (set the dates before teachers leave today). Each check-in opens with two minutes of recall from memory, then works like coaching on one move from the plan: what happened, what got in the way, what to try next. School teams come together where they can. Training alone rarely changes practice: “Training (no matter how well done) by itself is an ineffective implementation method” (Fixsen et al., 2005, p. 70), and across 60 causal studies, coaching improved teachers’ instruction (Kraft et al., 2018). Each check-in also brings a reminder that frames it wide again (Engle et al., 2012, p. 227), and support from the principal and families (Bransford & Schwartz, 1999, p. 82). Transfer is not automatic and needs considerable support (Grotzer & Forshaw, 2021, p. 7).\nAt six months, the near-transfer check-in (the PD measures near transfer only): tell the story of the intervention through noticing, fitting, following through, and learning (Grotzer & Forshaw, 2021, p. 9); meet a new case like the ones practised in the PD, rate confidence, learn from resources, and revise (Bransford & Schwartz, 1999, pp. 69, 91); rewrite the definition a third time; say where love showed up beyond the plan."
+    "n": 42,
+    "img": "day4-42-next.jpg",
+    "notes": "Walk teachers through the timeline so nobody leaves thinking the PD ends today.\nFirst two weeks: one move in each circle (colleagues: offer and receive; children: one routine, one child; caregivers: learn their way of love, or put up a classroom love wall for families, next slide).\nSix months: run the intervention, with a short check-in every month (set the dates before teachers leave today). Each check-in opens with two minutes of recall from memory, then works like coaching on one move from the plan: what happened, what got in the way, what to try next. School teams come together where they can. A staff circle once a month also helps: the adults in the school sit in a circle and talk about the highs and lows of the month. Ben’s school does this: “My school does that about once a month, and it’s amazing to come together as a group and sit in a circle” (Ben, school counseling intern, interview with A. Bellou). Training alone rarely changes practice: “Training (no matter how well done) by itself is an ineffective implementation method” (Fixsen et al., 2005, p. 70), and across 60 causal studies, coaching improved teachers’ instruction (Kraft et al., 2018). Each check-in also brings a reminder that frames it wide again (Engle et al., 2012, p. 227), and support from the principal and families (Bransford & Schwartz, 1999, p. 82). Transfer is not automatic and needs considerable support (Grotzer & Forshaw, 2021, p. 7).\nAt six months, the near-transfer check-in (the PD measures near transfer only): tell the story of the intervention through noticing, fitting, following through, and learning (Grotzer & Forshaw, 2021, p. 9); meet a new case like the ones practised in the PD, rate confidence, learn from resources, and revise (Bransford & Schwartz, 1999, pp. 69, 91); rewrite the definition a third time; say where love showed up beyond the plan."
+   },
+   {
+    "id": "lovewallhome",
+    "n": 43,
+    "img": "day4-43-lovewallhome.jpg",
+    "notes": "DO: Offer this as a second caregivers move for the first two weeks, next to asking one caregiver how love is shown in their family. Put up a love wall in your classroom, like the one in the PD, and invite families to add to it at open house. Families who cannot come can send a short note: what does love look like in your home? Use the half-page “Love at home” note from the materials kit.\n\nSAY: Asli, an educator and HGSE student, suggested that families “come see this wall of like, what does love mean to you, community art project, and like pitch in and add to it”, or “write down what love, like love looks like in their home, and send that to the teacher so the teacher is aware”.\n\nWATCH FOR: No children’s names on the wall. Adding is always optional for families too.\n\nSOURCE: (Asli, educator and HGSE student, interview with A. Bellou)."
    },
    {
     "id": "sources",
-    "n": 41,
-    "img": "day4-41-sources.jpg",
+    "n": 44,
+    "img": "day4-44-sources.jpg",
     "notes": "Full APA references for every source are in the Sources section of the Facilitator guide."
    },
    {
     "id": "sources2",
-    "n": 42,
-    "img": "day4-42-sources2.jpg",
+    "n": 45,
+    "img": "day4-45-sources2.jpg",
     "notes": "Full APA references for every source are in the Sources section of the Facilitator guide. These open guides were added for step 13C (when someone is sick) and the step 15 strategy menu."
    }
   ]
