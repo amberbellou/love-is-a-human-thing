@@ -12,7 +12,7 @@
     "id": "shape",
     "n": 2,
     "img": "overview-02-shape.jpg",
-    "notes": "SAY: The PD has three parts. Teachers do a welcome survey and homework before class, spend four days together, and then run a love intervention they planned themselves for six months, with a short check-in every month.\n\nThe three circles run through all of it: colleagues who trust each other and give kind feedback, children who feel seen and safe, and caregivers welcomed with their whole world."
+    "notes": "SAY: The PD has three parts. Teachers do a welcome survey and homework before class, spend four days together, and then run a love intervention they planned themselves for six months, with a short check-in every month.\n\nYou at the center and three circles run through all of it: love for yourself, your family, your life, your work, and your spirit if it matters to you; then colleagues who trust each other and give kind feedback, children who feel seen and safe, and caregivers welcomed with their whole world."
    },
    {
     "id": "pilot",
@@ -114,7 +114,7 @@
     "id": "day3",
     "n": 19,
     "img": "overview-19-day3.jpg",
-    "notes": "The day moves from a hotel for yourself, to one student, to your group, then a love song, loving spaces in three circles, and the scenario workshop with a cultural consultant in each group. Times are a guide."
+    "notes": "The day moves from a hotel for yourself, to one student, to your group, then a love song, loving spaces with you at the center and three circles around you, and the scenario workshop with a cultural consultant in each group. Times are a guide."
    },
    {
     "id": "day4",
@@ -750,153 +750,159 @@
     "notes": "WHY THIS WORKS: Successful PD has teachers do activities like the ones they will use with students (NRC, 2000, p. 204), and the offer-and-receive round practises feedback, one of the most effective teaching tools (Week 8 slides, p. 18). With families, meaningful engagement needs trust and respect first (Mapp & Kuttner, 2013, p. 9)."
    },
    {
-    "id": "circle1",
+    "id": "circle0",
     "n": 20,
-    "img": "day3-20-circle1.jpg",
+    "img": "day3-20-circle0.jpg",
+    "notes": "SAY: “The three circles start with you. Love for yourself, for your family, for your life and your work, and for whatever feeds your spirit, is what you bring into school. This page is yours. No one will read it.”\n\nDO: 5 minutes, alone, in silence. Paper only.\n\nWATCH FOR: The spirit line is optional and private (faith, prayer, a spiritual practice, nature, music, silence). People of every faith and of none are in the room: never ask anyone to name a religion or to share the page. If the page brings up something painful, point to the mental health support card from Day 1."
+   },
+   {
+    "id": "circle1",
+    "n": 21,
+    "img": "day3-21-circle1.jpg",
     "notes": "DO: Play the video from the link (it may not play inside the slide; open it in a browser). It is about couples, but ask teachers to hear it as being about colleagues.\n\nSAY: “The video says ‘Good criticism is the salvation not the end of love.’ When has feedback from a colleague felt like care? When did it feel like an attack?”\n\nWATCH FOR: The animation shows a couple in bed (nothing explicit). Mention it before playing. Keep the talk on professional relationships.\n\nTALK IN FOURS: 3 min, after the video. “When has feedback from a colleague felt like care, and when did it feel like an attack?” Then pairs from the four do the offer-and-receive round."
    },
    {
     "id": "lovingfb",
-    "n": 21,
-    "img": "day3-21-lovingfb.jpg",
+    "n": 22,
+    "img": "day3-22-lovingfb.jpg",
     "notes": "SAY: \"The video said good criticism is the salvation, not the end, of love. Here is how we give it to each other.\"\n\nDO: The receiver holds the pink wand, says \"thank you\" without defending, and chooses what to keep. Use this card in the offer-and-receive round, the scenario debriefs, and the Day 4 plan feedback.\n\nWHY THIS WORKS: Feedback is \"one of the most powerful influences on learning and achievement, but this impact can be either positive or negative\" (Hattie & Timperley, 2007, p. 81); praise on its own does little (p. 84), so validation names something specific. Three questions guide it: \"Where am I going? … How am I going? … Where to next?\" (p. 86). The School of Life (2017): good love means taking turns as a \"really kind teacher\" and a \"deeply open minded, undefensive student.\""
    },
    {
     "id": "offer",
-    "n": 22,
-    "img": "day3-22-offer.jpg",
+    "n": 23,
+    "img": "day3-23-offer.jpg",
     "notes": "DO: Pairs practise an offer and receive round: one shares a small teaching problem, the other listens fully, then gives feedback with the loving-feedback card (validate, be honest, challenge); swap. Debrief: what made it feel kind, and what made it useful?\n\nWHY THIS WORKS: The offer-and-receive round practises feedback, one of the most effective teaching tools (Week 8 slides, p. 18)."
    },
    {
     "id": "together",
-    "n": 23,
-    "img": "day3-23-together.jpg",
+    "n": 24,
+    "img": "day3-24-together.jpg",
     "notes": "Use after the offer-and-receive round. “unites person” is the book’s own wording. The book was written for marriage preparation around 1990; say where it comes from."
    },
    {
     "id": "circle2",
-    "n": 24,
-    "img": "day3-24-circle2.jpg",
+    "n": 25,
+    "img": "day3-25-circle2.jpg",
     "notes": "DO: Read Josh Parker’s three short vignettes (Education Week, 2017: https://www.edweek.org/teaching-learning/opinion-love-and-teaching-a-transformational-connection/2017/02). A student once asked him, “You really love us don’t you?”, because he was there almost every day, dressed up, and helped them with their problems. Parker’s advice: “Treat them. Talk to them. Listen.”\n\nThen each teacher names one child who may not feel loved at school and one small daily signal they could send that child. Then the henna near-miss on the next slide (5 min)."
    },
    {
     "id": "checkin",
-    "n": 25,
-    "img": "day3-25-checkin.jpg",
+    "n": 26,
+    "img": "day3-26-checkin.jpg",
     "notes": "SAY: Esveide taught ninth-grade English to English language learners. She described students who came to class every day without a bag or a pencil. When a teacher checked in on them and cared about their progress, some of them began to take part, because they felt that this adult cared about them, and they wanted to show up for themselves more (Esveide, former ninth-grade English teacher of English language learners, conversation with A. Bellou, 11 November 2026).\n\nDO: Teachers go back to the child they named on the last slide. One of the small daily signals becomes a check-in about that child’s progress, and each teacher says when they will do it.\n\nWATCH FOR: Esveide’s students were about 14. With children aged 6 to 12 the check-in is the same, in shorter words. This is Amber’s summary of the conversation, not Esveide’s exact words, so do not present it as a quote."
    },
    {
     "id": "henna",
-    "n": 26,
-    "img": "day3-26-henna.jpg",
+    "n": 27,
+    "img": "day3-27-henna.jpg",
     "notes": "SAY: \"Both teachers comfort her and both want her to fit in. What is different underneath?\"\nLISTEN FOR: Teacher A asks the child and her family to change; Teacher B changes the room.\nNOTE: A true story from Amber's own childhood in a French primary school; she had Teacher A. Share that only if Amber is the facilitator or has agreed.\nWHY THIS WORKS: A pair that looks alike but differs underneath helps teachers tell love apart from closely related things (Grotzer, 2026, Week 2 slides, p. 28)."
    },
    {
     "id": "circle3",
-    "n": 27,
-    "img": "day3-27-circle3.jpg",
+    "n": 28,
+    "img": "day3-28-circle3.jpg",
     "notes": "SAY: López Quintas writes that truly loving someone means also forming bonds with their family, culture, beliefs, rites, and celebrations (López Quintas, 2004, p. 73). He writes about love between partners; we apply it to teachers and families. He contrasts two stances: generous (respect, a little distance, both sides offer and receive) and grabbing (control, using the other person). His own words for the two stances are \"ecstasy\" and \"vertigo\"; \"grabbing\" is this PD's word.\n\nWHY THIS WORKS: With families, meaningful engagement needs trust and respect first (Mapp & Kuttner, 2013, p. 9)."
    },
    {
     "id": "grab",
-    "n": 28,
-    "img": "day3-28-grab.jpg",
+    "n": 29,
+    "img": "day3-29-grab.jpg",
     "notes": "DO: Generous or grabbing? Tables sort the six scenario cards. López Quintas contrasts two stances: generous (respect, a little distance, both sides offer and receive) and grabbing (control, using the other person). His own words for the two stances are \"ecstasy\" and \"vertigo\"; \"grabbing\" is this PD's word. Tables decide which stance each teacher response shows and rewrite the grabbing ones.\n\nCard 4 in full: “A family says love is shown by working hard and feeding the children, not by saying it. The teacher asks how the child can show that love at school.”\n\nWATCH FOR: Judging caregivers who show love differently. Return to the “Love we brought” wall and the Dakota Grandfather’s words about showing love."
    },
    {
     "id": "s11",
-    "n": 29,
-    "img": "day3-29-s11.jpg",
+    "n": 30,
+    "img": "day3-30-s11.jpg",
     "notes": "A cultural consultant from each community joins its group (see the Facilitator guide).\n\nTIMING: open 5, show 5, pairs 5, plan 15, play it once 6, talk 6, play it again 6, debrief 12, link 7, commit 8. If time runs short, shorten the plan. Keep the second play and the debrief.\n\nWHY THIS WORKS: This is problem-based learning: an ill-structured problem with no single right answer, worked in groups, with the facilitator coaching by structuring and problematizing (Week 7 slides, p. 6; Hmelo-Silver, 2004, pp. 235-237; Reiser, 2004, p. 273). Role-play is a safe space to take risks with lowered real-world consequences (Gee, 2003, p. 222); in family-engagement training, 18 of 39 studies used role plays or simulated experiences, and training on communication, cultural awareness, and relationships had significant effects, though the review did not test whether role play itself made the difference (Smith & Sheridan, 2019, pp. 139-140). Do not essentialize groups (Week 3 slides, p. 18; Rogoff, 2014, p. 79). Watch for unequal participation from status differences (Barron & Darling-Hammond, 2008, excerpt p. 11)."
    },
    {
     "id": "scenintro",
-    "n": 30,
-    "img": "day3-30-scenintro.jpg",
+    "n": 31,
+    "img": "day3-31-scenintro.jpg",
     "notes": "SAY: “Your job is not to fix the child. It is to make the child, the caregiver, and your colleagues all feel loved, and to build a loving way of working together. Today we practise one thing: asking before offering.”\n\nDO: Four groups, four scenarios. Each scenario has two layers: a disagreement or a lack of love between the professionals, and a strain between the child and the caregiver and the school. Groups work out solutions, decide what they would say to each person, and plan both conversations. Then they choose the harder one and play it twice."
    },
    {
     "id": "scenrules",
-    "n": 31,
-    "img": "day3-31-scenrules.jpg",
+    "n": 32,
+    "img": "day3-32-scenrules.jpg",
     "notes": "WATCH FOR: The identity is never the problem; the adults’ responses are. No imitating accents, disabilities, or ceremonies in role-play. Teachers who share a child’s background may help, and still bring their own assumptions. Ask often: “How would we find out what this child and this family want?”\n\nCultural consultants: each sits with their scenario group, answers questions, joins the role-play debrief, and can stop or correct anything that goes wrong. Remind everyone that one person cannot speak for a whole community.\n\nSet these rules before groups start, and say how to pass or swap roles; role-play the adults’ conversations."
    },
    {
     "id": "leo",
-    "n": 32,
-    "img": "day3-32-leo.jpg",
+    "n": 33,
+    "img": "day3-33-leo.jpg",
     "notes": "DO: Two facilitators play both versions out loud (2 min). Tables name what changed (2 min). Then name the three things to listen for today: say something true and warm, describe what you saw, ask before you offer (1 min).\n\nSAY: “Leo is invented, and he is not one of today’s four scenarios. Watch the same conversation twice. What changed?”\n\nWATCH FOR: The second version is one good way, not the only one. Groups should use their own words later, not copy these lines.\n\nWHY THIS WORKS: People new to a skill learn from a worked example before they try it themselves (Kirschner et al., 2006, p. 80). The Leo conversation is a design choice."
    },
    {
     "id": "lashout",
-    "n": 33,
-    "img": "day3-33-lashout.jpg",
+    "n": 34,
+    "img": "day3-34-lashout.jpg",
     "notes": "DO: Practise (minutes 10 to 15, in pairs, before the role-play): one person plays an upset child and the other says the three lines in their own words, then swap.\n\nSAY: A student once shouted insults at Benita across the whole room. She waited until the student finished, and then said the three things on the slide. That afternoon the student told her: “You were right. My mama made me mad before I got into school.”\n\nWATCH FOR: Benita’s student was 15. With children aged 6 to 12, keep the same three steps and make the words shorter. The second step needs another adult who is ready to receive the child, so groups name who that is in their school.\n\nSOURCE: (Benita, teacher and dean, interview with A. Bellou)."
    },
    {
     "id": "sofia",
-    "n": 34,
-    "img": "day3-34-sofia.jpg",
+    "n": 35,
+    "img": "day3-35-sofia.jpg",
     "notes": "Teachers in this group read the Sofia scenario page and their own role card the evening before. Have spare copies ready. The disability cultural consultant (for example a disabled adult or disability advocate) sits with this group.\n\nWATCH FOR: The identity is never the problem; the adults’ responses are. No imitating disabilities in role-play. Ask often: “How would we find out what this child and this family want?”"
    },
    {
     "id": "malik",
-    "n": 35,
-    "img": "day3-35-malik.jpg",
+    "n": 36,
+    "img": "day3-36-malik.jpg",
     "notes": "Teachers in this group read the Malik scenario page and their own role card the evening before. Have spare copies ready. The neurodivergent cultural consultant (for example an autistic adult) sits with this group.\n\nWATCH FOR: One autistic child is not every autistic child. No imitating disabilities in role-play. Ask often: “How would we find out what this child and this family want?”"
    },
    {
     "id": "amal",
-    "n": 36,
-    "img": "day3-36-amal.jpg",
+    "n": 37,
+    "img": "day3-37-amal.jpg",
     "notes": "Teachers in this group read the Amal scenario page and their own role card the evening before. Have spare copies ready. The refugee-community cultural consultant (for example a member of a local refugee community) sits with this group.\n\nWATCH FOR: No imitating accents in role-play. Teachers who share a child’s background may help, and still bring their own assumptions. Ask often: “How would we find out what this child and this family want?”"
    },
    {
     "id": "wanbli",
-    "n": 37,
-    "img": "day3-37-wanbli.jpg",
+    "n": 38,
+    "img": "day3-38-wanbli.jpg",
     "notes": "Teachers in this group read the Wanbli scenario page and their own role card the evening before. Have spare copies ready. A member of the Lakota nation (or of the local nation that replaces this scenario) sits with this group as cultural consultant.\n\nFor the Lakota scenario: Iron Cloud Two Dogs (2023) writes that Lakota children were traditionally treated as sacred, never hit and always spoken to gently (p. 1); that people see a responsibility to be a good relative to all (p. 2); that being heard by someone fully present can be healing, and words must be chosen carefully (p. 3). She also warns that some Lakota knowledge cannot be written down or discussed publicly (p. 4). If your school serves another Indigenous nation, swap in that nation only with guidance from its community and its cultural consultant.\n\nWATCH FOR: No imitating ceremonies in role-play."
    },
    {
     "id": "scentask",
-    "n": 38,
-    "img": "day3-38-scentask.jpg",
+    "n": 39,
+    "img": "day3-39-scentask.jpg",
     "notes": "DO: Plan (15 min). Two silent minutes: each person writes where love is missing, unhealthy, or complicated for the child, the caregiver, and each colleague. Then each person says one thing that only their role would notice. The group plans both conversations, the professionals’ and the one with the caregiver, and writes one thing it would say to each character. Use the Heart Hotel: how do we open the door to this child and this family, what door needs closing, and where do they need room to choose? Add the line from “Bring them back in love” (next slide). Agree on the first question to ask. The cultural consultant answers the group’s questions.\n\nPLAY IT ONCE (6 min): The group chooses the harder of its two conversations. Each person plays the professional closest to their own job, and the observer comes from a different role. Pause one time and ask, “What are two things they could say now?” Then go on.\n\nTALK (6 min): The observer reads out the exact words they wrote down. The group chooses one thing to change.\n\nPLAY IT AGAIN (6 min): The same conversation, with a different person in the hardest role. The other conversation stays as a written plan.\n\nKeep time visibly; call out each transition. If time runs short, shorten the plan and keep the second play.\n\nWHY THIS WORKS: In a rehearsal, the teacher educator or other participants “can pause instruction to highlight features, reflect on decisions, or explore alternatives” (Hawthorne & Gruver, 2023, p. 2). In a meta-analysis of simulations in higher education, “role plays and using virtual objects had moderate effects on learning” (Chernikova et al., 2020, p. 518)."
    },
    {
     "id": "backinlove",
-    "n": 39,
-    "img": "day3-39-backinlove.jpg",
+    "n": 40,
+    "img": "day3-40-backinlove.jpg",
     "notes": "DO: During the plan (minutes 15 to 30), each group adds one line to its plan: if this child is sent out of class, kept in at recess, or sent home, who checks on the child and the caregiver while they are away, and what are the first words the child hears on the way back in? Groups write those words down and read them aloud to each other.\n\nSAY: Benita, a dean, on what schools forget after a child is sent home: “when you send a child home, you’ve got to bring them back in love.” And: “Well, did we bring them back in love? Did we check on the parents? Did we check on the child while they’re suspended?” While a student was out she phoned to ask about the work, and then: “Are you okay? Do you have something to eat?”\n\nWATCH FOR: This is about the return, and it does not ask whether the consequence was right. Keep the group on the words the child and the caregiver hear.\n\nSOURCE: (Benita, teacher and dean, interview with A. Bellou)."
    },
    {
     "id": "scendebrief",
-    "n": 40,
-    "img": "day3-40-scendebrief.jpg",
+    "n": 41,
+    "img": "day3-41-scendebrief.jpg",
     "notes": "DO: Step out (2 min): each person says their own name and one thing they are leaving with the role. What worked (4 min): the people who played the caregiver and the colleagues speak first. Why (3 min). Keep it (3 min): each group writes one sentence, and the cultural consultant adds or corrects.\n\nWATCH FOR: Talk about the lines, not about who acted well. Nobody has to say whether the role was close to their own life. If someone is upset, offer the calm corner.\n\nWHY THIS WORKS: Students who work on a problem also need time to reflect on what they learned from it (Hmelo-Silver, 2004, pp. 235-237). The four questions are a design choice."
    },
    {
     "id": "scencommit",
-    "n": 41,
-    "img": "day3-41-scencommit.jpg",
+    "n": 42,
+    "img": "day3-42-scencommit.jpg",
     "notes": "DO: Link (7 min): pair up groups with different scenarios, for example Sofia with Amal, and Malik with Wanbli. Each group tells its case in one minute, then both groups look for what is the same underneath. Commit (8 min): each teacher writes one line, “If ___ happens at school, then I will ask ___,” and says it out loud to a partner. The partner checks that it names a real moment in the week and a real question.\n\nWATCH FOR: “The same underneath” is about what the adults did, such as deciding before asking. It is never that the children or the communities are the same.\n\nWHY THIS WORKS: Comparing several examples helps people see what they share even when they look different (Week 5 slides, p. 22). If-then plans help people act (Gollwitzer & Sheeran, n.d., p. 8)."
    },
    {
     "id": "endday",
-    "n": 42,
-    "img": "day3-42-endday.jpg",
+    "n": 43,
+    "img": "day3-43-endday.jpg",
     "notes": "DO: Teachers take out their Where am I now? card and re-rate the four statements in a new colour, looking at the goals on the wall. Then they write: “Something I know now that I didn’t know this morning is ___, and something I still don’t know is ___. Tomorrow I will look at ___.”\n\nSAY: “Copy your if-then line from step 11 onto your pocket card, so you can take it home. Then write it on a sticky note, and put it by the door as you leave.”\nThis end-of-day rating is reflection for the teacher, not evidence of learning: right after learning, people feel surer than they later turn out to be (Roediger & Karpicke, 2006, p. 249), and fluent performance “can be misleading” (Dunlosky, 2013, p. 16). The step 14 and six-month ratings, checked against the definitions, are the evidence."
    },
    {
     "id": "letter3",
-    "n": 43,
-    "img": "day3-43-letter3.jpg",
+    "n": 44,
+    "img": "day3-44-letter3.jpg",
     "notes": "SAY: “Think of someone whose work you count on and who may not hear thank you.”\n\nTELL: Rachid, a specialized educator, once told a tired team that he was impressed by their work. Two of them came to him afterwards: “Never ever someone thanked us for what we did.” His advice: “Even if it’s a small thing, tell people.” (Rachid, specialized educator, interview with A. Bellou).\n\nWATCH FOR: Thank the person for something true that you saw. The letters are private. Nobody reads one aloud or says who it is for, and sending it is a choice. Anyone may skip a letter.\n\nSOURCE: Amber’s idea."
    },
    {
     "id": "sources",
-    "n": 44,
-    "img": "day3-44-sources.jpg",
+    "n": 45,
+    "img": "day3-45-sources.jpg",
     "notes": "Short forms only. Full APA references are in the Sources table on the PD site."
    }
   ]
@@ -1100,7 +1106,7 @@
     "id": "sgap",
     "n": 33,
     "img": "day4-33-sgap.jpg",
-    "notes": "Each school team sits together and builds one big Heart Hotel that shows a loving day at their school, from start to end (Amber’s idea). The parts of the day go across the top. The floors are the people who need to feel loved, as in Kayte’s hotel with floors (Day 3). The empty boxes show where love is missing. On Day 1 teachers found the gaps in their own understanding; now they look for the gaps in their school. Anyone who came alone builds with others who came alone.\nGOALS: Goal 3 (loving spaces in three circles), Goal 4 (who is left out here).\nWHY THIS WORKS: Finding gaps in one’s own school is transfer to one’s own situation (Week 9 slides, p. 38), and naming the moments in a school day builds sensitivity to occasions (Week 9 slides, p. 26) and frames the ideas as useful across places (Engle et al., 2012, p. 228). A school gap is an ill-structured problem with no single right answer, worked in groups (Hmelo-Silver, 2004, pp. 235-237). The floors, the parts of the day, and the timing are design choices."
+    "notes": "Each school team sits together and builds one big Heart Hotel that shows a loving day at their school, from start to end (Amber’s idea). The parts of the day go across the top. The floors are the people who need to feel loved, as in Kayte’s hotel with floors (Day 3). The empty boxes show where love is missing. On Day 1 teachers found the gaps in their own understanding; now they look for the gaps in their school. Anyone who came alone builds with others who came alone.\nGOALS: Goal 3 (loving spaces, starting with you), Goal 4 (who is left out here).\nWHY THIS WORKS: Finding gaps in one’s own school is transfer to one’s own situation (Week 9 slides, p. 38), and naming the moments in a school day builds sensitivity to occasions (Week 9 slides, p. 26) and frames the ideas as useful across places (Engle et al., 2012, p. 228). A school gap is an ill-structured problem with no single right answer, worked in groups (Hmelo-Silver, 2004, pp. 235-237). The floors, the parts of the day, and the timing are design choices."
    },
    {
     "id": "lovingday",
@@ -1148,7 +1154,7 @@
     "id": "planform",
     "n": 41,
     "img": "day4-41-planform.jpg",
-    "notes": "SAY: “Take what you learned and make it yours. Which box of your Loving Day will you make real, and what will it look like over the next six months?”\nDO: Fill in the plan: Gap (the box I chose from our Loving Day); Who (my class, and the families and colleagues around it); What (one or two routines or projects, for example a class Heart Hotel, a self-love routine, a “love we brought” wall with families, learning a few words and some culture from a new refugee student, or, on the days a classmate has chemotherapy, teaching the class about cancer and about being kind and understanding of pain, with the child’s and the family’s permission); Each circle (one move with colleagues, one with children, one with caregivers; a colleagues move could be to start or join a monthly staff circle, where the adults in the school sit in a circle and talk about the highs and lows of the month. Ben, a school counseling intern, said: “My school does that about once a month, and it’s amazing to come together as a group and sit in a circle” (Ben, school counseling intern, interview with A. Bellou)); Cues (two or three if-then lines, each tying a moment in my week to one move from my plan, for example “If there is a conflict at recess, then I will name each child’s feeling before we talk about what happened” or “If a caregiver comes to pickup, then I will tell them one thing their child did today”; then how often, for example every school day for the first two weeks; moments to start from: morning arrival, a conflict at recess, a family pickup, a team meeting); Evidence (what I will collect: children’s own words and drawings about love, notes from families, my reflections). If you are not a classroom teacher, plan for your role: a principal plans a school-wide move, a counselor a move for feelings, a nurse a move for health, a paraprofessional a move with the children they support, a bus driver a move for arrival and going home, the lunch staff a move for lunch, the front desk a move for families. Give your plan a name and write the dates of the monthly check-ins on it. Everyone keeps a copy and hands one in.\nWHY THIS WORKS: If-then plans tie an action to a moment. Across 94 studies, forming them had “a medium-to-large effect on rates of goal attainment” (d = .65; Gollwitzer & Sheeran, n.d., p. 8). A review of teacher PD counts this kind of planning, which names the context and how often, as one of the mechanisms of effective PD (Sims et al., 2021, p. 21).\nFACILITATOR MOVE: Name each plan after its author (“Jamal’s morning check-in”) and refer back to it by name at the check-ins (Engle et al., 2012, p. 225)."
+    "notes": "SAY: “Take what you learned and make it yours. Which box of your Loving Day will you make real, and what will it look like over the next six months?”\nDO: Fill in the plan: Gap (the box I chose from our Loving Day); Who (my class, and the families and colleagues around it); What (one or two routines or projects, for example a class Heart Hotel, a self-love routine, a “love we brought” wall with families, learning a few words and some culture from a new refugee student, or, on the days a classmate has chemotherapy, teaching the class about cancer and about being kind and understanding of pain, with the child’s and the family’s permission); You and each circle (one move for yourself, such as a self-love routine of your own, time with someone you love, or a practice that feeds your spirit; one move with colleagues, one with children, one with caregivers; a colleagues move could be to start or join a monthly staff circle, where the adults in the school sit in a circle and talk about the highs and lows of the month. Ben, a school counseling intern, said: “My school does that about once a month, and it’s amazing to come together as a group and sit in a circle” (Ben, school counseling intern, interview with A. Bellou)); Cues (two or three if-then lines, each tying a moment in my week to one move from my plan, for example “If there is a conflict at recess, then I will name each child’s feeling before we talk about what happened” or “If a caregiver comes to pickup, then I will tell them one thing their child did today”; then how often, for example every school day for the first two weeks; moments to start from: morning arrival, a conflict at recess, a family pickup, a team meeting); Evidence (what I will collect: children’s own words and drawings about love, notes from families, my reflections). If you are not a classroom teacher, plan for your role: a principal plans a school-wide move, a counselor a move for feelings, a nurse a move for health, a paraprofessional a move with the children they support, a bus driver a move for arrival and going home, the lunch staff a move for lunch, the front desk a move for families. Give your plan a name and write the dates of the monthly check-ins on it. Everyone keeps a copy and hands one in.\nWHY THIS WORKS: If-then plans tie an action to a moment. Across 94 studies, forming them had “a medium-to-large effect on rates of goal attainment” (d = .65; Gollwitzer & Sheeran, n.d., p. 8). A review of teacher PD counts this kind of planning, which names the context and how often, as one of the mechanisms of effective PD (Sims et al., 2021, p. 21).\nFACILITATOR MOVE: Name each plan after its author (“Jamal’s morning check-in”) and refer back to it by name at the check-ins (Engle et al., 2012, p. 225)."
    },
    {
     "id": "teamplan",
@@ -1190,7 +1196,7 @@
     "id": "next",
     "n": 48,
     "img": "day4-48-next.jpg",
-    "notes": "Walk teachers through the timeline so nobody leaves thinking the PD ends today.\nFirst two weeks: the team opens its Love Kit (hang the Loving Day hotel where the staff will see it and invite colleagues who were not here to add to it, make the poster or the love wall, hold the first staff circle, send the letters people want to send). Then one move in each circle (colleagues: offer and receive; children: one routine, one child; caregivers: learn their way of love, or put up a classroom love wall for families, next slide).\nSix months: run the intervention, with a short check-in every month (set the dates before teachers leave today). Each check-in opens with two minutes of recall from memory, then works like coaching on one move from the plan: what happened, what got in the way, what to try next. School teams come together, with their Loving Day hotel: which boxes are real now, and which are still empty? A staff circle once a month also helps: the adults in the school sit in a circle and talk about the highs and lows of the month. Ben’s school does this: “My school does that about once a month, and it’s amazing to come together as a group and sit in a circle” (Ben, school counseling intern, interview with A. Bellou). Training alone rarely changes practice: “Training (no matter how well done) by itself is an ineffective implementation method” (Fixsen et al., 2005, p. 70), and across 60 causal studies, coaching improved teachers’ instruction (Kraft et al., 2018). Each check-in also brings a reminder that frames it wide again (Engle et al., 2012, p. 227), and support from the principal and families (Bransford & Schwartz, 1999, p. 82). Transfer is not automatic and needs considerable support (Grotzer & Forshaw, 2021, p. 7).\nAt six months, the near-transfer check-in (the PD measures near transfer only): tell the story of the intervention through noticing, fitting, following through, and learning (Grotzer & Forshaw, 2021, p. 9); meet a new case like the ones practised in the PD, rate confidence, learn from resources, and revise (Bransford & Schwartz, 1999, pp. 69, 91); rewrite the definition a third time; re-rate the Where am I now? card; open the letter to yourself; say where love showed up beyond the plan."
+    "notes": "Walk teachers through the timeline so nobody leaves thinking the PD ends today.\nFirst two weeks: the team opens its Love Kit (hang the Loving Day hotel where the staff will see it and invite colleagues who were not here to add to it, make the poster or the love wall, hold the first staff circle, send the letters people want to send). Then one move for yourself and one in each circle (you: a routine of your own, someone you love, or what feeds your spirit; colleagues: offer and receive; children: one routine, one child; caregivers: learn their way of love, or put up a classroom love wall for families, next slide).\nSix months: run the intervention, with a short check-in every month (set the dates before teachers leave today). Each check-in opens with two minutes of recall from memory, then works like coaching on one move from the plan: what happened, what got in the way, what to try next. School teams come together, with their Loving Day hotel: which boxes are real now, and which are still empty? A staff circle once a month also helps: the adults in the school sit in a circle and talk about the highs and lows of the month. Ben’s school does this: “My school does that about once a month, and it’s amazing to come together as a group and sit in a circle” (Ben, school counseling intern, interview with A. Bellou). Training alone rarely changes practice: “Training (no matter how well done) by itself is an ineffective implementation method” (Fixsen et al., 2005, p. 70), and across 60 causal studies, coaching improved teachers’ instruction (Kraft et al., 2018). Each check-in also brings a reminder that frames it wide again (Engle et al., 2012, p. 227), and support from the principal and families (Bransford & Schwartz, 1999, p. 82). Transfer is not automatic and needs considerable support (Grotzer & Forshaw, 2021, p. 7).\nAt six months, the near-transfer check-in (the PD measures near transfer only): tell the story of the intervention through noticing, fitting, following through, and learning (Grotzer & Forshaw, 2021, p. 9); meet a new case like the ones practised in the PD, rate confidence, learn from resources, and revise (Bransford & Schwartz, 1999, pp. 69, 91); rewrite the definition a third time; re-rate the Where am I now? card; open the letter to yourself; say where love showed up beyond the plan."
    },
    {
     "id": "lovewallhome",
