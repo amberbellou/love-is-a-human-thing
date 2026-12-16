@@ -143,7 +143,7 @@
     "id": "cover",
     "n": 1,
     "img": "day1-01-cover.jpg",
-    "notes": "Welcome everyone as they arrive. Have the Where am I now? cards, sticky notes in several colours, large sheets for love maps, markers, and two black top hats ready on the tables. Day 1 runs about 4 hours 30 minutes with one break.\n\nWHO IS IN THE ROOM: teachers and school teams, including the principal, counselors, the nurse and paraprofessionals. Adults who see children every day but rarely get this kind of training can come too: bus drivers, custodial staff, lunch staff, front desk staff and after-school staff. As Ben, a school counseling intern, put it, “they see students every day and they don’t necessarily receive the trainings on this sort of thing” (Ben, school counseling intern, interview with A. Bellou)."
+    "notes": "Welcome everyone as they arrive. Have the Where am I now? cards, sticky notes in several colours, large sheets for love maps, markers, and two black top hats ready on the tables. Day 1 runs about 4 hours 40 minutes with one break.\n\nWHO IS IN THE ROOM: teachers and school teams, including the principal, counselors, the nurse and paraprofessionals. Adults who see children every day but rarely get this kind of training can come too: bus drivers, custodial staff, lunch staff, front desk staff and after-school staff. As Ben, a school counseling intern, put it, “they see students every day and they don’t necessarily receive the trainings on this sort of thing” (Ben, school counseling intern, interview with A. Bellou)."
    },
    {
     "id": "frame",
@@ -155,7 +155,7 @@
     "id": "plan",
     "n": 3,
     "img": "day1-03-plan.jpg",
-    "notes": "About 4 hours 30 minutes with one break. Times are a guide. Point out that the four days build on each other: Day 1 what is love, Day 2 where do we see love, Day 3 building loving spaces, Day 4 love left out, teaching love, and your own plan."
+    "notes": "About 4 hours 40 minutes with one break. Times are a guide. Point out that the four days build on each other: Day 1 what is love, Day 2 where do we see love, Day 3 building loving spaces, Day 4 love left out, teaching love, and your own plan."
    },
    {
     "id": "colearn",
@@ -323,7 +323,7 @@
     "id": "s4",
     "n": 31,
     "img": "day1-31-s4.jpg",
-    "notes": "Four parts: A gallery walk of kinds and histories of love (25 min), B is romance the deepest love? (22 min), C a quick look back at love in the ancient body (3 min) and back to your love map (2 min), D my people, my kinds of love (15 min), and Talk in fours (3 min)."
+    "notes": "Five parts: A gallery walk of kinds and histories of love (25 min), B is romance the deepest love? (22 min), C a quick look back at love in the ancient body (3 min) and back to your love map (2 min), D test a popular idea: the five love languages (10 min), E my people, my kinds of love (15 min), and Talk in fours (3 min)."
    },
    {
     "id": "stations",
@@ -386,33 +386,45 @@
     "notes": "DO: Hand out a second marker colour. Teachers add kinds and stages they were missing this morning: love for land, for animals, friendship as one of the deepest loves, stages like loss and remembering.\n\nWHY THIS WORKS: The two colours make each teacher's change visible to themselves. Change is gradual, with advances and retreats (Strike & Posner, 1985, p. 221), so the map stays up and grows across all four days."
    },
    {
-    "id": "mypeople",
+    "id": "lovelang",
     "n": 42,
-    "img": "day1-42-mypeople.jpg",
+    "img": "day1-42-lovelang.jpg",
+    "notes": "SAY: \"The station A reading said 'everyone has different love languages.' Many of us have heard that each person has one. Let's test it the way we tested the dog's guilty look: see, guess, check.\"\nDO: See (2 min): read the five from Gary Chapman's book The 5 Love Languages, which has sold over 20 million copies (Impett, Park & Muise, 2024, p. 87). Hands up: who has heard of them, and who thinks they know their own? Guess (3 min): each table answers yes, no or not sure to the book's three main claims (p. 87) and writes its answers on a sticky note before the next slide.\nWATCH FOR: Physical touch is one of the five, and in the book it runs \"from holding hands to sexual interactions\" (p. 88). At school, touch follows your safeguarding policy and each child's own boundaries.\nWHY THIS WORKS: The love languages are an idea many teachers already hold. If that idea is not engaged, people may learn the new one for the session and \"revert to their preconceptions outside the classroom\" (National Research Council, 2000, p. 15). A guess written first gives each teacher a gap to notice when the evidence comes."
+   },
+   {
+    "id": "lovelangcheck",
+    "n": 43,
+    "img": "day1-43-lovelangcheck.jpg",
+    "notes": "SAY: \"Compare this with your table's guesses. Which ones surprised you?\"\nDO: Check (3 min): share three findings. People tend to rate all five as meaningful ways of showing and feeling love, so most of us do not have just one (Impett, Park & Muise, 2024, p. 88). Studies found different groupings, not a clear five, and the five leave out some ways of showing love, such as support for a partner's own goals and independence (p. 89). Studies found no support that couples whose main love languages match are more satisfied (p. 89). Then the balanced diet: people need \"a full range of essential nutrients\" (p. 87), \"instead of there being only one key thing\" a partner must do (p. 90). Use (2 min): pairs think of one person they love and name the ways that person shows love, including ways the five leave out. Carry this into part E.\nWATCH FOR: Some teachers like the five and use them at home. They can keep them: the authors say the book may help because it gives partners a chance \"to reflect on, discuss, and respond to one another's needs\" (p. 90). The problem is the label, which sorts people \"in rigid or limited ways\" (p. 90), so don't label a child with one love language. The review is about romantic couples, so using it with colleagues and children is our extension.\nWHY THIS WORKS: Evidence that a familiar idea does not hold can create dissatisfaction with it, which is how conceptual change begins, if teachers see why the finding matters (Strike & Posner, 1985, pp. 216, 218-219). The balanced diet gives them a new idea to put in its place."
+   },
+   {
+    "id": "mypeople",
+    "n": 44,
+    "img": "day1-44-mypeople.jpg",
     "notes": "SAY: \"You named kinds of love from what you know. Now find them in your own life, in the people you love.\"\nDO: Alone (5 min): on the back of the love map, teachers list people they love, now or in the past; animals and places count too. Next to each, they write which kind of love it is and what stage it is in, using the words on their map. Initials are fine; no one has to share names. Pairs (8 min): choose two people whose love feels very different. Before talking, close your eyes for a moment and notice where in your body you feel each love. Then look closely at the differences: how does each love feel, how do you show it and how do they show it to you, what does it need from you, what stage is it in, has it changed? Room (2 min): one or two volunteers share what surprised them.\nWATCH FOR: Tears are welcome; tissues on the tables. Someone who has died, or whom you no longer see, can be on the list, and anyone can choose a lighter pair. Listeners answer with kind words or a kind silence.\nWHY THIS WORKS: Matching the kinds of love to people they love links the new ideas to teachers' own experience, which consolidates them (National Research Council, 2000, pp. 14-15; Grotzer, 2026, Week 2 slides, p. 11). This activity is Amber's idea (22 Nov 2026)."
    },
    {
     "id": "endday",
-    "n": 43,
-    "img": "day1-43-endday.jpg",
+    "n": 45,
+    "img": "day1-45-endday.jpg",
     "notes": "DO: Teachers take out their Where am I now? card and re-rate the four statements in a new colour, looking at the goals on the wall. Then they write: \"Something I know now that I didn't know this morning is ___, and something I still don't know is ___. Tomorrow I will look at ___.\"\n\nSAY: \"Where in your week could you use one idea from today? Write one place on a sticky note and put it by the door as you leave.\"\n\nWATCH FOR: Ratings that went down. Say again that this is expected and a good sign: noticing the gap is the first step.\n\nWHY THIS WORKS: Re-rating each day is ongoing self-assessment (Grotzer, 2026, Week 2 slides, p. 20). Connecting forward is a transfer move (Week 11 slides, pp. 19, 41).\nThis end-of-day rating is reflection for the teacher, not evidence of learning: right after learning, people feel surer than they later turn out to be (Roediger & Karpicke, 2006, p. 249), and fluent performance “can be misleading” (Dunlosky, 2013, p. 16). The step 14 and six-month ratings, checked against the definitions, are the evidence.\nEXIT SLIP (about a minute): on the way out, each person drops a slip with no name in the box by the door: “Keep: ___ Change: ___ I was confused by: ___.” The facilitator reads them that evening (see Evaluating the PD itself in the Facilitator guide). The slips check the PD itself, one answer to the course handout’s question “Who or what is being assessed?” (Grotzer, 2026, Reflections on Assessment handout)."
    },
    {
     "id": "lovekit",
-    "n": 44,
-    "img": "day1-44-lovekit.jpg",
+    "n": 46,
+    "img": "day1-46-lovekit.jpg",
     "notes": "DO: Give each school team an empty folder or box, and each person a pocket card. Show where the folders live in the room, and say that the team will pack them together on Day 4, step 16.\n\nIf some people came alone, they each get a folder for their own school.\n\nSOURCE: Amber’s idea."
    },
    {
     "id": "letter1",
-    "n": 45,
-    "img": "day1-45-letter1.jpg",
+    "n": 47,
+    "img": "day1-47-letter1.jpg",
     "notes": "SAY: “Today you put the love you brought on the wall. Tonight, thank one person who gave you some of it.”\n\nDO: Hand out letter paper and an envelope. Tell teachers about all four letters: family (tonight), a student (Day 2), someone at work (Day 3), and themselves (Day 4, in class).\n\nWATCH FOR: The letters are private. Nobody reads one aloud or says who it is for, and sending it is a choice. Anyone may skip a letter. Some people will write to someone who has died, or someone they no longer speak to, and can keep the letter.\n\nSOURCE: Amber’s idea. The timing is a design choice."
    },
    {
     "id": "sources",
-    "n": 46,
-    "img": "day1-46-sources.jpg",
+    "n": 48,
+    "img": "day1-48-sources.jpg",
     "notes": "Full APA references and a trust note for each source are on the Sources page of the PD site and in the facilitator guide."
    }
   ]
