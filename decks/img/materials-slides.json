@@ -735,129 +735,135 @@
     "notes": "Day 4, step 14 (15 min). First, teachers re-rate their Where am I now? card one last time in class (the “Day 4 step 14” column) and look at their love map from Day 1, in both colours. Then they write these two cards. Collect both cards. Score the definition with the rubric on the next page."
    },
    {
-    "id": "rubric",
+    "id": "partsposter",
     "n": 123,
-    "img": "materials-123-rubric.jpg",
+    "img": "materials-123-partsposter.jpg",
+    "notes": "Day 4, step 14. One poster per teacher for the classroom, in the Love Kit. With younger children, teach one part a week: act it out, find it in a story, and notice it in class. Children can add a drawing to each part. The seven parts are this PD’s grouping of research on how people describe love (Fehr & Russell, 1991, p. 434; Sternberg, 1986, pp. 121, 132), not a tested program. The last line, love does not boss or hurt, goes with step 13, part D."
+   },
+   {
+    "id": "rubric",
+    "n": 124,
+    "img": "materials-124-rubric.jpg",
     "notes": "From the assessment plan. Not for participants."
    },
    {
     "id": "gapsheet1",
-    "n": 124,
-    "img": "materials-124-gapsheet1.jpg",
+    "n": 125,
+    "img": "materials-125-gapsheet1.jpg",
     "notes": "Day 4, step 15A (8 min, alone). Say: “This morning we asked who is left out in Afghanistan. Now we ask it about our own school. What would a loving day look like here, from the first hello to the last goodbye? And where might love be missing, unhealthy, or not recognised?” Nobody has to fill every box. Anyone not working in a school right now uses a school they know well, or an invented one."
    },
    {
     "id": "gapsheet2",
-    "n": 125,
-    "img": "materials-125-gapsheet2.jpg",
+    "n": 126,
+    "img": "materials-126-gapsheet2.jpg",
     "notes": "The back of the Loving Day sheet. Teachers bring the “Before Day 3” slip from Day 2. The box each person chooses goes into the plan in step 16."
    },
    {
     "id": "lovingday",
-    "n": 126,
-    "img": "materials-126-lovingday.jpg",
+    "n": 127,
+    "img": "materials-127-lovingday.jpg",
     "notes": "Day 4, step 15B (12 min). Print as a poster, or copy the grid onto large paper. The team copies its ideas from the Loving Day sheets into the boxes. Floor 1 is the children, floor 2 is the adults at school, floor 3 is the families. Stars and empty boxes show where love is missing. Ask for a normal day, with the time and the people the school has now. The poster goes back to school in the Love Kit and comes to every check-in."
    },
    {
     "id": "gapkind",
-    "n": 127,
-    "img": "materials-127-gapkind.jpg",
+    "n": 128,
+    "img": "materials-128-gapkind.jpg",
     "notes": "Day 4, step 15B (12 min, school teams). Watch for gaps blamed on a family or a community (“those parents don’t care”): ask the team to look again with a loving perspective. Keep gaps to what the school can change. If a gap involves a named colleague or a safeguarding concern, it goes to the right person, not the poster."
    },
    {
     "id": "menu1",
-    "n": 128,
-    "img": "materials-128-menu1.jpg",
+    "n": 129,
+    "img": "materials-129-menu1.jpg",
     "notes": "Day 4, step 15C (12 min)."
    },
    {
     "id": "menu2",
-    "n": 129,
-    "img": "materials-129-menu2.jpg",
+    "n": 130,
+    "img": "materials-130-menu2.jpg",
     "notes": "Page 2 of the strategy menu."
    },
    {
     "id": "gapwall",
-    "n": 130,
-    "img": "materials-130-gapwall.jpg",
+    "n": 131,
+    "img": "materials-131-gapwall.jpg",
     "notes": "Day 4, step 15E (6 min). Put this label above the school posters. If a gap involves a named colleague or a safeguarding concern, it goes to the right person, not the poster."
    },
    {
     "id": "plan1",
-    "n": 131,
-    "img": "materials-131-plan1.jpg",
+    "n": 132,
+    "img": "materials-132-plan1.jpg",
     "notes": "Day 4, step 16, plan your box, alone (12 min). Say: “Take what you learned and make it yours. Which box of your Loving Day will you make real, and what will it look like over the next six months?” If you are not a classroom teacher, plan for your role: a principal plans a school-wide move, a counselor a move for feelings, a nurse a move for health, a paraprofessional a move with the children they support, a bus driver a move for arrival and going home, the lunch staff a move for lunch, the front desk a move for families. Name each plan after its author (“Jamal’s morning check-in”) and refer back to it by name at the check-ins."
    },
    {
     "id": "plan2",
-    "n": 132,
-    "img": "materials-132-plan2.jpg",
+    "n": 133,
+    "img": "materials-133-plan2.jpg",
     "notes": "Everyone keeps a copy and hands one in. Teachers bring their copy to every check-in."
    },
    {
     "id": "planfeedback",
-    "n": 133,
-    "img": "materials-133-planfeedback.jpg",
+    "n": 134,
+    "img": "materials-134-planfeedback.jpg",
     "notes": "Day 4, step 16, feedback between two teams (12 min). Watch for plans that copy a PD activity unchanged. Ask: “What about your children, your families, and your school made you design it this way?”"
    },
    {
     "id": "doorsign",
-    "n": 134,
-    "img": "materials-134-doorsign.jpg",
+    "n": 135,
+    "img": "materials-135-doorsign.jpg",
     "notes": "Optional. Each person can make one for their own space. “Here, you can” says how people are welcomed there, in the Heart Hotel’s words: the door is open, and you are safe and free to be yourself. Add a greeting in the languages children and families speak, and check the words with them."
    },
    {
     "id": "firstday",
-    "n": 135,
-    "img": "materials-135-firstday.jpg",
+    "n": 136,
+    "img": "materials-136-firstday.jpg",
     "notes": "Optional. The team fills it in together, so a new child meets someone who expected them at every part of the day. Say the child’s name the way the family does (UNHCR, 2021a, p. 3). Ask the child before explaining to the class anything about their behaviour or situation (UNHCR, 2021b, p. 11)."
    },
    {
     "id": "letter4",
-    "n": 136,
-    "img": "materials-136-letter4.jpg",
+    "n": 137,
+    "img": "materials-137-letter4.jpg",
     "notes": "Written in class at the end of Day 4 (5 minutes). Keep the sealed envelopes closed until the six-month check-in. Letters are private. Nobody reads one aloud or says who it is for, sending it is a choice, and anyone may skip one. Amber’s idea."
    },
    {
     "id": "closing",
-    "n": 137,
-    "img": "materials-137-closing.jpg",
+    "n": 138,
+    "img": "materials-138-closing.jpg",
     "notes": "End of Day 4 (15 min), after the letter to yourself (5 min). Say: “This is the last day together; the next meeting is your first check-in. Bring your plan, and bring what you notice.”"
    },
    {
     "id": "div-after",
-    "n": 138,
-    "img": "materials-138-div-after.jpg",
+    "n": 139,
+    "img": "materials-139-div-after.jpg",
     "notes": "Teachers take these home at the end of Day 4. The six-month record is used at the near-transfer check-in."
    },
    {
     "id": "twoweeks",
-    "n": 139,
-    "img": "materials-139-twoweeks.jpg",
+    "n": 140,
+    "img": "materials-140-twoweeks.jpg",
     "notes": "Hand out at the end of Day 4. Teachers tick each box (you and each circle) when they have made the move."
    },
    {
     "id": "lovehome",
-    "n": 140,
-    "img": "materials-140-lovehome.jpg",
+    "n": 141,
+    "img": "materials-141-lovehome.jpg",
     "notes": "After class, first two weeks, caregivers move. Teachers send this note home to families who cannot come to open house, and add what comes back to the classroom love wall with the family’s permission. The note has no school name, so any teacher can use it. Idea from Asli, an educator and HGSE student (Asli, educator and HGSE student, interview with A. Bellou)."
    },
    {
     "id": "support",
-    "n": 141,
-    "img": "materials-141-support.jpg",
+    "n": 142,
+    "img": "materials-142-support.jpg",
     "notes": "Hand out with the first-two-weeks card at the end of Day 4. Agree the check-in dates before teachers leave. School teams bring their Loving Day hotel to every check-in: which boxes are real now, and which are still empty?"
    },
    {
     "id": "checkin1",
-    "n": 142,
-    "img": "materials-142-checkin1.jpg",
+    "n": 143,
+    "img": "materials-143-checkin1.jpg",
     "notes": "Used at the six-month near-transfer check-in. This check-in does not only test what teachers can do alone; it also looks at how well the PD prepared them to keep learning (Bransford & Schwartz, 1999, p. 68). At the end of the check-in, each person opens the letter they wrote to themselves on Day 4. Also bring the teacher’s Where am I now? card for the six-month column."
    },
    {
     "id": "checkin2",
-    "n": 143,
-    "img": "materials-143-checkin2.jpg",
+    "n": 144,
+    "img": "materials-144-checkin2.jpg",
     "notes": "The facilitator brings the new case: a child, family, or colleague situation teachers have not seen, but like the ones they practised in the PD. No case is written yet, so this kit does not include one. We look at the questions teachers asked, the resources they chose, and how their plan changed, not only their first answer (Bransford & Schwartz, 1999, pp. 69, 91)."
    }
   ]
