@@ -422,9 +422,15 @@
     "notes": "SAY: “Today you put the love you brought on the wall. Tonight, thank one person who gave you some of it.”\n\nDO: Hand out letter paper and an envelope. Tell teachers about all four letters: family (tonight), a student (Day 2), someone at work (Day 3), and themselves (Day 4, in class).\n\nWATCH FOR: The letters are private. Nobody reads one aloud or says who it is for, and sending it is a choice. Anyone may skip a letter. Some people will write to someone who has died, or someone they no longer speak to, and can keep the letter.\n\nSOURCE: Amber’s idea. The timing is a design choice."
    },
    {
-    "id": "sources",
+    "id": "tryit",
     "n": 48,
-    "img": "day1-48-sources.jpg",
+    "img": "day1-48-tryit.jpg",
+    "notes": "SAY: “Today you used See, Guess, Check on a dog and on big claims about love. Tonight, use it once on a real person. Pick something small: someone who went quiet at dinner, or a child who brought you a drawing. Write what you saw, two guesses, and how you checked.”\n\nDO: Hand out the practice log with the letter paper. It has a box for each evening and one for after class.\n\nWATCH FOR: The log is private and has no names. Nobody has to share it. Anyone who has no one at home can choose any person they meet: a neighbour, a friend on the phone, someone at the shop. Checking can be as small as “You seemed quiet. Are you OK?” Nobody checks by pushing a person to explain themselves.\n\nWHY THIS WORKS: Effective PD gives teachers “adequate time to learn, practice, implement, and reflect upon new strategies” (Darling-Hammond et al., 2017, p. vi). The four days run back to back, so each evening is one small try in real life, and each morning opens with a partner’s feedback on it. The bigger tries in the classroom come in the six months after class."
+   },
+   {
+    "id": "sources",
+    "n": 49,
+    "img": "day1-49-sources.jpg",
     "notes": "Full APA references and a trust note for each source are on the Sources page of the PD site and in the facilitator guide."
    }
   ]
@@ -436,7 +442,7 @@
     "id": "cover",
     "n": 1,
     "img": "day2-01-cover.jpg",
-    "notes": "Day 2 runs about 3 hours 35 minutes with one break. Before teachers arrive: put out love tracker sheets, cue the five films and the Turning Red clip on a laptop and speaker per table, print the Lina’s Saturday story, the nine school cards, the harder-case pairs, the adoption card and the Rania note, and have the second black top hat and paper slips ready for step 8. Keep the Day 1 love maps and the “Strategies that help love land” chart on the wall."
+    "notes": "Day 2 runs about 3 hours 50 minutes with one break. Before teachers arrive: put out love tracker sheets, cue the five films and the Turning Red clip on a laptop and speaker per table, print the Lina’s Saturday story, the nine school cards, the harder-case pairs, the adoption card and the Rania note, and have the second black top hat and paper slips ready for step 8. Keep the Day 1 love maps and the “Strategies that help love land” chart on the wall."
    },
    {
     "id": "recall",
@@ -448,7 +454,7 @@
     "id": "connect",
     "n": 3,
     "img": "day2-03-connect.jpg",
-    "notes": "DO FIRST: Point to the agreements on the wall. “Are these still working? Anything to add or change?”\n\nSAY: “Yesterday we mapped our love words and found the gaps in what we know. Think back: what from yesterday did you notice at home or at school since then? Today we look for love in stories and in school moments, including love that is easy to miss.”\n\nDO: Take three or four answers from the room. Point to the Day 1 love maps and the top-hat strategies chart, which stay on the wall all day.\n\nWHY THIS WORKS: Connecting back and connecting forward moves (Grotzer, 2026, T-543 lecture slides, Week 11, pp. 19, 41)."
+    "notes": "DO FIRST: Point to the agreements on the wall. “Are these still working? Anything to add or change?”\n\nSAY: “Yesterday we mapped our love words and found the gaps in what we know. Think back: what from yesterday did you notice at home or at school since then? Today we look for love in stories and in school moments, including love that is easy to miss.”\n\nDO: Pairs first (1 minute each): read your See, Guess, Check from last night. The partner asks one question only: “What else could explain it?” or “How else could you check?” Sharing is a choice: anyone can share the three steps without the story. Then take three or four answers from the room. Point to the Day 1 love maps and the top-hat strategies chart, which stay on the wall all day.\n\nWHY THIS WORKS: Effective PD builds in time for teachers to “receive input on, and make changes to their practice” (Darling-Hammond et al., 2017, p. vi). Connecting back and connecting forward moves (Grotzer, 2026, T-543 lecture slides, Week 11, pp. 19, 41)."
    },
    {
     "id": "plan",
@@ -532,7 +538,7 @@
     "id": "s7",
     "n": 17,
     "img": "day2-17-s7.jpg",
-    "notes": "Four parts: A. Lina’s Saturday (10 min). B. Spot the love at school (15 min). C. Practise a loving perspective (20 min). D. Love that lets go: adoption (10 min), with its own time at the end so it is not squeezed in with the school cases. Teachers put on “love lenses.” First they find love in a family’s ordinary day, then in school moments where love is quiet, hidden, or easy to misread. Then they practise describing people from a loving perspective.\nWHY THIS WORKS: “Presenting too much material at once may confuse students because their working memory will be unable to process it” (Rosenshine, 2012, p. 13), so the heaviest case gets its own slot."
+    "notes": "Four parts: A. Lina’s Saturday (10 min). B. Spot the love at school (15 min). C. Practise a loving perspective (35 min): write it with love lenses (20 min), then See, Guess, Check out loud with a child (15 min). D. Love that lets go: adoption (10 min), with its own time at the end so it is not squeezed in with the school cases. Teachers put on “love lenses.” First they find love in a family’s ordinary day, then in school moments where love is quiet, hidden, or easy to misread. Then they practise describing people from a loving perspective.\nWHY THIS WORKS: “Presenting too much material at once may confuse students because their working memory will be unable to process it” (Rosenshine, 2012, p. 13), so the heaviest case gets its own slot."
    },
    {
     "id": "lina",
@@ -595,57 +601,69 @@
     "notes": "SAY: “A loving perspective doesn’t mean pretending everything is fine. It means looking for the love first, asking before judging, and describing people by what they bring, not only by what they lack.”\n\nDO: Each teacher writes down one real phrase they have heard about a child, a family, or a colleague, and rewrites it with love lenses. In pairs, say the new version out loud as you would say it to that person.\n\nWATCH FOR: Loving perspective turning into excusing harm. The shouting father may be scared and loving, and the shouting still hurts his daughter; both can be true. If a case or a real phrase suggests a child is unsafe, follow your safeguarding policy."
    },
    {
-    "id": "adoptlove",
+    "id": "seeguess",
     "n": 28,
-    "img": "day2-28-adoptlove.jpg",
+    "img": "day2-28-seeguess.jpg",
+    "notes": "SAY: “The hurried outsider stops at See. Love lenses add Guess and Check. We can see what people do. We have to guess what they feel. And the best check is usually the child.”\n\nDO (3 min): Point back to the school cards from part B. Ask: “On your cards, which part did the outsider see, and which part did they guess?” Then go straight into the out-loud practice.\n\nWATCH FOR: “Trust the child’s view” can be misread as “if the child says they are fine, nothing is wrong.” Rohner notes that children can feel loved even when observers report aggression or neglect, and that this “occurs with some regularity in reports of child abuse and neglect” (Rohner, 2021, p. 7). The child’s view tells us how they feel. It never replaces your safeguarding duty.\n\nWHY THIS WORKS: In acceptance-rejection theory, warmth, hostility and indifference are feelings, and affection, aggression and neglect are the “observable behaviors that result when parents act on these emotions” (Rohner, 2021, p. 6). Affection can be shown physically, verbally, or “symbolically in some other way” (p. 6). When an outside observer and the person themselves disagree, Rohner says the person’s own view is generally the one to trust (p. 7)."
+   },
+   {
+    "id": "sayit",
+    "n": 29,
+    "img": "day2-29-sayit.jpg",
+    "notes": "SAY: “Knowing the three steps is not the same as saying them to a child. Let’s hear it.”\n\nDO: Two facilitators play the Hana card (the girl who will not join in) twice, as written on the slide. Ask the room: “What changed?” Then teachers work in threes for about 10 minutes: one plays the teacher, one the child, and one observes. They choose Hana, Leo (who pushes to the front) or Zara (the hug at pickup). The teacher says what they saw, offers two guesses as questions, and asks the child. The observer writes the teacher’s exact words. After the first round, the observer reads them back, the group names the line that opened the door, and they change one thing. Then they swap roles and play it again. Use the coaching moves from the Facilitator guide when you visit tables: ask more than you tell, and name what worked.\n\nWATCH FOR: Guesses offered as labels (“You’re shy”). Offer them as questions, and with younger children one guess is enough. The child may not answer, and that is fine: “OK. I’m here if you want to tell me later.” For Zara, the teacher does not ask her to hug anyone.\n\nWHY THIS WORKS: Modeling gives teachers “a clear vision of what best practices look like” (Darling-Hammond et al., 2017, p. v), and effective PD builds in time for teachers to “receive input on, and make changes to their practice” (p. vi). The three steps come from the brochure. Saying them to a child, then hearing your own words read back, is the practice the four days did not yet have before step 11."
+   },
+   {
+    "id": "adoptlove",
+    "n": 30,
+    "img": "day2-30-adoptlove.jpg",
     "notes": "DO FIRST: Offer the same opt-out as the top hats: anyone can step out or just listen.\nSAY: “This is about a parent who chose to place a child because she loved him. Many families never got that choice. And a child who was adopted may feel this as love, as loss, or both. Nobody else gets to decide that for them. It is love from the mother who places her baby as much as from the parents who adopt and love the baby as their own. Love does not stop at biology.”\nDO: Take answers to the three questions. Then teachers add “love that lets go” to the ending or loss stage on their Day 1 love map, in their second colour.\nWATCH FOR: Adoptees, birth parents, adoptive parents, and foster carers may be in the room, and children in their classes may be adopted or in care. Don’t turn the case into a happy ending or into abandonment. Never ask anyone to share their own adoption story. In class, each family decides what their child’s story is and who hears it, so avoid family-tree tasks that assume one birth family.\nTRUST: 51 U.S. birth mothers in private infant adoptions, 82% white; birth mothers’ views, not adoptees’ (Lapidus et al., 2023, pp. 546, 554). The second quote on the site, “I wanted better for him than I could give him,” is from a letter another mother wrote to her son (p. 552)."
    },
    {
     "id": "lovediff",
-    "n": 29,
-    "img": "day2-29-lovediff.jpg",
+    "n": 31,
+    "img": "day2-31-lovediff.jpg",
     "notes": "SAY: “Love looks different. It is about the intention, and about the person receiving it. Sometimes love lets go.”\nDO: Keep this up while tables discuss the adoption case; come back to it if a table is stuck.\nSOURCES: 1 Kings 3:16-28 and Exodus 2:1-10, NRSVUE (2021); Qur’an 28:7, 28:9, Khattab (Trans.), The Clear Quran, quran.com (28:9: “we may adopt him as a son”); United States Holocaust Memorial Museum, Holocaust Encyclopedia, “Kindertransports to the United Kingdom, 1938–1939.”\nWATCH FOR: These are stories from faith traditions, offered as stories, not evidence; teachers of these faiths may tell them differently, so invite that. The Kindertransport is heavy history: name it plainly and don’t dwell. Amber’s idea, 23 Nov 2026."
    },
    {
     "id": "adoptchoice",
-    "n": 30,
-    "img": "day2-30-adoptchoice.jpg",
+    "n": 32,
+    "img": "day2-32-adoptchoice.jpg",
     "notes": "SAY: “The love in our case was a parent’s choice. For many families, there was no choice.”\nWHY THIS WORKS: Adoption is an edge case where love and loss sit together; deep understanding includes understanding edge cases (Week 2 slides, p. 27). Personal topics come with an opt-out (Week 3 slides, p. 26).\nSOURCE NOTE: The Canadian Encyclopedia entry is a plain-language summary; for depth, use its full entry and survivors’ own accounts. It links to Wanbli’s scenario on Day 3 and to the residential schools in Goal 4.\n\nTALK IN FOURS: 3 min, after the adoption case. “What did this case add to your idea of love?” Anyone may pass."
    },
    {
     "id": "story",
-    "n": 31,
-    "img": "day2-31-story.jpg",
+    "n": 33,
+    "img": "day2-33-story.jpg",
     "notes": "SAY: “You are the author of your love story. Listen, notice where you feel it in your body, and think of one chapter of your own.”\nDO: Listen (5 min): play the official video once (about 4 minutes 45, youtube.com/watch?v=DF3XjEhJ40Y) with a translation of the words in the room’s languages. Write alone (4 min): pick one moment from the cards and retell it as a chapter of your love story; then a body check. Pairs (4 min): share only what you want to share. Room (2 min): “What makes love priceless?”\nWATCH FOR: Grief and break-ups can bring tears; anyone can pick a lighter moment, pass, or go to a corner. Retelling with love never means calling harm beautiful: an unhealthy or unsafe relationship is not a healthy conflict. Preview the video before class; audio only is fine. Prepare your own translation; don’t hand out printed lyrics.\nWHY THIS WORKS: Adults learn through self-authoring and connections to their own life experience (Week 3 slides, p. 56), and positioning learners as authors of their own ideas may support transfer (Engle et al., 2012, p. 221). Retelling a real moment with love turns the loving perspective from step 7 on teachers’ own lives. Amber’s ideas: we create our love stories; love turns healthy conflict into growth; grief seen with love shows how lucky we were; love is priceless. Song chosen by Amber."
    },
    {
     "id": "slips",
-    "n": 32,
-    "img": "day2-32-slips.jpg",
+    "n": 34,
+    "img": "day2-34-slips.jpg",
     "notes": "SAY: “On two or three slips, describe a student you have taught (or, if you do not teach, a child you have worked with): an identity and where they are from. For example: an autistic child, an Indigenous Australian child, a refugee child from Syria. No names, and nothing that could identify a real child.”\n\nDO: Collect the slips in the second top hat. Before Day 3, read them and remove anything that could identify a child or is worded disrespectfully.\n\nWATCH FOR: These cards come only from children people in the room have really taught, so the Day 3 Heart Hotel stays real.\n\nWHY THIS WORKS: Learners must be known, and designers should be alert to possibilities without making assumptions (Week 3 slides, p. 23). The slips make Day 3 practice match the children teachers really teach, a low-road (hugging) move (Week 11 slides, p. 18)."
    },
    {
     "id": "endday",
-    "n": 33,
-    "img": "day2-33-endday.jpg",
-    "notes": "DO: Teachers take out their Where am I now? card and re-rate the four statements in a new colour, looking at the goals on the wall. Then they write: “Something I know now that I didn’t know this morning is ___, and something I still don’t know is ___. Tomorrow I will look at ___.”\n\nSAY: “Where in your week could you use one idea from today? Write one place on a sticky note and put it by the door as you leave.” Then, before Day 3, notice love at school: one moment a child seemed to feel loved, and one moment a child did not. Bring one of each, without names.\n\nHAND OUT: each teacher’s scenario page and their own role card for Day 3, step 11, to read that evening (about 5 minutes). Make the groups first: mix schools and jobs in each group, put each principal with people from other schools, give each teacher the professional closest to their own job, and choose an observer from a different role. Teachers read only their own role card. Anyone whose scenario feels too close to home can ask for another one.\nThis end-of-day rating is reflection for the teacher, not evidence of learning: after rereading, students felt surer they would remember than they later turned out to be (Roediger & Karpicke, 2006, p. 249), and fluent performance “can be misleading” (Dunlosky, 2013, p. 16). The step 14 and six-month ratings, checked against the definitions, are the evidence.\nEXIT SLIP (about a minute): on the way out, each person drops a slip with no name in the box by the door: “Keep: ___ Change: ___ I was confused by: ___.” The facilitator reads them that evening (see Evaluating the PD itself in the Facilitator guide). The slips check the PD itself, one answer to the course handout’s question “Who or what is being assessed?” (Grotzer, 2026, Reflections on Assessment handout)."
+    "n": 35,
+    "img": "day2-35-endday.jpg",
+    "notes": "DO: Teachers take out their Where am I now? card and re-rate the four statements in a new colour, looking at the goals on the wall. Then they write: “Something I know now that I didn’t know this morning is ___, and something I still don’t know is ___. Tomorrow I will look at ___.”\n\nSAY: “Where in your week could you use one idea from today? Write one place on a sticky note and put it by the door as you leave.” Then, before Day 3, notice love at school: one moment a child seemed to feel loved, or did not. Put it through See, Guess, Check in your practice log: what the child did, two guesses, and how you checked or could check. No names.\n\nHAND OUT: each teacher’s scenario page and their own role card for Day 3, step 11, to read that evening (about 5 minutes). Make the groups first: mix schools and jobs in each group, put each principal with people from other schools, give each teacher the professional closest to their own job, and choose an observer from a different role. Teachers read only their own role card. Anyone whose scenario feels too close to home can ask for another one.\nThis end-of-day rating is reflection for the teacher, not evidence of learning: after rereading, students felt surer they would remember than they later turned out to be (Roediger & Karpicke, 2006, p. 249), and fluent performance “can be misleading” (Dunlosky, 2013, p. 16). The step 14 and six-month ratings, checked against the definitions, are the evidence.\nEXIT SLIP (about a minute): on the way out, each person drops a slip with no name in the box by the door: “Keep: ___ Change: ___ I was confused by: ___.” The facilitator reads them that evening (see Evaluating the PD itself in the Facilitator guide). The slips check the PD itself, one answer to the course handout’s question “Who or what is being assessed?” (Grotzer, 2026, Reflections on Assessment handout)."
    },
    {
     "id": "letter2",
-    "n": 34,
-    "img": "day2-34-letter2.jpg",
+    "n": 36,
+    "img": "day2-36-letter2.jpg",
     "notes": "SAY: “Tonight, thank a child who taught you something.”\n\nDO: Hand out letter paper and an envelope, together with the scenario page and role card for Day 3.\n\nWATCH FOR: The letters are private. Nobody reads one aloud or says who it is for, and sending it is a choice. Anyone may skip a letter. Follow the school’s rules on contacting students, above all past ones. If a teacher gives a letter to one child in the class, they think about how the others will see it.\n\nSOURCE: Amber’s idea."
    },
    {
     "id": "sources",
-    "n": 35,
-    "img": "day2-35-sources.jpg",
+    "n": 37,
+    "img": "day2-37-sources.jpg",
     "notes": "Full references are in the Sources tab of the PD site. Lina’s Saturday, eight of the nine school cards (all but “Love you see later”), and the Rania note are invented for this PD."
    },
    {
     "id": "sources2",
-    "n": 36,
-    "img": "day2-36-sources2.jpg",
+    "n": 38,
+    "img": "day2-38-sources2.jpg",
     "notes": "Full references are in the Sources tab of the PD site. The films are fiction: use them as shared cases to talk about, not as evidence."
    }
   ]
@@ -669,7 +687,7 @@
     "id": "frame",
     "n": 3,
     "img": "day3-03-frame.jpg",
-    "notes": "DO FIRST: Point to the agreements on the wall. “Are these still working? Anything to add or change?”\n\nSAY: “Yesterday we spotted love in films and in school moments. What did you notice since? Today we build loving spaces: for ourselves, for our colleagues, and for the children and families we really teach.”\n\nDO: Take two or three answers from the room before moving on.\n\nWHY THIS WORKS: Connecting back and connecting forward moves (Grotzer, 2026, T-543 lecture slides, Week 11, pp. 19, 41)."
+    "notes": "DO FIRST: Point to the agreements on the wall. “Are these still working? Anything to add or change?”\n\nSAY: “Yesterday we spotted love in films and in school moments. What did you notice since? Today we build loving spaces: for ourselves, for our colleagues, and for the children and families we really teach.”\n\nDO: Pairs first (1 minute each): read the child moment from your practice log, with no names. The partner asks one question only: “What else could explain it?” or “How else could you check?” Then take two or three answers from the room before moving on. If a log raises a worry about a child’s safety, talk to the teacher privately afterwards and follow your safeguarding policy.\n\nWHY THIS WORKS: Effective PD builds in time for teachers to “receive input on, and make changes to their practice” (Darling-Hammond et al., 2017, p. vi). Connecting back and connecting forward moves (Grotzer, 2026, T-543 lecture slides, Week 11, pp. 19, 41)."
    },
    {
     "id": "plan",
@@ -909,7 +927,7 @@
     "id": "endday",
     "n": 43,
     "img": "day3-43-endday.jpg",
-    "notes": "DO: Teachers take out their Where am I now? card and re-rate the four statements in a new colour, looking at the goals on the wall. Then they write: “Something I know now that I didn’t know this morning is ___, and something I still don’t know is ___. Tomorrow I will look at ___.”\n\nSAY: “Copy your if-then line from step 11 onto your pocket card, so you can take it home. Then write it on a sticky note, and put it by the door as you leave.”\nThis end-of-day rating is reflection for the teacher, not evidence of learning: after rereading, students felt surer they would remember than they later turned out to be (Roediger & Karpicke, 2006, p. 249), and fluent performance “can be misleading” (Dunlosky, 2013, p. 16). The step 14 and six-month ratings, checked against the definitions, are the evidence.\nEXIT SLIP (about a minute): on the way out, each person drops a slip with no name in the box by the door: “Keep: ___ Change: ___ I was confused by: ___.” The facilitator reads them that evening (see Evaluating the PD itself in the Facilitator guide). The slips check the PD itself, one answer to the course handout’s question “Who or what is being assessed?” (Grotzer, 2026, Reflections on Assessment handout)."
+    "notes": "DO: Teachers take out their Where am I now? card and re-rate the four statements in a new colour, looking at the goals on the wall. Then they write: “Something I know now that I didn’t know this morning is ___, and something I still don’t know is ___. Tomorrow I will look at ___.”\n\nSAY: “Copy your if-then line from step 11 onto your pocket card, so you can take it home. Then write it on a sticky note, and put it by the door as you leave. Before tomorrow, try See, Guess, Check once with a colleague, and write it in your practice log.”\nThis end-of-day rating is reflection for the teacher, not evidence of learning: after rereading, students felt surer they would remember than they later turned out to be (Roediger & Karpicke, 2006, p. 249), and fluent performance “can be misleading” (Dunlosky, 2013, p. 16). The step 14 and six-month ratings, checked against the definitions, are the evidence.\nEXIT SLIP (about a minute): on the way out, each person drops a slip with no name in the box by the door: “Keep: ___ Change: ___ I was confused by: ___.” The facilitator reads them that evening (see Evaluating the PD itself in the Facilitator guide). The slips check the PD itself, one answer to the course handout’s question “Who or what is being assessed?” (Grotzer, 2026, Reflections on Assessment handout)."
    },
    {
     "id": "letter3",
@@ -950,7 +968,7 @@
     "id": "connect",
     "n": 3,
     "img": "day4-03-connect.jpg",
-    "notes": "DO FIRST: Point to the agreements on the wall. “Are these still working? Anything to add or change?”\n\nSAY: “Yesterday we practised the hardest conversations. What stayed with you? Today we start with a game, then look at what happens when love is left out, how to teach love to children, where love is missing in our own schools, and what a loving day at your school could look like from start to end. You will leave with a plan and a Love Kit.”\nDO: Give two minutes for a turn-and-talk with a neighbour, then take two or three answers.\nWHY THIS WORKS: Connecting back and connecting forward moves (Grotzer, 2026, T-543 lecture slides, Week 11, pp. 19, 41)."
+    "notes": "DO FIRST: Point to the agreements on the wall. “Are these still working? Anything to add or change?”\n\nSAY: “Yesterday we practised the hardest conversations. What stayed with you? Today we start with a game, then look at what happens when love is left out, how to teach love to children, where love is missing in our own schools, and what a loving day at your school could look like from start to end. You will leave with a plan and a Love Kit.”\nDO: Give two minutes for a turn-and-talk with a neighbour: one minute each on last night’s See, Guess, Check with a colleague, and what stayed with them from step 11. The partner asks: “What else could explain it?” Then take two or three answers. Remind teachers that the log goes back to school with them: one entry a week, brought to the monthly check-in.\nWHY THIS WORKS: Effective PD builds in time for teachers to “receive input on, and make changes to their practice” (Darling-Hammond et al., 2017, p. vi). Connecting back and connecting forward moves (Grotzer, 2026, T-543 lecture slides, Week 11, pp. 19, 41)."
    },
    {
     "id": "plan",
